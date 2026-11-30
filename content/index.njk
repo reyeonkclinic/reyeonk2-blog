@@ -71,6 +71,11 @@ const description = "개원 16년, 상담부터 시술까지 원장님이 직접
 .rk-cat h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .rk-cat ul { margin: 0; padding: 0; list-style: none; color: var(--rk-muted); font-size: 0.95rem; }
 .rk-cat li + li { margin-top: 2px; }
+.rk-cat li a { color: var(--rk-accent); text-decoration: none; border-bottom: 1px solid transparent; }
+.rk-cat li a:hover, .rk-cat li a:focus-visible { border-bottom-color: var(--rk-accent); }
+.rk-hub-sum { color: var(--rk-muted); font-size: 0.9rem; margin-bottom: 10px; }
+.rk-hub-more { margin-top: 20px; }
+.rk-guides time { color: var(--rk-muted); font-size: 0.85rem; }
 
 .rk-guides { list-style: none; margin: 0; padding: 0; display: grid; }
 .rk-guides li { border-top: 1px solid var(--rk-line); }
@@ -116,44 +121,56 @@ const description = "개원 16년, 상담부터 시술까지 원장님이 직접
 			<div class="rk-cat">
 				<h3>리프팅</h3>
 				<ul>
-					<li>울쎄라피 프라임</li>
-					<li>써마지 FLX</li>
-					<li>덴서티 · 덴서티 느와르</li>
-					<li>온다 · 슈링크 · 인모드</li>
-					<li>버츄 RF · 실리프팅</li>
+					<li><a href="/blog/ulthera-prime-300-600-price-effect/">울쎄라피 프라임</a> · <a href="/blog/ulthermage-price-pain-sleep-anesthesia/">울써마지</a></li>
+					<li><a href="/blog/thermage-flx-600-shots/">써마지 FLX</a></li>
+					<li><a href="/blog/density-thermage/">덴서티</a> · <a href="/blog/density-noir-price-effect/">덴서티 느와르</a></li>
+					<li><a href="/blog/onda-lifting-guide/">온다</a> · 슈링크 · 인모드</li>
+					<li><a href="/blog/virtue-rf-pore-lifting-faq/">버츄 RF</a> · 실리프팅</li>
 				</ul>
 			</div>
 			<div class="rk-cat">
 				<h3>스킨케어</h3>
 				<ul>
-					<li>포텐자 (모공·흉터)</li>
-					<li>스킨부스터 · 리쥬란힐러</li>
+					<li><a href="/blog/potenza-pore-guide/">포텐자</a> (모공·흉터)</li>
+					<li><a href="/blog/skinbooster-guide/">스킨부스터</a> · 리쥬란힐러</li>
 					<li>기미·색소 · 레이저토닝</li>
-					<li>여드름 · 홍조 관리</li>
+					<li><a href="/blog/apgujeong-acne-package/">여드름</a> · 홍조 관리</li>
 					<li>제모 · 문신 제거</li>
 				</ul>
 			</div>
 			<div class="rk-cat">
 				<h3>쁘띠 · 윤곽</h3>
 				<ul>
-					<li>프리미엄 필러</li>
+					<li>프리미엄 필러 (<a href="/blog/shoulder-filler/">어깨</a> · <a href="/blog/collarbone-filler/">쇄골</a> · <a href="/blog/lip-filler-only-red-part/">입술</a>)</li>
 					<li>보톡스 · 스킨보톡스</li>
 					<li>볼륨 디자인</li>
-					<li>얼굴 윤곽 · 순삭주사</li>
+					<li>얼굴 윤곽 · <a href="/blog/onda-max-december-event/">순삭주사</a></li>
 					<li>지방흡입</li>
 				</ul>
 			</div>
 		</div>
 	</section>
 
-	<section class="rk-section">
-		<h2>시술 가이드</h2>
+	<section class="rk-section" id="guides">
+		<h2>주요 시술별 상세 콘텐츠</h2>
 		<p class="rk-intro">시술 원리와 효과, 통증, 가격까지 상담 전에 미리 확인해 보세요.</p>
-		<ul class="rk-guides">
-		{%- for post in collections.posts.slice().reverse() %}
-			<li><a href="{{ post.url }}"><strong>{{ post.data.title }}</strong>{% if post.data.description %}<span>{{ post.data.description }}</span>{% endif %}</a></li>
+		<div class="rk-cats">
+		{%- for hub in home.hubs %}
+			<div class="rk-cat">
+				<h3>{{ hub.name }}</h3>
+				<p class="rk-hub-sum">{{ hub.summary }}</p>
+				<ul>
+				{%- for slug in hub.slugs %}
+					{%- set hubPost = collections.posts | postBySlug(slug) %}
+					{%- if hubPost %}
+					<li><a href="{{ hubPost.url }}">{{ hubPost.data.title }}</a></li>
+					{%- endif %}
+				{%- endfor %}
+				</ul>
+			</div>
 		{%- endfor %}
-		</ul>
+		</div>
+		<p class="rk-hub-more"><a href="/blog/">시술 칼럼 전체 보기 ({{ collections.posts.length }}개)</a></p>
 	</section>
 
 	<section class="rk-section" id="info">
@@ -181,6 +198,27 @@ const description = "개원 16년, 상담부터 시술까지 원장님이 직접
 				<p class="rk-note">접수는 3층에서 해 주세요. <a href="/location/">사진으로 보는 찾아오시는 길</a></p>
 			</div>
 		</div>
+	</section>
+	<section class="rk-section" id="latest">
+		<h2>최신 게시글</h2>
+		<ul class="rk-guides">
+		{%- for post in collections.posts.slice().reverse() | head(10) %}
+			<li><a href="{{ post.url }}"><strong>{{ post.data.title }}</strong><time datetime="{{ post.date | htmlDateString }}">{{ post.date | htmlDateString }}</time></a></li>
+		{%- endfor %}
+		</ul>
+		<p class="rk-hub-more"><a href="/blog/">전체 글 목록 보기</a></p>
+	</section>
+
+	<section class="rk-section" id="featured">
+		<h2>추천 게시글</h2>
+		<ul class="rk-guides">
+		{%- for slug in home.featured %}
+			{%- set featuredPost = collections.posts | postBySlug(slug) %}
+			{%- if featuredPost %}
+			<li><a href="{{ featuredPost.url }}"><strong>{{ featuredPost.data.title }}</strong>{% if featuredPost.data.description %}<span>{{ featuredPost.data.description }}</span>{% endif %}</a></li>
+			{%- endif %}
+		{%- endfor %}
+		</ul>
 	</section>
 </div>
 

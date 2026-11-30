@@ -6,15 +6,19 @@ eleventyExcludeFromCollections: true
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {%- for page in collections.all %}
-	{% if page.data.permalink != false and page.url != "/feed/feed.xml" %}
-		{% set absoluteUrl %}{{ page.url | htmlBaseUrl(metadata.url) }}{% endset %}
-		<url>
-			<loc>{{ absoluteUrl }}</loc>
-			<lastmod>{{ page.date | htmlDateString }}</lastmod>
-			{%- for a in page.data.alternates %}
-			<xhtml:link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url | htmlBaseUrl(metadata.url) }}"/>
-			{%- endfor %}
-		</url>
-	{% endif %}
+	{#- 대표 URL만: 검색 제외(noindex) 페이지, 2페이지 이후의 글 목록, 태그 모음, 피드는 넣지 않는다. #}
+	{%- set paged = page.data.pagination and page.data.pagination.pageNumber > 0 %}
+	{%- set noindex = page.data.headExtra and ("noindex" in page.data.headExtra) %}
+	{%- if page.data.permalink != false and page.url and page.url != "/feed/feed.xml" and page.url != "/tags/" and not paged and not noindex %}
+		{%- set absoluteUrl %}{{ page.url | htmlBaseUrl(metadata.url) }}{% endset %}
+		{%- set pageAlternates = page.data.alternates if page.data.alternates else (page.url | autoAlternates) %}
+	<url>
+		<loc>{{ absoluteUrl }}</loc>
+		<lastmod>{{ page.date | htmlDateString }}</lastmod>
+		{%- for a in pageAlternates %}
+		<xhtml:link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url | htmlBaseUrl(metadata.url) }}"/>
+		{%- endfor %}
+	</url>
+	{%- endif %}
 {%- endfor %}
 </urlset>

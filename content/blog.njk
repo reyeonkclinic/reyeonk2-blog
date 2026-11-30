@@ -1,17 +1,66 @@
 ---js
-const eleventyNavigation = {
-	key: "글 목록",
-	order: 2
+// 전체 글을 12개씩 나눠 /blog/, /blog/page/2/ ... 로 만든다. 각 페이지에는 일반 <a href> 페이지 번호 링크가 있어
+// 자바스크립트 없이도 검색 로봇이 모든 글을 따라갈 수 있다. 글 목록은 최신 글이 먼저 나온다.
+const pagination = {
+	data: "collections.posts",
+	size: 12,
+	reverse: true,
+	alias: "pagedPosts"
 };
-const alternates = [
+
+const permalink = "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}";
+
+const firstAlternates = [
 	{ lang: "ko", url: "/blog/" },
 	{ lang: "en", url: "/en/blog/" },
 	{ lang: "ja", url: "/ja/blog/" },
 	{ lang: "zh-Hans", url: "/zh/blog/" },
 	{ lang: "x-default", url: "/blog/" }
 ];
+
+const eleventyComputed = {
+	// 메뉴에는 1페이지만 나오게 한다.
+	eleventyNavigation: (data) => data.pagination.pageNumber === 0 ? { key: "글 목록", order: 2 } : undefined,
+	title: (data) => data.pagination.pageNumber === 0
+		? "글 목록 | 리연케이의원 시술 칼럼"
+		: `글 목록 ${data.pagination.pageNumber + 1}페이지 | 리연케이의원 시술 칼럼`,
+	description: (data) => data.pagination.pageNumber === 0
+		? "울쎄라·써마지·덴서티·포텐자·스킨부스터·필러 등 압구정 리연케이의원 시술 칼럼 전체 목록입니다. 시술 원리, 효과, 통증, 가격을 확인하세요."
+		: `압구정 리연케이의원 시술 칼럼 전체 목록 ${data.pagination.pageNumber + 1}페이지입니다. 울쎄라·써마지·덴서티·포텐자 등 시술 정보를 확인하세요.`,
+	alternates: (data) => data.pagination.pageNumber === 0 ? firstAlternates : [],
+	headExtra: (data) => {
+		const tags = [];
+		if (data.pagination.href.previous) tags.push(`<link rel="prev" href="${data.pagination.href.previous}">`);
+		if (data.pagination.href.next) tags.push(`<link rel="next" href="${data.pagination.href.next}">`);
+		return tags.join("\n\t\t");
+	}
+};
 ---
 <h1>글 목록</h1>
 
-{% set postslist = collections.posts %}
-{% include "postslist.njk" %}
+<p>리연케이의원 시술 칼럼 {{ collections.posts.length }}개를 최신순으로 모았습니다.</p>
+
+<ol reversed class="postlist" style="--postlist-index: {{ collections.posts.length - pagination.pageNumber * pagination.size + 1 }}">
+{%- for post in pagedPosts %}
+	<li class="postlist-item">
+		<a href="{{ post.url }}" class="postlist-link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
+		<time class="postlist-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("LLLL yyyy") }}</time>
+	</li>
+{%- endfor %}
+</ol>
+
+{%- if pagination.pages.length > 1 %}
+<nav class="pagination" aria-label="글 목록 페이지 이동">
+	<ul>
+		{%- if pagination.href.previous %}
+		<li><a href="{{ pagination.href.previous }}" rel="prev">이전</a></li>
+		{%- endif %}
+		{%- for pageHref in pagination.hrefs %}
+		<li>{% if loop.index0 == pagination.pageNumber %}<span aria-current="page">{{ loop.index }}</span>{% else %}<a href="{{ pageHref }}">{{ loop.index }}</a>{% endif %}</li>
+		{%- endfor %}
+		{%- if pagination.href.next %}
+		<li><a href="{{ pagination.href.next }}" rel="next">다음</a></li>
+		{%- endif %}
+	</ul>
+</nav>
+{%- endif %}
