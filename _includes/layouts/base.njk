@@ -10,7 +10,11 @@
 		{%- set pageUrl = page.url | htmlBaseUrl(metadata.url) %}
 		{%- set ogImage = (image or "/img/og/default.jpg") | htmlBaseUrl(metadata.url) %}
 		<link rel="canonical" href="{{ pageUrl }}">
-		{%- for a in alternates %}
+		<link rel="icon" href="/favicon.ico" sizes="any">
+		<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		{%- set altList = alternates if alternates else (page.url | autoAlternates) %}
+		{%- for a in altList %}
 		<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url | htmlBaseUrl(metadata.url) }}">
 		{%- endfor %}
 		<meta property="og:type" content="{% if tags and ("posts" in tags) %}article{% else %}website{% endif %}">
@@ -137,7 +141,7 @@
 							</summary>
 							<ul class="lang-list">
 							{%- for l in languages.list %}
-								<li><a href="{% if l.code == curLang %}{{ page.url }}{% else %}{{ alternates | langUrl(l.code, l.home) }}{% endif %}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == curLang %} aria-current="true"{% endif %}><b>{{ l.short }}</b><span>{{ l.name }}</span></a></li>
+								<li><a href="{% if l.code == curLang %}{{ page.url }}{% else %}{{ altList | langUrl(l.code, l.home) }}{% endif %}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == curLang %} aria-current="true"{% endif %}><b>{{ l.short }}</b><span>{{ l.name }}</span></a></li>
 							{%- endfor %}
 							</ul>
 						</details>
@@ -147,9 +151,26 @@
 		</header>
 
 		<main id="main">
+			{#- Older translated columns have no <h1> in their body; give them one from the page title. #}
+			{%- if title and (page.url | isTranslatedPost) and not ("<h1" in (content | string)) %}
+			<h1>{{ title }}</h1>
+			{%- endif %}
 			<heading-anchors>
 				{{ content | safe }}
 			</heading-anchors>
+
+			{#- Related posts: plain HTML links at the bottom of every column (any language). Empty for non-post pages. #}
+			{%- set relatedPosts = collections | relatedForPage(page.url, 5) %}
+			{%- if relatedPosts.length %}
+			<nav class="related-posts" aria-labelledby="related-posts-title">
+				<h2 id="related-posts-title">{% if lang == "en" %}Related columns{% elif lang == "ja" %}関連コラム{% elif lang == "zh-Hans" or lang == "zh" %}相关专栏{% else %}관련 시술 콘텐츠{% endif %}</h2>
+				<ul>
+				{%- for post in relatedPosts %}
+					<li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+				{%- endfor %}
+				</ul>
+			</nav>
+			{%- endif %}
 		</main>
 
 		<footer>

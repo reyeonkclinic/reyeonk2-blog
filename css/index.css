@@ -363,3 +363,15 @@ header {
 .qr-list li { text-align: center; font-size: 0.85rem; line-height: 1.4; }
 .qr-list img { display: block; width: 100%; max-width: 120px; height: auto; aspect-ratio: 1; object-fit: contain; margin: 0 auto 0.4rem; background: #fff; padding: 4px; border-radius: 4px; }
 @media (max-width: 480px) { .qr-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 18rem; } }
+
+/* Related posts block (bottom of every column) */
+.related-posts { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--color-gray-20); }
+.related-posts h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
+.related-posts ul { margin: 0; padding-left: 1.2em; }
+.related-posts li + li { margin-top: 0.4rem; }
+
+/* Paginated column list */
+.pagination { margin-top: 2rem; }
+.pagination ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.pagination a, .pagination span { display: inline-block; min-width: 2.25rem; padding: 0.35rem 0.75rem; border: 1px solid var(--color-gray-20); text-align: center; text-decoration: none; }
+.pagination [aria-current="page"] { font-weight: 600; border-color: currentColor; }
