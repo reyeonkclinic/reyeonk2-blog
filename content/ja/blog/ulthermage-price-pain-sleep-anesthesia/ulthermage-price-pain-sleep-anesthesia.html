@@ -1,0 +1,485 @@
+---js
+const permalink = "/ja/blog/ulthermage-price-pain-sleep-anesthesia/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "ウルセラとサーマジの違い・料金・痛み・睡眠麻酔まで徹底解説（狎鴎亭 Reyeonk Clinic チェ・ヒョンホ院長）";
+const description = "ウルセラピー プライム（深部）とサーマジFLX（表面）の違い、両方を組み合わせるウルサーマジ、クリニックごとに料金が異なる理由、痛みの管理、600ショット以上で睡眠麻酔をおすすめする理由を、ソウル・狎鴎亭のReyeonk Clinicが解説します。";
+const date = "2026-11-30";
+const alternates = [
+	{ lang: "ko", url: "/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "en", url: "/en/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "ja", url: "/ja/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "zh-Hans", url: "/zh/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "x-default", url: "/blog/ulthermage-price-pain-sleep-anesthesia/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+</style>
+
+<div class="pz">
+	<h1 class="pz-title">ウルセラとサーマジの違い・料金・痛み・睡眠麻酔まで徹底解説（狎鴎亭 Reyeonk Clinic チェ・ヒョンホ院長）</h1>
+	<p class="pz-byline">コラム · Reyeonk Clinic（韓国語の原文を翻訳）</p>
+	<p class="pz-hook">ウルセラとサーマジ、名前は知っていても自分の顔にはどちらが合うでしょう？</p>
+	<p class="pz-lead">こんにちは。狎鴎亭のReyeonk Clinic、チェ・ヒョンホ院長です。カウンセリングで最も多いご質問である、施術の違い、料金、痛み、睡眠麻酔についてまとめました。</p>
+
+	<div class="pz-section">
+		<h2>ポイントまとめ</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>ウルセラピー プライムは「奥」に作用し、たるんだ輪郭を引き上げます</h3>
+				<p>高密度焦点式超音波（HIFU）で筋膜層（SMAS）まで届き、たるんだ輪郭を引き上げるリフティングです。</p>
+			</li>
+			<li>
+				<h3>サーマジFLXは「表面」に作用し、肌を引き締めます</h3>
+				<p>モノポーラ高周波（RF）が真皮層と周囲の線維性組織に作用し、弾力と小じわを整えるタイトニングです。</p>
+			</li>
+			<li>
+				<h3>ウルサーマジは表面と奥を同時にリフティングします</h3>
+				<p>ウルセラピー プライム（奥）とサーマジFLX（表面）を組み合わせ、二重のリフティング効果が期待できます。</p>
+			</li>
+			<li>
+				<h3>痛みは機器よりも個人差とショット数で変わります</h3>
+				<p>どちらが痛いとは言い切れません。600ショット以上では痛みが続いて我慢しにくい場合があるため、睡眠麻酔をおすすめします。</p>
+			</li>
+			<li>
+				<h3>料金は1対1の診断後に決まります</h3>
+				<p>純正チップの使用、施術範囲、麻酔方法、アフターケアによって異なります。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>ウルセラとサーマジの違いは何ですか？</h2>
+		<div class="pz-text"><p>ウルセラは「たるんだ輪郭を引き上げるリフティング」、サーマジは「肌そのものの弾力を引き締めるタイトニング」に特化しています。使うエネルギー源も、作用する深さも大きく異なります。</p></div>
+		<div class="pz-table" style="margin-top: 24px">
+			<table>
+				<thead>
+					<tr><th></th><th>ウルセラピー プライム</th><th>サーマジFLX</th></tr>
+				</thead>
+				<tbody>
+					<tr><th scope="row">エネルギー</th><td>高密度焦点式超音波（HIFU）</td><td>モノポーラ高周波（RF）</td></tr>
+					<tr><th scope="row">作用する層</th><td>深部の支持構造（筋膜層など）</td><td>真皮層と周囲の線維性組織</td></tr>
+					<tr><th scope="row">主な期待効果</th><td>輪郭リフティング（たるみ改善）</td><td>肌の引き締め（密度・小じわ改善）</td></tr>
+					<tr><th scope="row">向いているお悩み</th><td>フェイスラインのたるみ、深部の頬、二重あご</td><td>小じわ、キメの低下、弾力低下</td></tr>
+					<tr><th scope="row">痛みの出方</th><td>奥のほうのチクチク感、重だるさ</td><td>一瞬の熱感、ピリッとした刺激</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 24px">
+			<p>ウルセラは、虫眼鏡で光を集めるように超音波エネルギーを肌の奥の筋膜層（SMAS）まで集中させ、熱凝固点をつくって組織の収縮とコラーゲン再生を促します。リアルタイムの超音波画像で肌の内部を確認しながら施術するため、部位ごとの脂肪の分布や皮膚の厚みに合わせて、精密にエネルギーを届けられます。</p>
+			<p>サーマジは、真皮層と周囲の線維性組織に比較的広い範囲で熱エネルギーを届け、老化したコラーゲンを収縮させ、新しいコラーゲンの生成を促します。サーマジFLXは冷却と振動の機能で、施術中の不快感を和らげる助けになります。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>自分の顔にはどの施術が合いますか？</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>ウルセラが向いている場合</h3>
+				<p>小じわよりも、顔のラインが崩れて下に引っ張られる感じが主なお悩みの場合。崩れたフェイスラインや輪郭、たるんだ頬と深部の頬、二重あごの改善が期待できます。</p>
+			</li>
+			<li>
+				<h3>サーマジが向いている場合</h3>
+				<p>肌が薄くハリがなく見え、小じわが目立ち、表面の弾力が落ちている場合。顔全体の引き締め、目元・口元の小じわ、肌の密度と弾力、毛穴とキメの整えが期待できます。</p>
+			</li>
+			<li>
+				<h3>ウルサーマジが向いている場合</h3>
+				<p>フェイスラインのたるみと小じわが同時にある場合や、輪郭と肌のキメ・密度を一度に整えたい場合。手術によるリフティングに抵抗がある方も検討できます。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>ウルサーマジとは何ですか？</h2>
+		<div class="pz-text">
+			<p><strong>ひとことで言うと、表面（真皮層）と奥（深部の筋膜層）を同時にアプローチし、二重のリフティング効果が期待できる施術です。</strong></p>
+			<p>顔の老化は肌の一層だけで起こるわけではありません。コラーゲンが減って弾力が落ち、脂肪層や支持組織にも変化が生じて輪郭が崩れます。フェイスラインはたるむのに小じわは増え、頬はこけて口元は重たく見えるなど、いくつもの変化が同時に現れることがあります。このような複合的な老化には、1つの機器だけですべてのお悩みに対応するのが難しい場合があります。</p>
+		</div>
+		<ul class="pz-depth">
+			<li><span class="pz-layer">表面</span><h3>サーマジFLX</h3><p>真皮層と周囲の線維性組織に作用し、肌を引き締めて弾力と小じわを整えます。</p></li>
+			<li><span class="pz-layer">奥</span><h3>ウルセラピー プライム</h3><p>筋膜層（SMAS）など深部の組織に作用し、たるんだ輪郭を引き上げます。</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 24px"><p>顔の脂肪が少ない方や、すでに頬がこけている方は、超音波エネルギーを照射する部位と強さをより慎重に決める必要があります。機器の組み合わせよりも、お顔に合わせた施術設計が重要です。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>ウルセラ・サーマジの料金はなぜクリニックごとに違うのですか？</h2>
+		<div class="pz-text"><p>同じ機器でも料金が異なるのは、料金に機器の使用料だけが含まれているわけではないからです。純正チップの使用、施術範囲、医師の施術計画、麻酔方法、アフターケアの内容によって変わります。比較するときは、次の点を確認してください。</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>ウルセラピー プライムとサーマジFLXを実際に使用しているか</h3></li>
+			<li><h3>純正チップを使い、ショット数を正しく照射しているか</h3></li>
+			<li><h3>医師が直接カウンセリングと施術を行うか</h3></li>
+			<li><h3>一人ひとりに合わせたリフティング設計か</h3></li>
+			<li><h3>睡眠麻酔・局所麻酔の費用が含まれているか</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 20px"><p>Reyeonk Clinicでは、純正チップでなかった場合に1億ウォンを賠償する制度を設けており、安心して本来の効果を期待していただけます。ウルセラピー プライムとサーマジFLXを用いたウルサーマジのプログラムを運営しており、12月のイベント価格を下記にまとめました。その他の構成の料金は、カウンセリングでご案内します。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>12月のイベント価格はいくらですか？</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>ウルセラピー プライム600ショット＋サーマジFLX300ショット、またはサーマジFLX600ショット＋ウルセラピー プライム300ショット</h3>
+				<p>睡眠麻酔込み</p>
+				<span class="pz-tag">299万ウォン</span>
+			</li>
+			<li>
+				<h3>アイセラ：アイ ウルセラピー プライム200ショット＋バーチューアイ＋アイトックス</h3>
+				<span class="pz-tag">110万ウォン</span>
+			</li>
+			<li>
+				<h3>ウルセラピー プライム300ショット＋オンダ 6万ジュール</h3>
+				<span class="pz-tag">129万ウォン</span>
+			</li>
+			<li>
+				<h3>ウルセラピー プライム300ショット＋バーチューRF（顔全体）＋リフトックス</h3>
+				<span class="pz-tag">170万ウォン</span>
+			</li>
+			<li>
+				<h3>ウルセラピー プライム300ショット</h3>
+				<span class="pz-tag">99万ウォン</span>
+			</li>
+			<li>
+				<h3>サーマジFLX600ショット＋睡眠麻酔</h3>
+				<span class="pz-tag">195万ウォン</span>
+			</li>
+		</ul>
+		<p class="pz-disclaimer">※ すべてVAT別の価格です。施術範囲とショット数は、1対1の診断後に変わることがあります。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>ウルセラとサーマジ、どちらが痛いですか？</h2>
+		<div class="pz-text"><p>言い切るのは難しいです。同じ機器でも、痛みへの感じやすさ、施術部位、エネルギー設定、麻酔方法によって体感する痛みは変わります。</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li>
+				<h3>ウルセラの痛み</h3>
+				<p>超音波エネルギーが深部の組織に届くとき、チクチクした感じや重だるさが出ることがあります。顎の骨まわりや頬骨など骨に近い部位や、神経の分布によっては、比較的強い刺激を感じる場合があります。</p>
+			</li>
+			<li>
+				<h3>サーマジの痛み</h3>
+				<p>高周波エネルギーが肌に届くときの熱感が主な痛みです。一瞬熱く感じたりピリッとしたりすることがあり、肌の敏感さ、施術部位、エネルギーの強さによって程度が変わります。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>ウルサーマジに睡眠麻酔は必ず必要ですか？</h2>
+		<div class="pz-text">
+			<p>必ずしも必要ではありません。麻酔クリームや局所麻酔、冷却、適切なエネルギー調整によって、睡眠麻酔なしで行う方法もあります。Reyeonk Clinicでは、お客様の状態に応じて、超音波画像で周囲の解剖学的構造を確認しながら行う超音波ガイド下の局所麻酔も検討しています。施術中の痛みの負担を減らすための方法です。</p>
+			<p>ただし、600ショット以上の施術では痛みが続き、我慢しにくい場合があります。痛みに敏感な方には、睡眠麻酔をおすすめします。</p>
+		</div>
+		<h3 style="margin-top: 28px; font-size: 1.1rem">安全な睡眠麻酔のための当院の原則</h3>
+		<ul class="pz-list" style="margin-top: 12px">
+			<li>
+				<h3>安全装置を備えた手術室でのみ行います</h3>
+			</li>
+			<li>
+				<h3>酸素飽和度などを丁寧に確認しながら行います</h3>
+			</li>
+			<li>
+				<h3>当日の睡眠麻酔は難しいです</h3>
+				<p>手術室の予約と、服用中のお薬の確認などの注意事項を守るためです。</p>
+			</li>
+			<li>
+				<h3>睡眠麻酔をご希望の場合は、ご予約時にお伝えください</h3>
+				<p>可否を必ずご確認ください。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1対1のオーダーメイド設計とは何ですか？</h2>
+		<div class="pz-text">
+			<p>同じ機器でも、医師の解剖学的な理解と設計によって結果は変わります。脂肪が多いお顔には、深部の頬と二重あごの脂肪層を狙って輪郭を整える設計が必要です。脂肪が少なく肌が薄いお顔には、頬のこけを防ぎながら真皮層の弾力を満たす方向にエネルギーを調整します。</p>
+			<p>狎鴎亭のReyeonk Clinicでは、イ・ドゥチャン代表院長、キム・ヒョンス院長、チェ・ヒョンホ院長が、施術前に次の項目を直接診断します。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>部位ごとの皮膚の厚みと弾力</h3></li>
+			<li><h3>顔の脂肪の量とたるみの方向</h3></li>
+			<li><h3>すでにこけている頬の有無と頬骨の張り出し具合</h3></li>
+			<li><h3>目元・口元の小じわの分布と過去のリフティング歴</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 20px"><p>16年以上のリフティング経験をもとに、画一的なショット数ではなく、お顔の構造に本当に必要なエネルギー配分を設計します。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>ゴウリ（GOURI）スキンブースターはウルサーマジと併用できますか？</h2>
+		<div class="pz-text"><p>ウルセラとサーマジがエネルギーでたるんだラインと肌の弾力を整えるのに対し、ゴウリ（GOURI）スキンブースターは、コラーゲンの生成そのものを促す液状のPCL（ポリカプロラクトン）コラーゲンスティミュレーターです。真皮層がかなり薄くなっている場合や、ウルサーマジと合わせて肌の密度と小じわへの効果を高めたい場合に、併用を検討できます。エネルギー機器と注入施術の併用の可否と適切な間隔は、医師の診断で決めるのが安全です。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>よくある質問</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>ウルセラとサーマジ、どちらか1つを選ぶなら？</h3>
+				<p>輪郭のたるみ（フェイスライン、二重あご、深部の頬）が悩みならウルセラ、肌が薄くなり小じわ・毛穴・弾力低下が悩みならサーマジをまず検討します。両方のお悩みがある場合はウルサーマジが適しています。</p>
+			</li>
+			<li>
+				<h3>効果はいつから現れ、どのくらい続きますか？</h3>
+				<p>施術直後は組織の収縮による初期の変化を感じられることがあります。本格的なコラーゲンのリモデリング効果は、ウルセラで約2〜3か月、サーマジで約3〜6か月かけて徐々に現れます。持続期間は老化のスピードやケアによって異なり、通常は6か月から1年以上です。</p>
+			</li>
+			<li>
+				<h3>睡眠麻酔なしで受けると効果が下がりますか？</h3>
+				<p>いいえ。麻酔の方法そのものがリフティング効果を下げることはありません。ただし、痛みに耐えられず推奨エネルギーを十分に照射できないと結果に影響することがあるため、超音波ガイド下の局所麻酔や睡眠麻酔など、ご自身に合った痛みの調整方法を選ぶことが大切です。600ショット以上の施術では睡眠麻酔をおすすめします。当日の睡眠麻酔は難しいため、ご予約時にお伝えください。</p>
+			</li>
+			<li>
+				<h3>ウルサーマジの料金はなぜカウンセリングで確認が必要ですか？</h3>
+				<p>お顔の面積、たるみの程度、皮膚の厚みによって、必要なウルセラ・サーマジのショット数と麻酔方法が異なるためです。正確な料金は、1対1の診断後にオーダーメイドのショット数を設計して初めて算出できます。</p>
+			</li>
+			<li>
+				<h3>施術後の副作用や注意点は？</h3>
+				<p>一時的な赤み、腫れ、重だるさ、細かな内出血が出ることがあり、多くは数日以内に和らぎます。まれにやけど、頬のこけ、一時的な感覚の異常が起こる場合があるため、純正チップの使用と、経験豊富な医師によるエネルギー調整が重要です。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>執筆者とクリニックの情報</h2>
+		<div class="pz-text"><p>Reyeonk Clinicのチェ・ヒョンホ院長は、レーザー・美容施術を直接カウンセリングし、施術しています。韓国の3つの学会（レーザー皮膚毛髪、美容形成レーザー医学、肥満美容）の正会員であり、フィラー学会の準会員です。Reyeonk Clinicは、担当医がカウンセリングから施術、仕上げまで責任を持つ1対1の専任医制度を運営しています。</p></div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">ウルセラもサーマジも、機器と同じくらい施術設計が大切です。</p>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>ウルセラピー プライム＆サーマジFLXの純正チップを正しい数で使用</h3></li>
+			<li><h3>純正チップでなかった場合は1億ウォンの賠償制度</h3></li>
+			<li><h3>医師が直接カウンセリングし、顔の解剖学的構造に基づく1対1のオーダーメイド設計</h3></li>
+			<li><h3>超音波ガイド下の局所麻酔や睡眠麻酔など、患者様に合わせた痛みケア</h3></li>
+			<li><h3>過剰な施術はせず、今の肌状態に本当に必要な施術のみご提案</h3></li>
+		</ul>
+		<p class="pz-invite">料金や効果、痛みが気になって決めかねていらしたら、まず医師との丁寧なカウンセリングで、ご自身の肌に最も合うリフティングプランをご確認ください。16年以上のリフティング経験で結果を出す、狎鴎亭のReyeonk Clinicです。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル特別市江南区彦州路172キル64<br>地下1階・3階・4階<br>狎鴎亭ロデオ駅6番出口から徒歩5分</dd>
+				<dt>電話</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">番号をコピー</button></dd>
+				<dt>カカオトーク</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">1対1チャット</a></dd>
+				<dt>ウェブサイト</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 施術効果と持続期間は個人差があります。一時的な赤み、腫れ、重だるさ、内出血が出ることがあるため、必ず医師と十分にご相談のうえ決定してください。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "ウルセラとサーマジの違い・料金・痛み・睡眠麻酔まで徹底解説（狎鴎亭 Reyeonk Clinic チェ・ヒョンホ院長）",
+   "description": "ウルセラピー プライム（深部）とサーマジFLX（表面）の違い、両方を組み合わせるウルサーマジ、クリニックごとに料金が異なる理由、痛みの管理、600ショット以上で睡眠麻酔をおすすめする理由を、ソウル・狎鴎亭のReyeonk Clinicが解説します。",
+   "inLanguage": "ja",
+   "datePublished": "2026-11-30",
+   "dateModified": "2026-11-30",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/ulthermage-price-pain-sleep-anesthesia/",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic"
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "ja",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ウルセラとサーマジ、どちらか1つを選ぶなら？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "輪郭のたるみ（フェイスライン、二重あご、深部の頬）が悩みならウルセラ、肌が薄くなり小じわ・毛穴・弾力低下が悩みならサーマジをまず検討します。両方のお悩みがある場合はウルサーマジが適しています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "効果はいつから現れ、どのくらい続きますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術直後は組織の収縮による初期の変化を感じられることがあります。本格的なコラーゲンのリモデリング効果は、ウルセラで約2〜3か月、サーマジで約3〜6か月かけて徐々に現れます。持続期間は老化のスピードやケアによって異なり、通常は6か月から1年以上です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "睡眠麻酔なしで受けると効果が下がりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。麻酔の方法そのものがリフティング効果を下げることはありません。ただし、痛みに耐えられず推奨エネルギーを十分に照射できないと結果に影響することがあるため、超音波ガイド下の局所麻酔や睡眠麻酔など、ご自身に合った痛みの調整方法を選ぶことが大切です。600ショット以上の施術では睡眠麻酔をおすすめします。当日の睡眠麻酔は難しいため、ご予約時にお伝えください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ウルサーマジの料金はなぜカウンセリングで確認が必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "お顔の面積、たるみの程度、皮膚の厚みによって、必要なウルセラ・サーマジのショット数と麻酔方法が異なるためです。正確な料金は、1対1の診断後にオーダーメイドのショット数を設計して初めて算出できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "施術後の副作用や注意点は？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "一時的な赤み、腫れ、重だるさ、細かな内出血が出ることがあり、多くは数日以内に和らぎます。まれにやけど、頬のこけ、一時的な感覚の異常が起こる場合があるため、純正チップの使用と、経験豊富な医師によるエネルギー調整が重要です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	var label = btn.textContent;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = label; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { reset(); }, fallback);
+		} catch (err) { fallback(); }
+	});
+})();
+</script>

@@ -1,0 +1,485 @@
+---js
+const permalink = "/en/blog/ulthermage-price-pain-sleep-anesthesia/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Ulthera vs Thermage: Price, Pain and Sleep Anesthesia Explained (by Dr. Choi Hyunho, Reyeonk Clinic, Apgujeong)";
+const description = "How Ultherapy PRIME (deep) and Thermage FLX (surface) differ, what Ulthermage does, why prices vary between clinics, how pain is managed and when sleep anesthesia is advised at 600 shots or more, explained by Reyeonk Clinic in Apgujeong, Seoul.";
+const date = "2026-11-30";
+const alternates = [
+	{ lang: "ko", url: "/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "en", url: "/en/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "ja", url: "/ja/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "zh-Hans", url: "/zh/blog/ulthermage-price-pain-sleep-anesthesia/" },
+	{ lang: "x-default", url: "/blog/ulthermage-price-pain-sleep-anesthesia/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+</style>
+
+<div class="pz">
+	<h1 class="pz-title">Ulthera vs Thermage: Price, Pain and Sleep Anesthesia Explained (by Dr. Choi Hyunho, Reyeonk Clinic, Apgujeong)</h1>
+	<p class="pz-byline">Column · Reyeonk Clinic (originally published in Korean)</p>
+	<p class="pz-hook">Ulthera and Thermage sound familiar, but which one suits your face?</p>
+	<p class="pz-lead">Hello, I am Dr. Choi Hyunho of Reyeonk Clinic in Apgujeong. This article answers the questions we hear most in consultations: how the treatments differ, price, pain and sleep anesthesia.</p>
+
+	<div class="pz-section">
+		<h2>Key points</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Ultherapy PRIME works deep, lifting sagging contours</h3>
+				<p>Using high-intensity focused ultrasound (HIFU), it reaches the fascia layer (SMAS) to lift a sagging contour.</p>
+			</li>
+			<li>
+				<h3>Thermage FLX works on the surface, tightening skin</h3>
+				<p>Using monopolar radiofrequency (RF), it acts on the dermis and surrounding fibrous tissue to improve elasticity and fine lines.</p>
+			</li>
+			<li>
+				<h3>Ulthermage lifts the surface and the depth at the same time</h3>
+				<p>Combining Ultherapy PRIME (deep) with Thermage FLX (surface) is expected to give a double lifting effect.</p>
+			</li>
+			<li>
+				<h3>Pain depends on the person and the shot count, not just the device</h3>
+				<p>It is hard to say one is more painful. At 600 shots or more, ongoing pain can be hard to tolerate, so sleep anesthesia is recommended.</p>
+			</li>
+			<li>
+				<h3>Price is set after a one-to-one assessment</h3>
+				<p>It varies by genuine tips, treatment area, anesthesia method and aftercare.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>How do Ulthera and Thermage differ?</h2>
+		<div class="pz-text"><p>Ulthera focuses on lifting a sagging contour, while Thermage focuses on tightening the skin itself. The energy source and the depth of action are completely different.</p></div>
+		<div class="pz-table" style="margin-top: 24px">
+			<table>
+				<thead>
+					<tr><th></th><th>Ultherapy PRIME</th><th>Thermage FLX</th></tr>
+				</thead>
+				<tbody>
+					<tr><th scope="row">Energy</th><td>High-intensity focused ultrasound (HIFU)</td><td>Monopolar radiofrequency (RF)</td></tr>
+					<tr><th scope="row">Target layer</th><td>Deep supporting structures (fascia/SMAS)</td><td>Dermis and surrounding fibrous tissue</td></tr>
+					<tr><th scope="row">Main expected effect</th><td>Contour lifting (sagging)</td><td>Skin tightening (density, fine lines)</td></tr>
+					<tr><th scope="row">Suited to</th><td>Jawline sagging, deep cheeks, double chin</td><td>Fine lines, rough texture, reduced elasticity</td></tr>
+					<tr><th scope="row">Pain pattern</th><td>Deep tingling, dull aching</td><td>Brief heat, prickling</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 24px">
+			<p>Ultherapy gathers ultrasound energy, like focusing light with a magnifying glass, deep into the fascia layer (SMAS) to create thermal coagulation points and trigger tissue contraction and collagen regeneration. Real-time ultrasound imaging lets the doctor see the layers of the skin while treating, so energy can be delivered precisely to match fat distribution and skin thickness in each area.</p>
+			<p>Thermage delivers heat over a relatively wide area of the dermis and surrounding fibrous tissue, contracting aged collagen and promoting new collagen. Thermage FLX has cooling and vibration functions that can help reduce discomfort during treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Which treatment suits my face?</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>When Ulthera suits</h3>
+				<p>When a blurring face line and a sagging feeling are the main concern rather than fine lines. It is expected to help a collapsing jawline and contour, sagging cheeks and deep cheeks, and double chin.</p>
+			</li>
+			<li>
+				<h3>When Thermage suits</h3>
+				<p>When skin is thin and looks slack, fine lines stand out and surface elasticity has dropped. It is expected to help whole-face tightening, fine lines around the eyes and mouth, skin density and elasticity, and pores and texture.</p>
+			</li>
+			<li>
+				<h3>When Ulthermage suits</h3>
+				<p>When jawline sagging and fine lines occur together, or you want contour and skin texture and density addressed at once. It can also be considered if surgical lifting feels like too much.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What is Ulthermage?</h2>
+		<div class="pz-text">
+			<p><strong>In one line: it targets the surface (dermis) and the depth (deep fascia) at the same time, so a double lifting effect can be expected.</strong></p>
+			<p>Facial aging does not happen in a single layer. Collagen decreases and elasticity falls, while the fat layer and supporting tissue change and the contour collapses. The jawline may sag while fine lines increase, and cheeks may hollow while the area around the mouth looks heavier. For this kind of combined aging, one device alone may not solve every concern.</p>
+		</div>
+		<ul class="pz-depth">
+			<li><span class="pz-layer">Surface</span><h3>Thermage FLX</h3><p>Acts on the dermis and surrounding fibrous tissue to tighten skin and improve elasticity and fine lines.</p></li>
+			<li><span class="pz-layer">Deep</span><h3>Ultherapy PRIME</h3><p>Acts on deep tissue such as the fascia layer (SMAS) to lift a sagging contour.</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 24px"><p>If you have little facial fat or already have hollow cheeks, the areas and intensity of ultrasound energy need to be decided more carefully. What matters more than the combination of devices is a plan designed for your face.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Why do Ulthera and Thermage prices differ between clinics?</h2>
+		<div class="pz-text"><p>Prices differ even with the same devices because the price is not only the device fee. It can reflect genuine tips, treatment area, the doctor&#x27;s treatment plan, anesthesia method and aftercare. When comparing, check the following.</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>Whether Ultherapy PRIME and Thermage FLX are actually used</h3></li>
+			<li><h3>Whether genuine tips are used and the shot count is delivered in full</h3></li>
+			<li><h3>Whether the doctor personally consults and treats</h3></li>
+			<li><h3>Whether the lifting plan is designed for you individually</h3></li>
+			<li><h3>Whether sleep anesthesia and local anesthesia fees are included</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 20px"><p>At Reyeonk Clinic, if a tip is not genuine we offer a KRW 100 million compensation policy, so you can expect proper results with confidence. We run Ulthermage programs with Ultherapy PRIME and Thermage FLX, and the December offers are listed below. Prices for other plans can be confirmed at consultation.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>What are the December offer prices?</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Ultherapy PRIME 600 shots + Thermage FLX 300 shots, or Thermage FLX 600 shots + Ultherapy PRIME 300 shots</h3>
+				<p>Sleep anesthesia included</p>
+				<span class="pz-tag">KRW 2,990,000</span>
+			</li>
+			<li>
+				<h3>Eyesera: Eye Ultherapy PRIME 200 shots + Virtue Eye + Eye Tox</h3>
+				<span class="pz-tag">KRW 1,100,000</span>
+			</li>
+			<li>
+				<h3>Ultherapy PRIME 300 shots + Onda 60,000 joules</h3>
+				<span class="pz-tag">KRW 1,290,000</span>
+			</li>
+			<li>
+				<h3>Ultherapy PRIME 300 shots + Virtue RF (whole face) + Lift Tox</h3>
+				<span class="pz-tag">KRW 1,700,000</span>
+			</li>
+			<li>
+				<h3>Ultherapy PRIME 300 shots</h3>
+				<span class="pz-tag">KRW 990,000</span>
+			</li>
+			<li>
+				<h3>Thermage FLX 600 shots + sleep anesthesia</h3>
+				<span class="pz-tag">KRW 1,950,000</span>
+			</li>
+		</ul>
+		<p class="pz-disclaimer">Note: All prices exclude VAT. The treatment area and shot count may change after a one-to-one assessment.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Which is more painful, Ulthera or Thermage?</h2>
+		<div class="pz-text"><p>It is hard to say. Pain varies with pain sensitivity, treatment area, energy settings and anesthesia method, even with the same device.</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li>
+				<h3>Ulthera pain</h3>
+				<p>Ultrasound energy reaching deep tissue can feel tingling and dull. Areas close to bone, such as around the jawbone and cheekbones, and nerve distribution can cause a relatively strong sensation.</p>
+			</li>
+			<li>
+				<h3>Thermage pain</h3>
+				<p>The main sensation is heat from radiofrequency energy. It can feel suddenly hot or prickly, and the degree varies with skin sensitivity, area and energy level.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Is sleep anesthesia really necessary for Ulthermage?</h2>
+		<div class="pz-text">
+			<p>It is not always necessary. Numbing cream, local anesthesia, cooling and appropriate energy adjustment can allow treatment without sleep anesthesia. Depending on your condition, Reyeonk Clinic also considers ultrasound-guided local anesthesia, in which the surrounding anatomy is checked on ultrasound while the anesthetic is given, as a way to reduce pain during treatment.</p>
+			<p>However, at 600 shots or more, ongoing pain can be hard to tolerate. If you are sensitive to pain, we recommend sleep anesthesia.</p>
+		</div>
+		<h3 style="margin-top: 28px; font-size: 1.1rem">Our principles for safe sleep anesthesia</h3>
+		<ul class="pz-list" style="margin-top: 12px">
+			<li>
+				<h3>Only in an operating room equipped with safety devices</h3>
+			</li>
+			<li>
+				<h3>We monitor oxygen saturation and other vital signs carefully</h3>
+			</li>
+			<li>
+				<h3>Same-day sleep anesthesia is difficult</h3>
+				<p>Operating room booking and checks on the medicines you take must be respected.</p>
+			</li>
+			<li>
+				<h3>If you want sleep anesthesia, tell us when you book</h3>
+				<p>Please confirm availability at the time of reservation.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What does one-to-one custom design mean?</h2>
+		<div class="pz-text">
+			<p>Results differ with the doctor&#x27;s anatomical understanding and design, even with the same device. A face with more fat needs a plan that targets the fat layer of the deep cheeks and double chin to refine the contour. A face with little fat and thin skin needs energy adjusted to avoid hollowing the cheeks while filling out dermal elasticity.</p>
+			<p>At Reyeonk Clinic in Apgujeong, Dr. Lee Doochan, Dr. Kim Hyunsu and Dr. Choi Hyunho personally assess the following before treatment.</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>Skin thickness and elasticity in each area</h3></li>
+			<li><h3>Amount of facial fat and direction of sagging</h3></li>
+			<li><h3>Existing hollow cheeks and cheekbone prominence</h3></li>
+			<li><h3>Distribution of fine lines around the eyes and mouth and any history of lifting</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 20px"><p>Based on more than 16 years of lifting experience, we design the energy distribution your facial structure actually needs, rather than applying a uniform shot count.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Gouri skin booster: can it be combined with Ulthermage?</h2>
+		<div class="pz-text"><p>While Ulthera and Thermage use energy to lift sagging lines and elasticity, Gouri skin booster is a liquid PCL (polycaprolactone) collagen stimulator that promotes collagen production itself. It can be considered together with Ulthermage when the dermis has become very thin or when you want to add to the effect on skin density and fine lines. Whether to combine an energy device with an injection, and the right interval, are best decided by a doctor&#x27;s assessment.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>If I choose only one, Ulthera or Thermage?</h3>
+				<p>If contour sagging (jawline, double chin, deep cheeks) is your concern, Ulthera is considered first. If skin has thinned and fine lines, pores and reduced elasticity are the concern, Thermage is considered first. If you have both, Ulthermage is suitable.</p>
+			</li>
+			<li>
+				<h3>When do the effects appear and how long do they last?</h3>
+				<p>You may notice initial change from tissue contraction right after treatment. Full collagen remodeling appears gradually over about 2–3 months for Ulthera and about 3–6 months for Thermage. Duration depends on your aging speed and care, and usually lasts 6 months to 1 year or more.</p>
+			</li>
+			<li>
+				<h3>Does having treatment without sleep anesthesia reduce the effect?</h3>
+				<p>No. The anesthesia method itself does not reduce the lifting effect. However, if pain is too hard to bear and the recommended energy cannot be delivered, results can be affected, so choose the pain control method that suits you, such as ultrasound-guided local anesthesia or sleep anesthesia. At 600 shots or more we recommend sleep anesthesia; same-day sleep anesthesia is difficult, so please tell us when you book.</p>
+			</li>
+			<li>
+				<h3>Why can the Ulthermage price only be confirmed at consultation?</h3>
+				<p>The number of Ulthera and Thermage shots and the anesthesia method differ with your face area, degree of sagging and skin thickness. An accurate price can only be set after a one-to-one assessment and a custom shot plan.</p>
+			</li>
+			<li>
+				<h3>What side effects or precautions should I know about?</h3>
+				<p>Temporary redness, swelling, aching and minor bruising may occur and usually ease within a few days. Rarely, burns, hollowed cheeks or temporary changes in sensation can occur, so genuine tips and careful energy control by an experienced doctor are important.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>About the author and the clinic</h2>
+		<div class="pz-text"><p>Dr. Choi Hyunho of Reyeonk Clinic personally consults and performs laser and aesthetic treatments. He is a regular member of three Korean academic societies (laser dermatology and hair, aesthetic and plastic laser medicine, and obesity aesthetics) and an associate member of the Korean filler society. Reyeonk Clinic runs a one-to-one dedicated doctor system, in which your doctor is responsible from consultation through treatment to completion.</p></div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">With Ulthera and Thermage, the treatment design matters as much as the device.</p>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>Genuine Ultherapy PRIME and Thermage FLX tips, used in the correct number</h3></li>
+			<li><h3>KRW 100 million compensation policy if a tip is not genuine</h3></li>
+			<li><h3>Doctor-led consultation and one-to-one custom design based on facial anatomy</h3></li>
+			<li><h3>Patient-tailored pain care, including ultrasound-guided local anesthesia and sleep anesthesia</h3></li>
+			<li><h3>Only the treatments your skin truly needs, with no overtreatment</h3></li>
+		</ul>
+		<p class="pz-invite">If price, effect or pain has kept you from deciding, first confirm the lifting plan that best suits your skin through a detailed consultation with our doctors. Reyeonk Clinic in Apgujeong, backed by more than 16 years of lifting experience.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul<br>B1, 3F and 4F<br>5-minute walk from Apgujeong Rodeo Station, Exit 6</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">One-to-one chat</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">Note: Treatment results and duration vary between individuals. Temporary redness, swelling, aching and bruising may occur, so please consult our medical team fully before deciding.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Ulthera vs Thermage: Price, Pain and Sleep Anesthesia Explained (by Dr. Choi Hyunho, Reyeonk Clinic, Apgujeong)",
+   "description": "How Ultherapy PRIME (deep) and Thermage FLX (surface) differ, what Ulthermage does, why prices vary between clinics, how pain is managed and when sleep anesthesia is advised at 600 shots or more, explained by Reyeonk Clinic in Apgujeong, Seoul.",
+   "inLanguage": "en",
+   "datePublished": "2026-11-30",
+   "dateModified": "2026-11-30",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/ulthermage-price-pain-sleep-anesthesia/",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic"
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "If I choose only one, Ulthera or Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If contour sagging (jawline, double chin, deep cheeks) is your concern, Ulthera is considered first. If skin has thinned and fine lines, pores and reduced elasticity are the concern, Thermage is considered first. If you have both, Ulthermage is suitable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do the effects appear and how long do they last?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may notice initial change from tissue contraction right after treatment. Full collagen remodeling appears gradually over about 2–3 months for Ulthera and about 3–6 months for Thermage. Duration depends on your aging speed and care, and usually lasts 6 months to 1 year or more."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does having treatment without sleep anesthesia reduce the effect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The anesthesia method itself does not reduce the lifting effect. However, if pain is too hard to bear and the recommended energy cannot be delivered, results can be affected, so choose the pain control method that suits you, such as ultrasound-guided local anesthesia or sleep anesthesia. At 600 shots or more we recommend sleep anesthesia; same-day sleep anesthesia is difficult, so please tell us when you book."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why can the Ulthermage price only be confirmed at consultation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The number of Ulthera and Thermage shots and the anesthesia method differ with your face area, degree of sagging and skin thickness. An accurate price can only be set after a one-to-one assessment and a custom shot plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What side effects or precautions should I know about?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Temporary redness, swelling, aching and minor bruising may occur and usually ease within a few days. Rarely, burns, hollowed cheeks or temporary changes in sensation can occur, so genuine tips and careful energy control by an experienced doctor are important."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	var label = btn.textContent;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = label; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { reset(); }, fallback);
+		} catch (err) { fallback(); }
+	});
+})();
+</script>
