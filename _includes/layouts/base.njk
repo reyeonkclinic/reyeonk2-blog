@@ -30,7 +30,7 @@
 			"name": "리연케이의원",
 			"alternateName": ["리연케이클리닉", "ReyeonK Clinic"],
 			"description": "압구정로데오역 인근 리프팅·스킨케어·쁘띠 시술 클리닉. 2009년 개원, 원장 직접 상담·시술.",
-			"url": "https://reyeonk.co.kr",
+			"url": "https://reyeonk2.com/",
 			"image": "https://reyeonk2.com/img/og/default.jpg",
 			"telephone": "+82-2-558-5581",
 			"foundingDate": "2009",
@@ -105,7 +105,7 @@
 
 			{#- Read more about `eleventy-navigation` at https://www.11ty.dev/docs/plugins/navigation/ #}
 			<nav>
-				<h2 class="visually-hidden">Top level navigation menu</h2>
+				<h2 class="visually-hidden">{% if lang == "en" %}Top level navigation menu{% elif lang == "ja" %}メインメニュー{% elif lang == "zh-Hans" %}主导航菜单{% else %}주요 메뉴{% endif %}</h2>
 				<ul class="nav">
 				{%- if lang == "en" %}
 					<li class="nav-item"><a href="/en/"{% if page.url == "/en/" %} aria-current="page"{% endif %}>Home</a></li>
