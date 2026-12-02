@@ -22,6 +22,8 @@
 		<meta property="og:image" content="{{ ogImage }}">
 		<meta name="twitter:card" content="summary_large_image">
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
+		{#- 홈 화면은 자체 MedicalClinic 스키마를 가지고 있으므로 공통 블록을 중복해서 넣지 않는다 #}
+		{%- if page.url not in ["/", "/en/", "/ja/", "/zh/"] %}
 		<script type="application/ld+json" eleventy:ignore>
 		{
 			"@context": "https://schema.org",
@@ -58,6 +60,7 @@
 			]
 		}
 		</script>
+		{%- endif %}
 
 		{#- Page-specific extra <head> markup (e.g. structured data), set as `headExtra` in a page's data #}
 		{%- if headExtra %}
