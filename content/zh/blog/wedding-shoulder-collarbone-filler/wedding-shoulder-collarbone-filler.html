@@ -142,6 +142,10 @@ const alternates = [
 .pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
 .pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+
+.pz-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; max-width: 44rem; }
+.pz-duo img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+@media (max-width: 480px) { .pz-duo { grid-template-columns: 1fr; } }
 </style>
 <div class="pz">
 	<p class="pz-hook">拍婚纱照之前，在意自己的肩部线条吗？</p>
@@ -165,6 +169,11 @@ const alternates = [
 		<div class="pz-text" style="margin-top: 20px">
 			<p>并不是量越多越好。过量反而可能显得不自然，所以只注入需要的量很重要。</p>
 		</div>
+	</div>
+
+	<div class="pz-duo">
+		<img src="./img/shoulder-filler-before-after.jpg" alt="肩部填充施术前后照片（效果因人而异）" width="800" height="1000">
+		<img src="./img/collarbone-filler-before-after.jpg" alt="锁骨填充施术前后照片（效果因人而异）" width="800" height="1000">
 	</div>
 
 	<div class="pz-section">

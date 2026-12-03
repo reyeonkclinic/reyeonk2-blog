@@ -142,6 +142,10 @@ const alternates = [
 .pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
 .pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+
+.pz-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; max-width: 44rem; }
+.pz-duo img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+@media (max-width: 480px) { .pz-duo { grid-template-columns: 1fr; } }
 </style>
 <div class="pz">
 	<p class="pz-hook">Is your shoulder line on your mind before the wedding shoot?</p>
@@ -165,6 +169,11 @@ const alternates = [
 		<div class="pz-text" style="margin-top: 20px">
 			<p>More is not better. Too much can look unnatural, so it is important to use only what is needed.</p>
 		</div>
+	</div>
+
+	<div class="pz-duo">
+		<img src="./img/shoulder-filler-before-after.jpg" alt="Shoulder filler before and after photo (results vary by individual)" width="800" height="1000">
+		<img src="./img/collarbone-filler-before-after.jpg" alt="Collarbone filler before and after photo (results vary by individual)" width="800" height="1000">
 	</div>
 
 	<div class="pz-section">
