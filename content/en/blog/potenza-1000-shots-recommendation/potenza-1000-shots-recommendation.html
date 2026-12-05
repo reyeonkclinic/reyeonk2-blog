@@ -1,0 +1,365 @@
+---js
+const permalink = "/en/blog/potenza-1000-shots-recommendation/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Potenza 1,000 Shots: How Many Shots Do You Need for Pore Reduction? (Gangnam, Seoul, Korea)";
+const description = "How many Potenza shots do you need for pore reduction? A Gangnam, Seoul dermatology clinic explains what shot count means, why we recommend 1,000 shots for the full face, and our December 1000-Tenja event.";
+const date = "2026-12-05";
+const alternates = [
+	{ lang: "ko", url: "/blog/potenza-1000-shots-recommendation/" },
+	{ lang: "en", url: "/en/blog/potenza-1000-shots-recommendation/" },
+	{ lang: "ja", url: "/ja/blog/potenza-1000-shots-recommendation/" },
+	{ lang: "zh-Hans", url: "/zh/blog/potenza-1000-shots-recommendation/" },
+	{ lang: "x-default", url: "/blog/potenza-1000-shots-recommendation/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+</style>
+<div class="pz">
+	<p class="pz-hook">With Potenza, what matters is not the number of shots but how well it is planned for your skin.</p>
+	<p class="pz-lead">When you research pore-reduction treatments, Potenza comes up again and again. But then the questions start: how many shots do I need, and are more shots always better? Reyeonk Clinic, a dermatology clinic in Gangnam, Seoul, Korea, explains what shot count means and why we recommend 1,000 shots for the full face.</p>
+	<div class="pz-summary">
+		<strong>Summary</strong>
+		<ul>
+			<li>Shot count is a measure of treatment coverage and energy distribution in Potenza. More is not automatically better; it needs to suit the treatment area and your skin condition.</li>
+			<li>To treat the whole face evenly, 1,000 shots is a common reference point, and Reyeonk Clinic recommends 1,000 shots for the full face.</li>
+			<li>Even with the same 1,000 shots, the tip, depth and energy level change the result, so a consultation with our doctors comes first.</li>
+		</ul>
+	</div>
+	<p class="pz-note">This article is a translation of an article originally written in Korean by Reyeonk Clinic.</p>
+
+	<div class="pz-section">
+		<h2>What exactly does “shot count” mean in Potenza?</h2>
+		<div class="pz-text">
+			<p>Potenza is a pore-reduction laser (microneedle RF) treatment that delivers radiofrequency energy to the skin through fine needle tips. The shot count is the number of times that energy is delivered to the skin.</p>
+			<p>Many people ask “how many shots?” before Ulthera or Thermage, but with Potenza the question is often skipped and it is simply called “one Potenza session”. Even within “one session”, coverage and density change with the number of shots, so it is worth confirming the shot count at your consultation.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Are more shots better?</h2>
+		<div class="pz-text">
+			<p>Not necessarily. Shot count is less about putting in as many as possible and more about delivering the right amount evenly to the areas that need it.</p>
+		</div>
+		<ul class="pz-bullets">
+			<li>Too few shots make it hard to treat the whole face evenly, and it can feel like only some areas were treated.</li>
+			<li>Too many shots can overlap energy in the same area and increase redness and recovery burden.</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 16px">
+			<p>What matters is not a single number but <b>how the shots are distributed by area</b>. We plan it by treating the cheeks and nose area, where pores are most visible, more densely, and lowering the intensity on sensitive areas.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Why do we recommend 1,000 shots for the full face?</h2>
+		<div class="pz-text">
+			<p>Reyeonk Clinic recommends Potenza 1,000 shots when treating the whole face.</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 16px">
+			<li><h3>To cover the whole face evenly</h3><p>Delivering energy evenly across the forehead, cheeks, nose and chin requires a certain minimum number of shots.</p></li>
+			<li><h3>To leave room to distribute by area</h3><p>We can treat areas with larger pores more densely and sensitive areas more lightly.</p></li>
+			<li><h3>To reduce the limits of partial treatment</h3><p>If only part of the face is treated, a difference in skin texture between treated and untreated areas may be noticeable.</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top: 16px">
+			<p>However, if your pores are limited to certain areas or your skin is very sensitive, we may plan a different number of shots. 1,000 shots is a recommendation for the full face, not a number we apply to everyone.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>As important as shot count: the tip, depth and energy level</h2>
+		<div class="pz-text">
+			<p>Even with the same 1,000 shots, the treatment direction changes with which tip is used, at what depth, and at what energy level.</p>
+		</div>
+		<ul class="pz-bullets">
+			<li>Whether pores and oil are your main concern</li>
+			<li>Whether texture and firmness are your concern</li>
+			<li>Whether you have redness or sensitive skin</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 16px">
+			<p>We choose the tip and settings based on these points. So rather than choosing a clinic by shot count alone, we suggest checking whether the plan is designed after looking at your skin. For more on tip selection, see our article <a href="/en/blog/potenza-1000-shots-tip-selection/">Potenza 1,000 Shots: How Tip Choice Changes the Result</a>.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>What is recovery like?</h2>
+		<ul class="pz-bullets" style="margin-top: 0">
+			<li>Right after treatment you may have redness, a tingling sensation and mild warmth, which usually settle within a few days.</li>
+			<li>If thin flakes appear, do not peel them off; moisturise and use sun protection.</li>
+			<li>For about a week, we suggest avoiding saunas, strenuous exercise, alcohol and smoking.</li>
+		</ul>
+		<p class="pz-note">Results and recovery time vary from person to person.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>December event: 1000-Tenja</h2>
+		<div class="pz-event">
+			<div class="pz-label">DECEMBER EVENT</div>
+			<h3>1000-Tenja (Potenza 1,000 shots + skin botox)</h3>
+			<div class="pz-big"><strong>390,000 KRW</strong><span>VAT not included</span></div>
+			<p class="pz-note">The final plan may change after consultation depending on treatment area, tip combination and your skin condition.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions</h2>
+		<ul class="pz-list">
+			<li><h3>Is 1,000 shots enough for the whole face?</h3><p>It is the number of shots we recommend for a typical full-face treatment. Our doctors adjust it after a consultation depending on your skin condition.</p></li>
+			<li><h3>My pores are only in one area. Do I still need 1,000 shots?</h3><p>No. If the area is limited, we plan the treatment to match.</p></li>
+			<li><h3>Is one session enough?</h3><p>It depends on your skin condition and goals. We explain the number of sessions and the interval at your consultation.</p></li>
+			<li><h3>Is Potenza painful?</h3><p>Pain varies from person to person. We apply numbing cream before treatment, and please tell us beforehand if you are sensitive to pain.</p></li>
+			<li><h3>Can I wear makeup right after treatment?</h3><p>On the day, rinse with lukewarm water only. From the next day, we suggest light makeup with gentle products.</p></li>
+			<li><h3>Can I combine it with other treatments?</h3><p>In many cases yes. The order and combination depend on your skin condition, so we decide this at the consultation.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">With Potenza, “right for my skin” comes before “how many shots”.</p>
+		<p class="pz-invite">Since opening in 2009, our doctors have personally overseen every patient from consultation through treatment and aftercare. If you would like to know the right shot count and tip for your skin, book a consultation.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F<br>5 min walk from Exit 6 of Apgujeong Rodeo Station</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">One-to-one chat</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* This article is for general information only. Results and recovery time vary from person to person. Your treatment plan should be decided after a full consultation with our medical team.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Potenza 1,000 Shots: How Many Shots Do You Need for Pore Reduction? (Gangnam, Seoul, Korea)",
+   "description": "How many Potenza shots do you need for pore reduction? A Gangnam, Seoul dermatology clinic explains what shot count means, why we recommend 1,000 shots for the full face, and our December 1000-Tenja event.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/potenza-1000-shots-recommendation/",
+   "image": "https://reyeonk2.com/img/og/potenza-1000-shots-recommendation.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic"
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is 1,000 shots enough for the whole face?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the number of shots we recommend for a typical full-face treatment. Our doctors adjust it after a consultation depending on your skin condition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My pores are only in one area. Do I still need 1,000 shots?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. If the area is limited, we plan the treatment to match."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is one session enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on your skin condition and goals. We explain the number of sessions and the interval at your consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Potenza painful?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pain varies from person to person. We apply numbing cream before treatment, and please tell us beforehand if you are sensitive to pain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I wear makeup right after treatment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the day, rinse with lukewarm water only. From the next day, we suggest light makeup with gentle products."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I combine it with other treatments?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In many cases yes. The order and combination depend on your skin condition, so we decide this at the consultation."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "선택됨";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
