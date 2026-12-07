@@ -1,0 +1,428 @@
+---js
+const permalink = "/en/blog/eyesera-intensity/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Eyelid Sagging and Eye Wrinkles: Eye Thera (아이쎄라) Effects, Price and FAQ (Dr. Choi Hyunho, Reyeonk Clinic, Apgujeong)";
+const description = "How Eye Thera (Ulthera Prime + Virtue Eye + Eye Tox) is considered for eyelid sagging and eye wrinkles, how intensity is set, awake vs sleep anesthesia, December prices and doctor backgrounds, by Dr. Choi Hyunho of Reyeonk Clinic, Apgujeong.";
+const image = "/img/og/eyesera.jpg";
+const date = "2026-12-07";
+const alternates = [
+	{ lang: "ko", url: "/blog/eyesera-intensity/" },
+	{ lang: "en", url: "/en/blog/eyesera-intensity/" },
+	{ lang: "ja", url: "/ja/blog/eyesera-intensity/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eyesera-intensity/" },
+	{ lang: "x-default", url: "/blog/eyesera-intensity/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-depth { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; max-width: 40rem; }
+.pz-depth li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 4px 16px; padding: 16px; background: var(--pz-accent-soft); }
+.pz-depth li:nth-child(2) { margin-left: 12px; }
+.pz-depth li:nth-child(3) { margin-left: 24px; }
+.pz-depth .pz-layer { color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; padding-top: 2px; }
+.pz-depth h3 { font-size: 1.1rem; }
+.pz-depth p { grid-column: 2; color: var(--pz-muted); }
+.pz-video { position: relative; margin-top: 28px; aspect-ratio: 16 / 9; background: var(--pz-accent-soft); }
+.pz-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-quote { margin: 28px 0 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--pz-accent); max-width: 34rem; }
+.pz-quote p { font-family: var(--pz-display); font-weight: 500; font-size: 1.1rem; line-height: 1.6; }
+.pz-quote cite { display: block; margin-top: 10px; font-style: normal; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+@media (max-width: 480px) {
+	.pz-depth li, .pz-depth li:nth-child(2), .pz-depth li:nth-child(3) { margin-left: 0; grid-template-columns: 1fr; }
+	.pz-depth p { grid-column: 1; }
+}
+</style>
+
+<div class="pz">
+	<p class="pz-hook">Do your eyelids feel heavy, and do eye wrinkles bother you?</p>
+	<p class="pz-lead">Dr. Choi Hyunho of Reyeonk Clinic in Apgujeong first explains what Eye Thera is, then answers a common question: "Is higher intensity better?"</p>
+
+	<div class="pz-section">
+		<h2>What is Eye Thera?</h2>
+		<div class="pz-text">
+			<p>The skin around the eyes is thinner than elsewhere and moves constantly with expression. With age, collagen and elastic fibres change and the tissue around the eyelids and brows can shift, so eyelid sagging and eye wrinkles often appear together.</p>
+			<p>Eye Thera combines three treatments, Ulthera Prime, Virtue Eye and Eye Tox, to address these different concerns around the eyes.</p>
+		</div>
+		<p class="pz-text" style="margin-top: 20px">Not all eyelid sagging comes from loss of skin firmness. The right approach depends on changes in the brow or the eyelid itself, and not everyone needs all three treatments, so we first check your eye area at the consultation.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Eye lifting: why look at the cause instead of just one treatment?</h2>
+		<div class="pz-text">
+			<p>Eye wrinkles and under-eye sagging may look similar, but their causes and skin conditions can differ.</p>
+			<p>For example, what to check differs when the main concern is sagging around the eyelids versus thin under-eye skin and fine lines.</p>
+			<p>So when planning eye lifting, it is better to consider your skin condition, the cause of sagging and the area you want to improve together, rather than simply choosing one treatment.</p>
+			<p>Reyeonk Clinic runs the Eye Thera program, combining Ulthera, Virtue RF for the eyes and Eye Tox, with these concerns in mind.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Eye Thera: how do the three treatments differ?</h2>
+		<p class="pz-text">Eye Thera combines three treatments to address different concerns around the eyes.</p>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>① If sagging around the eyelids is your concern: Ulthera</h3>
+				<p>Ulthera is a lifting treatment that uses high-intensity focused ultrasound energy.</p>
+				<p>Using an eye-specific tip, it takes your skin condition and treatment area into account and aims to improve sagging and loss of firmness around the eyelids.</p>
+				<p>However, not every case of eyelid sagging improves with ultrasound lifting. The suitable approach can differ depending on the position of the brow or forehead and whether the eyelid itself is drooping.</p>
+				<p>At Reyeonk Clinic, the doctor personally consults with you, checks your eye area and then explains whether treatment is possible and how it would be planned.</p>
+			</li>
+			<li>
+				<h3>② If thin under-eye skin and fine lines are your concern: Virtue RF for the eyes</h3>
+				<p>Virtue RF for the eyes uses radiofrequency energy and can be considered for skin firmness and texture around the eyes.</p>
+				<p>When under-eye skin looks thin or fine lines bother you, the depth of the lines, the skin condition and the degree of lost firmness need to be looked at together.</p>
+				<p>Skin changes after radiofrequency treatment vary by individual, and changes may be observed as time passes.</p>
+				<p>Because the skin around the eyes is thin and sensitive, it is important to decide the intensity and treatment area carefully.</p>
+			</li>
+			<li>
+				<h3>③ If expression lines around the eyes are your concern: Eye Tox</h3>
+				<p>Eye Tox is a skin botox treatment for the eye area.</p>
+				<p>Treatments using botulinum toxin can act differently depending on injection depth, dose and area, and can be considered to improve fine expression lines around the eyes.</p>
+				<p>However, care is needed when treating the eye area with botox. Depending on injection site and dose, it can affect eyelid drooping or the ability to close the eyes.</p>
+				<p>So if you already have a drooping eyelid or find it hard to keep your eyes open, the cause should be checked first and suitability judged.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>So, is higher intensity better for Eye Thera?</h2>
+		<div class="pz-text">
+			<p>When I perform Eye Thera, I try to treat at the highest intensity the patient can comfortably tolerate. I believe the total amount of energy delivered can affect the result.</p>
+			<p>That does not mean "as strong as possible, no matter what." Pain tolerance differs from person to person, and the skin around the eyes is thin and sensitive. So intensity is not a fixed number; I adjust it by checking your reaction during treatment.</p>
+		</div>
+		<div class="pz-video"><iframe src="https://www.youtube.com/embed/imMvnNI9790" title="Is higher Eye Thera intensity better? Explained by Dr. Choi Hyunho" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Awake or sleep anesthesia: how does intensity adjustment differ?</h2>
+		<div class="pz-text">
+			<p>If you are treated awake, you can talk with the medical team during the procedure and adjust intensity and strength, which can be an advantage for results.</p>
+			<p>However, people who are very sensitive to pain may move during treatment, and energy can concentrate in one spot. In such cases we recommend sleep anesthesia for safety.</p>
+			<p>Sleep anesthesia is performed only in an operating room equipped with safety systems. Because the operating room must be reserved and your current medications checked, same-day sleep anesthesia may be difficult. If you want it, please tell us when you book.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>What to check when deciding intensity</h2>
+		<ul class="pz-effects">
+			<li>Your current eye area condition (skin thickness, degree of sagging, previous treatments)</li>
+			<li>Pain sensitivity and the choice between awake and sleep anesthesia</li>
+			<li>Whether you can communicate during treatment so intensity can be adjusted</li>
+			<li>An explanation of swelling, redness, bruising and the recovery process afterward</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>One-to-one doctor system at Reyeonk Clinic</h2>
+		<div class="pz-text">
+			<p>Reyeonk Clinic has been practising for more than 17 years, since opening in 2009. With our one-to-one doctor system, your doctor personally handles everything from consultation to treatment and wrap-up.</p>
+			<p>We operate by reservation, so there is no waiting, and a thorough consultation before treatment lets us suggest a direction that fits your eye area.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>December event</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>Treatment</th><th>Price</th></tr></thead>
+				<tbody>
+					<tr><td>Eye Thera (Ulthera Prime 200 shots + Virtue Eye + Eye Tox)</td><td class="pz-price">KRW 1,100,000</td></tr>
+					<tr><td>Ulthera 300 shots + Virtue RF (full face) + Lift Tox</td><td class="pz-price">KRW 1,700,000</td></tr>
+					<tr><td>Ulthera Prime 300 shots</td><td class="pz-price">KRW 990,000</td></tr>
+					<tr><td>Thermage FLX 600 shots + sleep anesthesia</td><td class="pz-price">KRW 1,950,000</td></tr>
+					<tr><td>Ulthermage: Ulthera Prime 600 shots + Thermage FLX 300 shots + sleep anesthesia</td><td class="pz-price">KRW 2,990,000</td></tr>
+					<tr><td>Ulthermage: Thermage FLX 600 shots + Ulthera Prime 300 shots + sleep anesthesia</td><td class="pz-price">KRW 2,990,000</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">All prices exclude VAT.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions</h2>
+		<ul class="pz-list">
+			<li><h3>Can Ulthera improve a drooping eyelid?</h3><p>It can help when the eyelid looks heavy because of reduced firmness around the brow. However, if the cause is ptosis (blepharoptosis) or severe skin laxity, other treatment or a surgical approach may be needed.</p></li>
+			<li><h3>What is Eye Thera?</h3><p>It is Reyeonk Clinic's tailored eye lifting program combining Ulthera 200 shots, Virtue Eye and Eye Tox. It addresses tissue sagging around the eyes, reduced firmness in the dermis and superficial fine lines separately.</p></li>
+			<li><h3>Which treatment is good for under-eye wrinkles?</h3><p>It depends on the cause, such as fine lines, loss of firmness or protruding fat. Virtue Eye, Eye Tox, Ulthera and others can be chosen as needed, and if pigmentation or fat is the main concern, separate treatment may be needed.</p></li>
+			<li><h3>Can I have Virtue Eye on its own?</h3><p>Yes. If skin firmness and fine lines around the eyes are the main concern, Virtue Eye alone is possible. If there is also sagging around the brow, you can discuss adding Ulthera with the medical team.</p></li>
+			<li><h3>Can I have Ulthera and Virtue Eye on the same day?</h3><p>Depending on your skin condition and treatment plan, they can be done on the same day. The interval between treatments may be adjusted depending on skin sensitivity and previous treatments.</p></li>
+			<li><h3>When do Eye Thera results appear?</h3><p>Wrinkle changes from Eye Tox can be seen from a few days later, while changes in firmness from Ulthera and Virtue Eye can be observed over several weeks to about 2 to 3 months. Results and duration vary by individual.</p></li>
+			<li><h3>Is higher Eye Thera intensity always better?</h3><p>Not simply. Intensity is adjusted within what the patient can tolerate. At Reyeonk Clinic we aim for the highest intensity the patient can tolerate, believing total energy can affect results. Individual differences apply in pain sensitivity and eye area condition.</p></li>
+			<li><h3>Should I choose awake or sleep anesthesia?</h3><p>Awake lets you talk with the medical team and adjust intensity during treatment. For people very sensitive to pain, where movement could concentrate energy in one spot, we recommend sleep anesthesia. It needs an operating room reservation and a medication check, so same-day sleep anesthesia may be difficult; please tell us when booking.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Reyeonk Clinic medical team</h2>
+		<div class="pz-text"><p>At Reyeonk Clinic, Dr. Choi Hyunho, Dr. Lee Doochan and Dr. Kim Hyunsu (Representative Directors) proceed only after a personal consultation. Their backgrounds are as follows.</p></div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li><h3>Dr. Choi Hyunho, Director</h3><p>Former Director, Mayfure Clinic (메이퓨어의원) · Former Director, Tones Clinic (톤즈의원)</p><p>Regular member, Korean Society for Laser, Dermatology and Trichology (대한레이저피부모발학회) · Regular member, Korean Society for Aesthetic Plastic and Laser Medicine (대한미용성형레이저의학회) · Regular member, Korean Society for Obesity and Aesthetics (대한비만미용학회) · Associate member, Korean Filler Society (대한필러학회)</p></li>
+			<li><h3>Dr. Lee Doochan, Representative Director</h3><p>Former Director, Mayfure Clinic (메이퓨어의원) · Former Director, Jaylin Clinic (제이린의원) · Former Director, Mimisum Clinic (미미썸의원)</p><p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training, Advanced Course completed · Atiere Key-doctor</p><p>Regular member, Korean Society for Laser, Dermatology and Trichology (대한레이저피부모발학회) · Regular member, Korean Society for Aesthetic Plastic and Laser Medicine (대한미용성형레이저의학회) · Regular member, Korean Society for Obesity and Aesthetics (대한비만미용학회) · Regular member, Korean Filler Society (대한필러학회)</p></li>
+			<li><h3>Dr. Kim Hyunsu, Representative Director</h3><p>Academic Director, Korean Academy of Cosmetic Surgery (KACS) (대한미용외과학회) · Developer and patent holder of the Sunsak injection (순삭주사)</p><p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p></li>
+		</ul>
+		<p class="pz-note">Full backgrounds are on the <a href="/en/doctors/">doctors page</a>.</p>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">The goal is not to raise intensity, but to adjust it to suit each patient.</p>
+		<blockquote class="pz-quote">
+			<p>We aim for the highest intensity you can comfortably tolerate, and keep communicating with you during treatment to adjust it.</p>
+			<cite>Dr. Choi Hyunho, Reyeonk Clinic</cite>
+		</blockquote>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F<br>5-minute walk from Exit 6, Apgujeong Rodeo Station</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">One-to-one chat</a></dd>
+				<dt>Directions</dt>
+				<dd><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">Note: This article is for general information only. Treatment results and side effects vary between individuals. Temporary redness, swelling, bruising or pain may occur after treatment, so please consult our medical team beforehand.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Eyelid Sagging and Eye Wrinkles: Eye Thera (아이쎄라) Effects, Price and FAQ (Dr. Choi Hyunho, Reyeonk Clinic, Apgujeong)",
+   "description": "How Eye Thera (Ulthera Prime + Virtue Eye + Eye Tox) is considered for eyelid sagging and eye wrinkles, how intensity is set, awake vs sleep anesthesia, December prices and doctor backgrounds, by Dr. Choi Hyunho of Reyeonk Clinic, Apgujeong.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/eyesera-intensity/",
+   "image": "https://reyeonk2.com/img/og/eyesera.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Is higher Eye Thera intensity better? Explained by Dr. Choi Hyunho",
+   "description": "How Eye Thera (Ulthera Prime + Virtue Eye + Eye Tox) is considered for eyelid sagging and eye wrinkles, how intensity is set, awake vs sleep anesthesia, December prices and doctor backgrounds, by Dr. Choi Hyunho of Reyeonk Clinic, Apgujeong.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/imMvnNI9790/hqdefault.jpg",
+   "uploadDate": "2026-12-07T00:00:00+09:00",
+   "embedUrl": "https://www.youtube.com/embed/imMvnNI9790",
+   "contentUrl": "https://youtube.com/shorts/imMvnNI9790"
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can Ulthera improve a drooping eyelid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can help when the eyelid looks heavy because of reduced firmness around the brow. However, if the cause is ptosis (blepharoptosis) or severe skin laxity, other treatment or a surgical approach may be needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Eye Thera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is Reyeonk Clinic's tailored eye lifting program combining Ulthera 200 shots, Virtue Eye and Eye Tox. It addresses tissue sagging around the eyes, reduced firmness in the dermis and superficial fine lines separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which treatment is good for under-eye wrinkles?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the cause, such as fine lines, loss of firmness or protruding fat. Virtue Eye, Eye Tox, Ulthera and others can be chosen as needed, and if pigmentation or fat is the main concern, separate treatment may be needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have Virtue Eye on its own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. If skin firmness and fine lines around the eyes are the main concern, Virtue Eye alone is possible. If there is also sagging around the brow, you can discuss adding Ulthera with the medical team."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have Ulthera and Virtue Eye on the same day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depending on your skin condition and treatment plan, they can be done on the same day. The interval between treatments may be adjusted depending on skin sensitivity and previous treatments."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do Eye Thera results appear?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wrinkle changes from Eye Tox can be seen from a few days later, while changes in firmness from Ulthera and Virtue Eye can be observed over several weeks to about 2 to 3 months. Results and duration vary by individual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is higher Eye Thera intensity always better?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not simply. Intensity is adjusted within what the patient can tolerate. At Reyeonk Clinic we aim for the highest intensity the patient can tolerate, believing total energy can affect results. Individual differences apply in pain sensitivity and eye area condition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I choose awake or sleep anesthesia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Awake lets you talk with the medical team and adjust intensity during treatment. For people very sensitive to pain, where movement could concentrate energy in one spot, we recommend sleep anesthesia. It needs an operating room reservation and a medication check, so same-day sleep anesthesia may be difficult; please tell us when booking."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "Selected";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "Copied"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>

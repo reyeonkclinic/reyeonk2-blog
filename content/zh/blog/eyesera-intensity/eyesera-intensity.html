@@ -1,0 +1,428 @@
+---js
+const permalink = "/zh/blog/eyesera-intensity/";
+const layout = "layouts/base.njk";
+const lang = "zh";
+const title = "眼睑松弛、眼周皱纹的烦恼：“Eye Thera（아이쎄라）”效果、价格与常见问题（狎鸥亭丽妍K医院 崔贤镐院长）";
+const description = "眼睑松弛与眼周皱纹如何考虑 Eye Thera（超声刀 Ulthera Prime＋Virtue Eye＋Eye Tox）、强度如何设定、是否选择睡眠麻醉、12月价格及医疗团队履历，由狎鸥亭丽妍K医院崔贤镐院长为您解答。";
+const image = "/img/og/eyesera.jpg";
+const date = "2026-12-07";
+const alternates = [
+	{ lang: "ko", url: "/blog/eyesera-intensity/" },
+	{ lang: "en", url: "/en/blog/eyesera-intensity/" },
+	{ lang: "ja", url: "/ja/blog/eyesera-intensity/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eyesera-intensity/" },
+	{ lang: "x-default", url: "/blog/eyesera-intensity/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-depth { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; max-width: 40rem; }
+.pz-depth li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 4px 16px; padding: 16px; background: var(--pz-accent-soft); }
+.pz-depth li:nth-child(2) { margin-left: 12px; }
+.pz-depth li:nth-child(3) { margin-left: 24px; }
+.pz-depth .pz-layer { color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; padding-top: 2px; }
+.pz-depth h3 { font-size: 1.1rem; }
+.pz-depth p { grid-column: 2; color: var(--pz-muted); }
+.pz-video { position: relative; margin-top: 28px; aspect-ratio: 16 / 9; background: var(--pz-accent-soft); }
+.pz-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-quote { margin: 28px 0 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--pz-accent); max-width: 34rem; }
+.pz-quote p { font-family: var(--pz-display); font-weight: 500; font-size: 1.1rem; line-height: 1.6; }
+.pz-quote cite { display: block; margin-top: 10px; font-style: normal; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+@media (max-width: 480px) {
+	.pz-depth li, .pz-depth li:nth-child(2), .pz-depth li:nth-child(3) { margin-left: 0; grid-template-columns: 1fr; }
+	.pz-depth p { grid-column: 1; }
+}
+</style>
+
+<div class="pz">
+	<p class="pz-hook">眼皮发沉，眼周皱纹也让您在意吗？</p>
+	<p class="pz-lead">狎鸥亭丽妍K医院崔贤镐院长先为您介绍 Eye Thera 是什么样的施术，再回答常被问到的问题：“强度越高越好吗？”</p>
+
+	<div class="pz-section">
+		<h2>什么是 Eye Thera？</h2>
+		<div class="pz-text">
+			<p>眼周皮肤比其他部位更薄，且随表情经常活动。随着年龄增长，胶原蛋白和弹力纤维会发生变化，眼睑和眉毛周围组织的位置也可能改变，因此眼睑松弛和眼周皱纹常常同时成为困扰。</p>
+			<p>Eye Thera 针对眼周这些不同的困扰，将超声刀（Ulthera Prime）、Virtue Eye、Eye Tox 三种施术组合在一起。</p>
+		</div>
+		<p class="pz-text" style="margin-top: 20px">并非所有眼睑松弛都源于皮肤弹力下降。根据眉毛或眼睑本身的变化，适合的方法也不同，三种施术也并非每个人都需要，因此我们会先在咨询时确认眼周状态。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>眼周紧致提升，为什么要先看原因而不是只看一种施术？</h2>
+		<div class="pz-text">
+			<p>眼周皱纹和眼下松弛看起来相似，但产生原因和皮肤状态可能不同。</p>
+			<p>例如，主要困扰是眼睑周围松弛，与主要困扰是眼下皮肤薄和细纹，在考虑施术时需要确认的方面并不一样。</p>
+			<p>因此，计划眼周提升时，比起只选择一种施术，更建议综合考虑皮肤状态、松弛的原因以及希望改善的部位。</p>
+			<p>丽妍K医院考虑到这些眼周困扰，运营将超声刀（Ulthera）、眼周 Virtue RF 和 Eye Tox 相结合的 Eye Thera 项目。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Eye Thera 的三种施术有什么区别？</h2>
+		<p class="pz-text">Eye Thera 是针对眼周不同困扰、将三种施术组合而成的项目。</p>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>① 如果困扰是眼睑周围松弛：超声刀（Ulthera）</h3>
+				<p>超声刀是利用高强度聚焦超声能量的提升施术。</p>
+				<p>使用眼周专用探头，结合皮肤状态和施术部位，以改善眼睑周围的松弛和弹力下降为目的。</p>
+				<p>但并非所有眼睑松弛都能通过超声提升改善。根据眉毛和额头的位置、眼睑本身是否下垂等情况，适合的方法可能不同。</p>
+				<p>在丽妍K医院，医生会亲自咨询并确认眼周状态，然后说明能否施术及施术计划。</p>
+			</li>
+			<li>
+				<h3>② 如果困扰是眼下皮肤薄和细纹：眼周 Virtue RF</h3>
+				<p>眼周 Virtue RF 利用射频能量，在考虑改善眼周皮肤弹力和肤质时可以使用。</p>
+				<p>眼下皮肤显得很薄或细纹令人在意时，需要综合查看皱纹深度、皮肤状态和弹力下降程度。</p>
+				<p>射频施术后的皮肤变化因个人状态而异，随着时间推移也可能观察到变化。</p>
+				<p>眼周皮肤薄而敏感，因此慎重决定施术强度和适用范围非常重要。</p>
+			</li>
+			<li>
+				<h3>③ 如果困扰是眼周表情纹：Eye Tox</h3>
+				<p>Eye Tox 是使用眼周皮肤肉毒素的护理。</p>
+				<p>使用肉毒毒素的施术，其作用会因注射深度、剂量和部位而不同，可用于改善眼周细小的表情纹。</p>
+				<p>但在眼周注射肉毒素需要谨慎。根据注射位置和剂量，可能会影响眼睑下垂或闭眼功能等。</p>
+				<p>因此，如果目前已有眼睑下垂，或睁眼感到不适，应先确认原因，再判断是否适合施术。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>那么，Eye Thera 强度越高越好吗？</h2>
+		<div class="pz-text">
+			<p>我在做 Eye Thera 时，会在患者能够忍受的范围内，以尽可能高的强度施术。因为我认为施术时输入的总能量可能影响效果。</p>
+			<p>但这并不意味着“无论如何都要打得很强”。每个人对疼痛的感受不同，眼周皮肤又薄又敏感。因此强度不是固定的数字，而是在施术过程中确认您的反应并加以调整。</p>
+		</div>
+		<div class="pz-video"><iframe src="https://www.youtube.com/embed/imMvnNI9790" title="Eye Thera 强度越高越好吗？崔贤镐院长解说" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>非睡眠与睡眠麻醉，强度调整有什么不同？</h2>
+		<div class="pz-text">
+			<p>选择非睡眠方式时，施术中可以与医疗团队交流并调整强度和力度，在效果方面可能是一个优势。</p>
+			<p>但对疼痛非常敏感的人，施术中可能会移动，导致能量集中在一处。这种情况下，为了安全，我们建议选择睡眠麻醉。</p>
+			<p>睡眠麻醉仅在具备安全设备的手术室内进行。由于需要预约手术室并确认您正在服用的药物，当天进行睡眠麻醉可能比较困难。如果需要，请在预约时提前告知。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>决定强度时需要确认的事项</h2>
+		<ul class="pz-effects">
+			<li>目前的眼周状态（皮肤厚度、松弛程度、既往施术史）</li>
+			<li>疼痛敏感度，以及非睡眠或睡眠麻醉的选择</li>
+			<li>施术中是否能沟通并调整强度</li>
+			<li>施术后肿胀、泛红、淤青等恢复过程的说明</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院的1:1专属医生制度</h2>
+		<div class="pz-text">
+			<p>丽妍K医院自2009年开业以来，已诊疗17年以上。通过1:1专属医生制度，从咨询、施术到收尾，均由负责医生亲自完成。</p>
+			<p>我们采用预约制，无需等待，施术前通过充分的咨询，为您说明适合眼周状态的方向。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>12月活动</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>施术</th><th>价格</th></tr></thead>
+				<tbody>
+					<tr><td>Eye Thera（超声刀 Ulthera Prime 200发＋Virtue Eye＋Eye Tox）</td><td class="pz-price">110万韩元</td></tr>
+					<tr><td>超声刀 300发＋Virtue RF（全脸）＋Lift Tox</td><td class="pz-price">170万韩元</td></tr>
+					<tr><td>超声刀 Ulthera Prime 300发</td><td class="pz-price">99万韩元</td></tr>
+					<tr><td>热玛吉FLX 600发＋睡眠麻醉</td><td class="pz-price">195万韩元</td></tr>
+					<tr><td>超热联合（Ulthermage）：Ulthera Prime 600发＋热玛吉FLX 300发＋睡眠麻醉</td><td class="pz-price">299万韩元</td></tr>
+					<tr><td>超热联合（Ulthermage）：热玛吉FLX 600发＋Ulthera Prime 300发＋睡眠麻醉</td><td class="pz-price">299万韩元</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">以上价格均不含增值税。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见问题</h2>
+		<ul class="pz-list">
+			<li><h3>超声刀能改善下垂的眼睑吗？</h3><p>因眉毛周围弹力下降而使眼睑显得沉重时，可能有所帮助。但如果原因是上睑下垂或严重的皮肤松弛等，可能需要其他治疗或手术方式。</p></li>
+			<li><h3>Eye Thera 是什么样的施术？</h3><p>这是丽妍K医院将超声刀 200发、Virtue Eye 和 Eye Tox 相结合的定制式眼周提升项目。会分别考虑眼周组织松弛、真皮层弹力下降和表浅细纹。</p></li>
+			<li><h3>眼下皱纹适合做什么施术？</h3><p>因细纹、皮肤弹力下降、脂肪突出等原因而不同。可根据需要选择 Virtue Eye、Eye Tox、超声刀等，如果主要困扰是色素或脂肪，可能需要另外的治疗。</p></li>
+			<li><h3>可以单独做 Virtue Eye 吗？</h3><p>可以。如果主要困扰是眼周皮肤弹力和细纹，可以单独进行 Virtue Eye。如果眉毛周围同时有松弛，可以与医疗团队商量是否联合超声刀。</p></li>
+			<li><h3>超声刀和 Virtue Eye 可以在同一天做吗？</h3><p>根据皮肤状态和施术计划，可以在同一天进行。但根据个人皮肤敏感度和既往施术史，可能会调整施术间隔。</p></li>
+			<li><h3>Eye Thera 的效果什么时候开始出现？</h3><p>Eye Tox 带来的皱纹变化可从数日后开始，超声刀和 Virtue Eye 带来的弹力变化可在数周至约2~3个月内逐渐观察到。效果和维持时间因人而异。</p></li>
+			<li><h3>Eye Thera 强度越高越好吗？</h3><p>并不能简单这样说。强度是在患者能够忍受的范围内调整的。丽妍K医院认为总能量可能影响效果，因此在能忍受的范围内追求尽可能高的强度。疼痛敏感度和眼周状态存在个体差异。</p></li>
+			<li><h3>应该选择非睡眠还是睡眠麻醉？</h3><p>非睡眠可以在施术中与医疗团队交流并调整强度。对疼痛非常敏感、移动可能导致能量集中在一处的人，我们建议睡眠麻醉。睡眠麻醉需要预约手术室并确认用药，当天进行可能比较困难，请在预约时告知。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院医疗团队</h2>
+		<div class="pz-text"><p>丽妍K医院的崔贤镐院长，以及李枓瓒、金鉉秀代表院长，均在亲自咨询后再进行施术。履历如下。</p></div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li><h3>Choi Hyunho（최현호） 院长</h3><p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Tones 医院（톤즈의원）院长</p><p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）准会员</p></li>
+			<li><h3>李枓瓒（이두찬） 代表院长</h3><p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Jaylin 医院（제이린의원）院长 · 原 Mimisum 医院（미미썸의원）院长</p><p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training 高级课程结业 · Atiere Key-doctor</p><p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）正式会员</p></li>
+			<li><h3>金鉉秀（김현수） 代表院长</h3><p>大韩美容外科学会（KACS）（대한미용외과학회）学术理事 · Sunsak 注射（순삭주사）的开发者及专利持有人</p><p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p></li>
+		</ul>
+		<p class="pz-note">详细介绍请见<a href="/zh/doctors/">医疗团队页面</a>。</p>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">强度的目的不是调高，而是根据每位患者调整到合适的程度。</p>
+		<blockquote class="pz-quote">
+			<p>在您能忍受的范围内以尽可能高的强度进行，并在施术过程中持续沟通、加以调整。</p>
+			<cite>丽妍K医院 崔贤镐院长</cite>
+		</blockquote>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔市江南区彦州路172街64号（Reyeonk大楼）<br>地下1层、3层、4层<br>狎鸥亭罗德奥站6号出口 步行5分钟</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">1:1咨询</a></dd>
+				<dt>交通</dt>
+				<dd><a href="/zh/location/">查看前往方式</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文仅为一般医疗信息介绍，施术效果和副作用因人而异。施术后可能出现暂时性泛红、肿胀、淤青、疼痛等，请在施术前与医疗团队充分咨询。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "眼睑松弛、眼周皱纹的烦恼：“Eye Thera（아이쎄라）”效果、价格与常见问题（狎鸥亭丽妍K医院 崔贤镐院长）",
+   "description": "眼睑松弛与眼周皱纹如何考虑 Eye Thera（超声刀 Ulthera Prime＋Virtue Eye＋Eye Tox）、强度如何设定、是否选择睡眠麻醉、12月价格及医疗团队履历，由狎鸥亭丽妍K医院崔贤镐院长为您解答。",
+   "inLanguage": "zh",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/eyesera-intensity/",
+   "image": "https://reyeonk2.com/img/og/eyesera.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Eye Thera 强度越高越好吗？崔贤镐院长解说",
+   "description": "眼睑松弛与眼周皱纹如何考虑 Eye Thera（超声刀 Ulthera Prime＋Virtue Eye＋Eye Tox）、强度如何设定、是否选择睡眠麻醉、12月价格及医疗团队履历，由狎鸥亭丽妍K医院崔贤镐院长为您解答。",
+   "thumbnailUrl": "https://i.ytimg.com/vi/imMvnNI9790/hqdefault.jpg",
+   "uploadDate": "2026-12-07T00:00:00+09:00",
+   "embedUrl": "https://www.youtube.com/embed/imMvnNI9790",
+   "contentUrl": "https://youtube.com/shorts/imMvnNI9790"
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "zh",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "超声刀能改善下垂的眼睑吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "因眉毛周围弹力下降而使眼睑显得沉重时，可能有所帮助。但如果原因是上睑下垂或严重的皮肤松弛等，可能需要其他治疗或手术方式。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Eye Thera 是什么样的施术？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "这是丽妍K医院将超声刀 200发、Virtue Eye 和 Eye Tox 相结合的定制式眼周提升项目。会分别考虑眼周组织松弛、真皮层弹力下降和表浅细纹。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "眼下皱纹适合做什么施术？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "因细纹、皮肤弹力下降、脂肪突出等原因而不同。可根据需要选择 Virtue Eye、Eye Tox、超声刀等，如果主要困扰是色素或脂肪，可能需要另外的治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "可以单独做 Virtue Eye 吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。如果主要困扰是眼周皮肤弹力和细纹，可以单独进行 Virtue Eye。如果眉毛周围同时有松弛，可以与医疗团队商量是否联合超声刀。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀和 Virtue Eye 可以在同一天做吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "根据皮肤状态和施术计划，可以在同一天进行。但根据个人皮肤敏感度和既往施术史，可能会调整施术间隔。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Eye Thera 的效果什么时候开始出现？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Eye Tox 带来的皱纹变化可从数日后开始，超声刀和 Virtue Eye 带来的弹力变化可在数周至约2~3个月内逐渐观察到。效果和维持时间因人而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Eye Thera 强度越高越好吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "并不能简单这样说。强度是在患者能够忍受的范围内调整的。丽妍K医院认为总能量可能影响效果，因此在能忍受的范围内追求尽可能高的强度。疼痛敏感度和眼周状态存在个体差异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "应该选择非睡眠还是睡眠麻醉？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "非睡眠可以在施术中与医疗团队交流并调整强度。对疼痛非常敏感、移动可能导致能量集中在一处的人，我们建议睡眠麻醉。睡眠麻醉需要预约手术室并确认用药，当天进行可能比较困难，请在预约时告知。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "复制号码"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "已选中";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "已复制"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
