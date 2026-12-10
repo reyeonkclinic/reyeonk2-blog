@@ -1,0 +1,666 @@
+---js
+const permalink = "/ja/blog/thermage-20s-dissatisfaction/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "20代のサーマジ、本当に必要？ 効果と不満足の理由、600ショットの料金まとめ";
+const description = "20代にサーマジは必要なのか、不満足になる理由、600ショットの配分と効果が出る時期、ウルサーマジとの違い、2026年12月の600ショット料金（195万ウォン、VAT別）まで、狎鷗亭のReyeonk Clinic チェ・ヒョンホ院長がまとめました。";
+const date = "2026-12-10";
+const alternates = [
+	{ lang: "ko", url: "/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "en", url: "/en/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "ja", url: "/ja/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "zh-Hans", url: "/zh/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "x-default", url: "/blog/thermage-20s-dissatisfaction/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif JP", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans JP", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	line-break: strict; overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+<style>
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 22px max(18px, 3vw); border-left: 4px solid var(--pz-accent); }
+.pz-summary h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-summary li::marker { color: var(--pz-accent); }
+.pz .pz-sub { font-family: var(--pz-display); font-weight: 700; font-size: 1.1rem; margin: 26px 0 10px; line-height: 1.4; }
+.pz-ol { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; max-width: 40rem; }
+.pz-bul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 40rem; }
+.pz-fine { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; display: grid; gap: 2px; }
+.pz-table table { min-width: 30rem; }
+</style>
+<div class="pz">
+	<p class="pz-hook">20代からサーマジリフティングを受けるのは良いことでしょうか？</p>
+	<p class="pz-lead">すべての20代にサーマジが必要なわけではありません。年齢よりも、お肌の厚み、コラーゲンの状態、ハリ低下の程度、お顔の老化の原因を総合的に見て判断する必要があります。同じサーマジFLX 600ショットでも、お肌の状態や施術の設計によって感じる変化は異なることがあります。狎鷗亭ロデオにあるReyeonk Clinicのチェ・ヒョンホ院長が、サーマジの効果、始める時期の目安、不満足になる理由、ショット数、施術間隔、痛み、料金をまとめました。</p>
+
+	<div class="pz-summary">
+		<h2>ポイント整理</h2>
+		<ul>
+			<li><strong>20代でも受けるべき？</strong> 決まった年齢はありません。目元や口元の小ジワ、ハリの低下が気になる場合は診断のうえ検討でき、ハリのお悩みがなければ急いで始める必要はありません。</li>
+			<li><strong>不満足になるのはなぜ？</strong> 施術デザイン、エネルギーの強さ、医師の計画と経験、深い層から起きているたるみ、効果を判断する時期が主な理由です。</li>
+			<li><strong>何ショットが適切？</strong> 顔全体は一般的に600ショット（額100・中顔面と下顔面400・顎下と首100）で、範囲が広い場合は900ショット、まぶたと目の下は450ショットをおすすめします。</li>
+			<li><strong>効果はいつ出て、どれくらい続く？</strong> 1〜1.5か月頃に最も良くなり、通常9〜12か月続きます。個人差があります。</li>
+			<li><strong>料金は？</strong> 2026年12月のイベントは、サーマジFLX 600ショット＋睡眠麻酔で195万ウォン（VAT別）です。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジリフティングとは？ 原理と期待できる効果</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジFLX（Thermage FLX）は、単極性高周波（モノポーラRF）エネルギーで皮膚組織に熱を伝える非手術のリフティング機器です。高周波の熱がコラーゲンの収縮と再形成を促し、ハリの改善や小ジワの改善が期待できます。施術中は皮膚表面を守る冷却システムも一緒に作動します。</p>
+			<p>熱とハリの関係が気になる方には、イカ焼きを思い浮かべていただいています。強い熱を受けたイカが縮むように、皮膚組織も熱エネルギーを受けると引き締まる性質があります。</p>
+		</div>
+		<h3 class="pz-sub">サーマジに期待できる主な効果</h3>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>肌のハリの改善</li>
+			<li>肌の引き締め</li>
+			<li>目元・口元の小ジワの改善</li>
+			<li>軽いたるみの緩和</li>
+			<li>コラーゲンの再形成による皮膚構造の改善</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>サーマジは脂肪を減らすこと自体を主な目的とする施術ではなく、ハリの低下や小ジワが気になる方が検討できるリフティング施術です。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>20代からサーマジを受けると良いですか？</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>お肌のコラーゲンは年齢とともに少しずつ減り、生成と分解のバランスにも変化が現れます。こうした変化は20代から始まることがありますが、だからといってすべての20代がサーマジを受ける必要はありません。30歳前は老化を実感しにくくても進行はしているため、早めに管理を始める方もいらっしゃいます。</p>
+		</div>
+		<h3 class="pz-sub">年代別・サーマジリフティングの検討ポイント</h3>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">年代</th><th scope="col">主なお悩み</th><th scope="col">施術を検討する方向</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">20代</th><td>初期の小ジワ、ハリの低下</td><td>お肌の状態に応じた選択的な施術</td></tr>
+					<tr><th scope="row">30代</th><td>ハリの減少、初期のたるみ</td><td>ハリの管理</td></tr>
+					<tr><th scope="row">40代</th><td>たるみ、小ジワ、フェイスラインの変化</td><td>老化の原因に合わせたオーダーメイドのリフティング</td></tr>
+					<tr><th scope="row">50代以上</th><td>複合的な老化とたるみ</td><td>層ごとの診断と複合施術の検討</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>年代はあくまで目安であり、実際に施術するかどうかは、お一人おひとりのお肌の状態で決まります。</p>
+		</div>
+		<h3 class="pz-sub">20代でもサーマジを検討できる場合</h3>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>目元や口元の小ジワが気になる場合</li>
+			<li>同年代に比べて肌のハリの低下を感じる場合</li>
+			<li>急な体重の変化でハリが低下した場合</li>
+			<li>紫外線への露出などで老化が進んだ場合</li>
+			<li>医師の診断で、ハリの管理が必要と判断された場合</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>反対に、ハリが十分で特に老化のお悩みがなければ、無理に始める必要はなく、紫外線対策や保湿などの基本ケアが優先される場合もあります。お肌の老化がどの深さで始まっているかは、鏡では分かりにくいため、Reyeonk Clinicでは年齢だけで決めず、院長が直接お肌の状態を確認して施術の必要性を判断します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジで不満足になる理由は何ですか？</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジのレビューには、満足できる変化を感じたという声もあれば、費用をかけても期待した効果を感じなかったという声もあります。期待に届かない理由は、大きく次の5つに分けられます。</p>
+		</div>
+		<h3 class="pz-sub">1. お肌の状態に合っていない施術デザイン</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>同じ600ショットでも、顔の大きさ、皮膚の厚み、老化の程度、ハリが低下している部位は人それぞれです。決まったショット数を使うことよりも、どの部位にどのようにエネルギーを配分するかという計画が重要です。</p>
+		</div>
+		<h3 class="pz-sub">2. 高周波エネルギーの強さと伝え方の違い</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジは高周波の熱エネルギーを使う施術のため、適切なエネルギー設定と均一な照射が大切です。ただ強いエネルギーを使ったり、痛みが強いからといって効果が高まるわけではありません。お肌の状態と施術部位に合った強さに設定する必要があります。</p>
+		</div>
+		<h3 class="pz-sub">3. 医師の施術計画と経験</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジは機器だけでなく、お肌の状態を把握して施術範囲、エネルギーの強さ、ショットの配分を決める医師の判断も重要です。施術前に院長が直接カウンセリングし、一人ひとりに合った計画を説明してくれるかを確認してください。</p>
+		</div>
+		<h3 class="pz-sub">4. たるみの原因が真皮層だけではない場合</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>顔のたるみは、真皮層だけでなく、皮下脂肪、筋膜層（SMAS）、骨格構造など複数の要因の影響を受けます。深い組織のたるみが主な原因の場合、サーマジだけでは期待した変化を得にくいことがあり、<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ</a>とサーマジを併用する<a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">ウルサーマジ</a>などの治療計画を検討できます。</p>
+		</div>
+		<h3 class="pz-sub">5. 効果を早く判断しすぎる場合</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>施術直後に一部の変化を感じることもありますが、コラーゲンの再形成は時間をかけて進みます。直後の見た目だけで最終的な効果を判断するのではなく、一定期間お肌の変化を見守ることをおすすめします。</p>
+		</div>
+		<div class="pz-text" style="margin-top: 18px">
+			<p>やけどや水ぶくれといった残念な結果も、エネルギーの強さやショット数が合っていない場合にリスクが高まることがあります。施術前の1対1の診断が重要な理由です。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジは何ショットが適切？ 300・600・900ショットの違い</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>ショット数は、顔の大きさ、お肌の状態、施術範囲によって決めます。同じショット数なら、顔が小さい方が最も有利です。同じエネルギーがより小さな範囲に入るためです。別の見方では、同じショット数ならエネルギーを多く届ける方が有利と考えることもできますが、痛みと安全性も考えて適切な強さを設定します。</p>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">サーマジのショット数</th><th scope="col">検討できる施術範囲</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">300ショット</th><td>特定の部位を中心にした管理</td></tr>
+					<tr><th scope="row">600ショット</th><td>顔全体のハリ管理</td></tr>
+					<tr><th scope="row">900ショット</th><td>顔の面積が広い、または施術範囲が広い場合</td></tr>
+					<tr><th scope="row">アイサーマジ 225ショット</th><td>目元中心の管理（費用の負担がある場合）</td></tr>
+					<tr><th scope="row">アイサーマジ 450ショット</th><td>まぶたと目の真下を含む目元の管理</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>ショット数が多いからといって、必ず効果が高いわけではありません。必要な施術範囲を決め、部位ごとにショットを適切に配分することが大切です。</p>
+		</div>
+		<h3 class="pz-sub">Reyeonk Clinic サーマジFLX 600ショットの配分基準</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>顔全体のハリ管理を目的に600ショットを行う場合、次の配分を基本として参考にします。</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>額：100ショット</li>
+			<li>中顔面・下顔面：400ショット</li>
+			<li>顎下・首：100ショット</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>基本的な配分例であり、実際の施術では顔の大きさ、皮膚の厚み、ハリ低下の程度、お悩みに合わせて調整します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジとウルセラの違いは？ ウルサーマジとは</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジとウルセラはどちらも非手術のリフティング施術ですが、使うエネルギーと主な目的が異なります。</p>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">区分</th><th scope="col">サーマジFLX</th><th scope="col">ウルセラピー プライム</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">エネルギー</th><td>単極性高周波（RF）</td><td>集束超音波</td></tr>
+					<tr><th scope="row">主なターゲット</th><td>真皮を含む皮膚組織</td><td>設定した深さに応じた真皮と筋膜層（SMAS）など</td></tr>
+					<tr><th scope="row">主な目的</th><td>ハリと小ジワの改善</td><td>深い組織のリフティング</td></tr>
+					<tr><th scope="row">主なお悩み</th><td>肌のハリの低下</td><td>あご先のライン、顔のたるみ</td></tr>
+					<tr><th scope="row">併用施術</th><td>ウルサーマジ</td><td>ウルサーマジ</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>表面のハリの低下と深い組織のたるみが一緒にある場合は、両方の機器の特性を活かした<a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">ウルサーマジ</a>の複合施術を検討できます。ウルサーマジは外側から引き締め、内側から引き上げて、外と内を同時に二重でリフティングする効果が期待でき、同じ日に行えます。顔全体をご希望の場合は、ウルセラピー プライム600ショットとサーマジFLX 600ショットの組み合わせをおすすめします。ただし、すべての方に両方の施術が必要なわけではないため、医師の診断が優先です。</p>
+			<p>詳しくはこちら：<a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">ウルサーマジ</a> · <a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ</a></p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジの効果はいつから現れ、どれくらい続きますか？</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>施術直後にも少しハリを感じることがあり、コラーゲンが再生されるにつれて1〜1.5か月頃に最も良くなります。効果は通常9〜12か月続き、個人差があります。メーカーの公式案内でも、変化は施術後から始まり、数か月にわたって徐々に現れると説明されています。</p>
+			<p>持続期間は、お肌の状態、年齢、生活習慣、老化のスピードによって変わります。施術の間隔はお肌の状態によって異なりますが、1年に1回程度をおすすめしており、約1年を目安にお肌の状態を再評価したうえで、追加の施術をご案内します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジは痛いほど効果的？ 睡眠麻酔はできますか？</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジは高周波の熱エネルギーを使うため、施術中に熱く感じたり、チクチクしたりすることがあります。ただし、痛みの強さが効果を決める基準ではありません。痛みの感じ方は人それぞれで、皮膚の厚み、施術部位、エネルギー設定によっても変わるため、無理にエネルギーを上げるよりも、その方に合った強さに設定することが大切です。</p>
+			<p>600ショット以上の施術は痛みが続くことがあるため、痛みに敏感な方には睡眠麻酔をおすすめします。Reyeonk Clinicでは、睡眠麻酔を安全装置を備えた手術室でのみ行い、酸素飽和度などを確認します。手術室の予約と服用中のお薬の確認が必要なため、当日の睡眠麻酔は難しく、ご予約の際に必ずお伝えください。睡眠麻酔にも別途リスクがあるため、十分な相談と事前の評価が必要です。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>狎鷗亭 サーマジFLX 600ショットの料金（2026年12月）</h2>
+		<div class="pz-event" style="margin-top: 0">
+			<div class="pz-label">2026年12月イベント</div>
+			<h3>サーマジFLX 600ショット＋睡眠麻酔</h3>
+			<div class="pz-big"><strong>195万ウォン</strong><span>VAT別 · 実施中</span></div>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">区分</th><th scope="col">料金</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">サーマジFLX 600ショット＋睡眠麻酔</th><td>195万ウォン</td></tr>
+					<tr><th scope="row">VAT 10%込みの料金</th><td>214万5千ウォン</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-fine"><span>※ VAT別、2026年12月イベント基準</span><span>※ 睡眠麻酔は医師の事前評価のうえで行います。</span><span>※ イベントの適用条件と終了日は、クリニックへお問い合わせください。</span></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジの副作用と施術前の注意点</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>サーマジは非手術の施術ですが、副作用が起こる可能性がないわけではありません。代表的なものは次のとおりです。</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>一時的な赤みやむくみ</li>
+			<li>熱感や圧痛</li>
+			<li>皮膚の感覚の変化</li>
+			<li>やけどや水ぶくれ</li>
+			<li>皮膚表面の不規則な変化</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>ペースメーカーなど体内に電子医療機器を使用している場合や、特定の疾患で治療中の場合は、施術前に必ず医師にお伝えください。施術後に強い痛みや水ぶくれ、持続的な皮膚の変化がある場合は、診察を受ける必要があります。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>狎鷗亭でサーマジのクリニックを選ぶときに確認したい7つのこと</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>料金だけで比較せず、次の点も合わせて確認してください。</p>
+		</div>
+		<ol class="pz-ol" style="margin-top: 14px">
+			<li>医師が直接カウンセリングし、施術するか</li>
+			<li>正規のサーマジ機器と正規チップを使用しているか</li>
+			<li>1人1チップの原則を守っているか</li>
+			<li>お肌の状態に合わせてエネルギーとショット数を設計しているか</li>
+			<li>不必要な追加施術をすすめないか</li>
+			<li>痛みの管理と副作用への対応体制が整っているか</li>
+			<li>施術料金、麻酔費用、VATを明確に案内しているか</li>
+		</ol>
+	</div>
+
+	<div class="pz-section">
+		<h2>Reyeonk Clinicのオーダーメイド サーマジリフティング</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>ソウル狎鷗亭ロデオにあるReyeonk Clinicは、2009年の開院以来、リフティングと美容施術を行ってきました。</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>17年以上続く診療経験</li>
+			<li>カウンセリングから施術、仕上げまで担当医が直接責任を持つ1対1の担当医制</li>
+			<li>お一人おひとりのお肌の状態に合わせたリフティングデザイン</li>
+			<li>正規の機器と正規チップを使用する原則と、正規品でない場合に1億ウォンを賠償する制度の運営</li>
+			<li>診断のうえ、サーマジとウルサーマジから選択</li>
+			<li>不必要な施術を避ける診療方針</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>同じ600ショットでも、患者様ごとに施術計画は異なります。ご希望の変化と現在のお肌の状態を合わせて確認したうえで、施術計画をご案内します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>サーマジ FAQ｜よくあるご質問</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>サーマジは何歳から受けるのが良いですか？</h3>
+				<p>サーマジを始めるべき決まった年齢はありません。20代でもハリの低下や目元・口元の小ジワがあれば、カウンセリングを通じて検討できますが、お肌の状態が良好であれば必ず受ける必要はありません。年齢よりも、皮膚の厚み、コラーゲンの状態、ハリ低下の程度、老化の原因を総合して判断します。</p>
+			</li>
+			<li>
+				<h3>20代からサーマジを受けると、老化の予防になりますか？</h3>
+				<p>ハリの管理に役立つ場合はありますが、20代から定期的にサーマジを受けることが、長期的な肌の老化を必ず防ぐという意味ではありません。まず現在のお肌の状態を診断していただくことをおすすめします。</p>
+			</li>
+			<li>
+				<h3>サーマジを受けたのに効果がないのはなぜですか？</h3>
+				<p>施術デザインやショットの配分、エネルギー設定、医師の計画と経験、たるみの原因が真皮層だけではない場合、効果を判断する時期などによって、期待した変化と差が出ることがあります。正確な原因は診断が必要です。</p>
+			</li>
+			<li>
+				<h3>サーマジは何ショット受けるのが良いですか？</h3>
+				<p>顔全体は一般的に600ショットを行い、Reyeonk Clinicでは額100ショット、中顔面・下顔面400ショット、顎下・首100ショットに分けます。範囲が広い場合は900ショット程度、まぶたと目の真下は450ショットをおすすめし、費用の負担がある場合は225ショットで行うこともあります。同じショット数なら、同じエネルギーがより小さな範囲に入るため、顔が小さい方が有利です。</p>
+			</li>
+			<li>
+				<h3>サーマジ600ショットの料金はいくらですか？</h3>
+				<p>狎鷗亭のReyeonk Clinicの2026年12月イベント基準で、サーマジFLX 600ショットと睡眠麻酔を含む料金は195万ウォンで、VAT別です。イベントの適用条件と終了日は、クリニックへお問い合わせください。</p>
+			</li>
+			<li>
+				<h3>サーマジは顔の肉を減らす施術ですか？</h3>
+				<p>サーマジは脂肪を減らすことを主な目的とする施術ではありません。ハリと小ジワの改善が主な目的で、顔のボリュームが気になる場合は、原因に応じた別の診断が必要です。</p>
+			</li>
+			<li>
+				<h3>サーマジは痛いほど効果が高いですか？</h3>
+				<p>いいえ。痛みが強いからといって、効果が必ず高まるわけではなく、お肌の状態に合ったエネルギー設定が重要です。痛みに敏感な場合は、医師の判断に基づいて睡眠麻酔を検討できます。</p>
+			</li>
+			<li>
+				<h3>ウルセラとサーマジを同じ日に受けられますか？</h3>
+				<p>はい。<a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">ウルサーマジ</a>の複合施術として、同じ日に行えます。<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ</a>がSMAS層の深いリフティングを、サーマジが真皮層のコラーゲン再生と引き締めを担当し、層ごとに相乗効果を生みます。Reyeonkのシグネチャー複合プログラムで、お肌の状態と健康状態に応じて診断のうえ決定します。</p>
+			</li>
+			<li>
+				<h3>サーマジの効果はいつから感じられ、どれくらい続きますか？</h3>
+				<p>施術直後にも少しハリを感じることがあり、コラーゲンが再生されるにつれて1〜1.5か月頃に最も良くなります。通常9〜12か月続き、個人差があります。</p>
+			</li>
+			<li>
+				<h3>サーマジはどれくらいの間隔で受けるべきですか？</h3>
+				<p>お肌の状態によって異なりますが、1年に1回程度をおすすめします。Reyeonk Clinicでは、約1年を目安にお肌の状態を再評価したうえで、追加の施術を決めます。</p>
+			</li>
+			<li>
+				<h3>サーマジの正規チップはどう確認しますか？</h3>
+				<p>施術前に、正規の機器と正規チップを使用しているか、1人1チップの原則を守っているか、クリニックの正規品の確認手順を問い合わせることをおすすめします。Reyeonk Clinicは、正規品でない場合に1億ウォンを賠償する制度を運営しています。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<h2 style="margin-bottom: 14px">おわりに</h2>
+		<div class="pz-text">
+			<p>サーマジは、年齢を重ねたから、またはハリが心配だからというだけで、必ず受けなければならない施術ではありません。20代から受けるべきか迷っているなら、現在のお肌の状態を正確に診断することが先です。</p>
+			<p>すでにサーマジを受けたものの期待した変化を感じられなかった場合は、ショット数を増やすだけでなく、お肌の老化の原因と以前の施術計画をもう一度確認してみてください。</p>
+		</div>
+		<p class="pz-statement" style="margin-top: 24px">リフティングの始まりは、機器選びではなく、ご自身のお肌を理解することです。</p>
+
+		<h2 style="margin: 40px 0 14px">医療情報の提供</h2>
+		<div class="pz-text">
+			<p><strong>Reyeonk Clinic チェ・ヒョンホ院長</strong> · レーザー・美容施術を直接カウンセリングし、施術します（「親切、丁寧、真心」）</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>大韓レーザー皮膚毛髪学会（대한레이저피부모발학회）正会員</li>
+			<li>大韓美容形成レーザー医学会（대한미용성형레이저의학회）正会員</li>
+			<li>大韓肥満美容学会（대한비만미용학회）正会員</li>
+			<li>大韓フィラー学会（대한필러학회）準会員</li>
+		</ul>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル特別市江南区彦州路172ギル64 Reyeonkビル<br>B1・3F・4F</dd>
+				<dt>交通</dt>
+				<dd>狎鷗亭ロデオ駅6番出口から徒歩約5分</dd>
+				<dt>電話</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">番号をコピー</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">1対1の相談はこちら</a></dd>
+				<dt>ウェブサイト</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韓国語）</dd>
+				<dt>診療時間</dt>
+				<dd>月・火・木 10:00–20:00<br>金 10:00–19:00<br>土 10:00–15:00<br>水・日・祝日は休診</dd>
+				<dt>アクセス</dt>
+				<dd><a href="/ja/location/">道案内を見る</a></dd>
+			</dl>
+		</div>
+		<div class="pz-fine">
+			<span>参考資料：<a href="https://thermage.com/" target="_blank" rel="noopener">サーマジ公式ホームページ（thermage.com）</a></span>
+			<span>※ 本コラムは医療情報の提供を目的としています。施術の効果、持続期間、副作用には個人差があるため、医師と十分に相談したうえで施術をご判断ください。</span>
+			<span>最終更新：2026年12月10日</span>
+		</div>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://reyeonk2.com/ja/blog/thermage-20s-dissatisfaction/#article",
+   "headline": "20代のサーマジ、本当に必要？ 効果と不満足の理由、600ショットの料金まとめ",
+   "description": "20代にサーマジは必要なのか、不満足になる理由、600ショットの配分と効果が出る時期、ウルサーマジとの違い、2026年12月の600ショット料金（195万ウォン、VAT別）まで、狎鷗亭のReyeonk Clinic チェ・ヒョンホ院長がまとめました。",
+   "inLanguage": "ja",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/thermage-20s-dissatisfaction/",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "about": [
+    "サーマジ",
+    "サーマジFLX 600ショット",
+    "20代のリフティング",
+    "ウルサーマジ"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "チェ・ヒョンホ",
+    "jobTitle": "院長",
+    "worksFor": {
+     "@id": "https://reyeonk2.com/#clinic"
+    }
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   },
+   "citation": [
+    {
+     "@type": "CreativeWork",
+     "name": "Thermage",
+     "url": "https://thermage.com/"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Reyeonk Clinic",
+     "item": "https://reyeonk2.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "20代のサーマジ、本当に必要？ 効果と不満足の理由、600ショットの料金まとめ",
+     "item": "https://reyeonk2.com/ja/blog/thermage-20s-dissatisfaction/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "サーマジは何歳から受けるのが良いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "サーマジを始めるべき決まった年齢はありません。20代でもハリの低下や目元・口元の小ジワがあれば、カウンセリングを通じて検討できますが、お肌の状態が良好であれば必ず受ける必要はありません。年齢よりも、皮膚の厚み、コラーゲンの状態、ハリ低下の程度、老化の原因を総合して判断します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "20代からサーマジを受けると、老化の予防になりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ハリの管理に役立つ場合はありますが、20代から定期的にサーマジを受けることが、長期的な肌の老化を必ず防ぐという意味ではありません。まず現在のお肌の状態を診断していただくことをおすすめします。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジを受けたのに効果がないのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術デザインやショットの配分、エネルギー設定、医師の計画と経験、たるみの原因が真皮層だけではない場合、効果を判断する時期などによって、期待した変化と差が出ることがあります。正確な原因は診断が必要です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジは何ショット受けるのが良いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "顔全体は一般的に600ショットを行い、Reyeonk Clinicでは額100ショット、中顔面・下顔面400ショット、顎下・首100ショットに分けます。範囲が広い場合は900ショット程度、まぶたと目の真下は450ショットをおすすめし、費用の負担がある場合は225ショットで行うこともあります。同じショット数なら、同じエネルギーがより小さな範囲に入るため、顔が小さい方が有利です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジ600ショットの料金はいくらですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "狎鷗亭のReyeonk Clinicの2026年12月イベント基準で、サーマジFLX 600ショットと睡眠麻酔を含む料金は195万ウォンで、VAT別です。イベントの適用条件と終了日は、クリニックへお問い合わせください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジは顔の肉を減らす施術ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "サーマジは脂肪を減らすことを主な目的とする施術ではありません。ハリと小ジワの改善が主な目的で、顔のボリュームが気になる場合は、原因に応じた別の診断が必要です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジは痛いほど効果が高いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "いいえ。痛みが強いからといって、効果が必ず高まるわけではなく、お肌の状態に合ったエネルギー設定が重要です。痛みに敏感な場合は、医師の判断に基づいて睡眠麻酔を検討できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ウルセラとサーマジを同じ日に受けられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。ウルサーマジの複合施術として、同じ日に行えます。ウルセラがSMAS層の深いリフティングを、サーマジが真皮層のコラーゲン再生と引き締めを担当し、層ごとに相乗効果を生みます。Reyeonkのシグネチャー複合プログラムで、お肌の状態と健康状態に応じて診断のうえ決定します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジの効果はいつから感じられ、どれくらい続きますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術直後にも少しハリを感じることがあり、コラーゲンが再生されるにつれて1〜1.5か月頃に最も良くなります。通常9〜12か月続き、個人差があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジはどれくらいの間隔で受けるべきですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "お肌の状態によって異なりますが、1年に1回程度をおすすめします。Reyeonk Clinicでは、約1年を目安にお肌の状態を再評価したうえで、追加の施術を決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "サーマジの正規チップはどう確認しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術前に、正規の機器と正規チップを使用しているか、1人1チップの原則を守っているか、クリニックの正規品の確認手順を問い合わせることをおすすめします。Reyeonk Clinicは、正規品でない場合に1億ウォンを賠償する制度を運営しています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "番号をコピー"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "選択しました";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "コピーしました"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>

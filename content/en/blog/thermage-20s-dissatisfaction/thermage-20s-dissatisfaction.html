@@ -1,0 +1,666 @@
+---js
+const permalink = "/en/blog/thermage-20s-dissatisfaction/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Should You Start Thermage in Your 20s? Effects, Reasons for Dissatisfaction and 600-Shot Price Guide";
+const description = "Do you need Thermage in your 20s? Dr. Choi Hyunho of Reyeonk Clinic in Apgujeong explains why some people are dissatisfied, how 600 shots are divided, when results appear, how Ulthermage differs, and the December 2026 price (KRW 1.95 million, VAT excluded).";
+const date = "2026-12-10";
+const alternates = [
+	{ lang: "ko", url: "/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "en", url: "/en/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "ja", url: "/ja/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "zh-Hans", url: "/zh/blog/thermage-20s-dissatisfaction/" },
+	{ lang: "x-default", url: "/blog/thermage-20s-dissatisfaction/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+<style>
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 22px max(18px, 3vw); border-left: 4px solid var(--pz-accent); }
+.pz-summary h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-summary li::marker { color: var(--pz-accent); }
+.pz .pz-sub { font-family: var(--pz-display); font-weight: 700; font-size: 1.1rem; margin: 26px 0 10px; line-height: 1.4; }
+.pz-ol { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; max-width: 40rem; }
+.pz-bul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 40rem; }
+.pz-fine { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; display: grid; gap: 2px; }
+.pz-table table { min-width: 30rem; }
+</style>
+<div class="pz">
+	<p class="pz-hook">Is it a good idea to start Thermage lifting in your 20s?</p>
+	<p class="pz-lead">Not everyone in their 20s needs Thermage. The decision should rest on skin thickness, collagen condition, how much firmness has been lost and what is causing the aging in your face, rather than on age alone. Even with the same Thermage FLX 600 shots, the change you notice can differ depending on your skin and how the treatment is designed. Dr. Choi Hyunho of Reyeonk Clinic in Apgujeong Rodeo explains the effects, the right time to start, why some people are dissatisfied, shot counts, treatment intervals, pain and price.</p>
+
+	<div class="pz-summary">
+		<h2>Key points</h2>
+		<ul>
+			<li><strong>Should I start in my 20s?</strong> There is no set age. If fine lines around the eyes or mouth, or a loss of firmness, bother you, it can be considered after a skin assessment. If you have no firmness concerns, there is no need to rush.</li>
+			<li><strong>Why do some people end up dissatisfied?</strong> The main reasons are the treatment design, the energy level, the doctor's planning and experience, sagging that comes from deeper layers, and judging the result too early.</li>
+			<li><strong>How many shots?</strong> A full face is generally 600 shots (forehead 100 · mid and lower face 400 · under the chin and neck 100). A wider area calls for 900 shots, and 450 shots is recommended for the eyelids and under-eye area.</li>
+			<li><strong>When do results show, and how long do they last?</strong> Results are usually best at around 1 to 1.5 months and generally last 9 to 12 months. Individual results vary.</li>
+			<li><strong>What does it cost?</strong> The December 2026 offer is Thermage FLX 600 shots + sleep anesthesia for KRW 1.95 million (VAT excluded).</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What is Thermage lifting? How it works and what to expect</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Thermage FLX is a non-surgical lifting device that delivers heat to skin tissue with monopolar radiofrequency (RF) energy. The RF heat prompts collagen to contract and remodel, which can improve firmness and fine lines. A cooling system runs during treatment to protect the skin surface.</p>
+			<p>If you wonder how heat relates to firmness, think of grilled squid. Squid curls up when it meets high heat, and skin tissue likewise has a tendency to tighten when it receives heat energy.</p>
+		</div>
+		<h3 class="pz-sub">Main expected effects of Thermage</h3>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>Improved skin firmness</li>
+			<li>Skin tightening</li>
+			<li>Improvement of fine lines around the eyes and mouth</li>
+			<li>Relief of mild sagging</li>
+			<li>Better skin structure through collagen remodeling</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>Thermage is not a treatment whose main aim is to remove fat. It is a lifting option for people concerned about loss of firmness and fine lines.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Is it good to start Thermage in your 20s?</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Collagen in the skin gradually decreases with age, and the balance between its production and breakdown changes. These changes can begin in your 20s, but that does not mean everyone in their 20s should have Thermage. Aging is hard to notice before 30 even though it is under way, which is why some people choose to start managing it early.</p>
+		</div>
+		<h3 class="pz-sub">Thermage considerations by age group</h3>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">Age group</th><th scope="col">Main skin concerns</th><th scope="col">Direction to consider</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">20s</th><td>Early fine lines, loss of firmness</td><td>Selective treatment depending on skin condition</td></tr>
+					<tr><th scope="row">30s</th><td>Reduced firmness, early sagging</td><td>Firmness management</td></tr>
+					<tr><th scope="row">40s</th><td>Sagging, fine lines, changing facial contour</td><td>Custom lifting based on the cause of aging</td></tr>
+					<tr><th scope="row">50s and over</th><td>Combined aging and sagging</td><td>Layer-by-layer assessment and combined treatment</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>Age is only a reference. Whether to have treatment is decided by your individual skin condition.</p>
+		</div>
+		<h3 class="pz-sub">When Thermage can be considered in your 20s</h3>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>Fine lines around the eyes and mouth bother you</li>
+			<li>Your skin looks less firm than that of people your age</li>
+			<li>Firmness has dropped after sudden weight changes</li>
+			<li>Aging has progressed from sun exposure and similar causes</li>
+			<li>A doctor's assessment finds that firmness management is needed</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>If your skin is firm and you have no particular aging concerns, there is no need to start in a hurry; basic care such as sun protection and moisturizing may come first. It is hard to tell from a mirror at what depth your skin's aging has begun, so at Reyeonk Clinic the doctor examines your skin personally and judges whether treatment is needed, rather than going by age alone.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Why do people end up dissatisfied with Thermage?</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Reviews include people who were happy with the change and people who did not feel the effect they expected despite the cost. The reasons fall broadly into the following five.</p>
+		</div>
+		<h3 class="pz-sub">1. A treatment design that does not fit your skin</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Even with 600 shots, face size, skin thickness, degree of aging and the areas that have lost firmness differ from person to person. The plan for where to deliver energy and how to distribute it matters more than the shot count itself.</p>
+		</div>
+		<h3 class="pz-sub">2. Differences in energy level and delivery</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Thermage uses RF heat, so appropriate energy settings and even delivery matter. Using the strongest energy, or more pain, does not mean a better result. The level should be set to suit your skin and the treated area.</p>
+		</div>
+		<h3 class="pz-sub">3. The doctor's treatment planning and experience</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Beyond the device, the doctor's judgment matters in reading the skin and deciding the treatment range, energy level and shot distribution. Check whether the doctor consults with you personally and explains a plan made for you.</p>
+		</div>
+		<h3 class="pz-sub">4. When sagging does not come from the dermis alone</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Facial sagging is influenced not only by the dermis but also by subcutaneous fat, the fascia layer (SMAS) and bone structure. If deeper tissue is the main cause, Thermage alone may not give the change you expect, and a plan such as <a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">Ulthermage</a>, which combines <a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy</a> and Thermage, can be considered.</p>
+		</div>
+		<h3 class="pz-sub">5. Judging the result too early</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Some change may be felt right after treatment, but collagen remodeling continues over time. It is better to observe your skin for a period than to judge the final result from how it looks right afterward.</p>
+		</div>
+		<div class="pz-text" style="margin-top: 18px">
+			<p>Disappointing outcomes such as burns or blisters can also become more likely when the energy level or shot count does not suit you. This is why a one-to-one assessment before treatment matters.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>How many Thermage shots are right? 300, 600 and 900 shots</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>The shot count depends on face size, skin condition and the treatment area. If the number of shots is the same, a person with a smaller face benefits most, because the same energy goes into a smaller area. You could also argue that, at the same count, delivering more energy is advantageous, but we set an appropriate level with both pain and safety in mind.</p>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">Thermage shots</th><th scope="col">Treatment range to consider</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">300 shots</th><td>Focused management of a specific area</td></tr>
+					<tr><th scope="row">600 shots</th><td>Overall firmness management of the face</td></tr>
+					<tr><th scope="row">900 shots</th><td>A wider face or a wider treatment area</td></tr>
+					<tr><th scope="row">Eye Thermage 225 shots</th><td>Around the eyes (when cost is a concern)</td></tr>
+					<tr><th scope="row">Eye Thermage 450 shots</th><td>The eye area including the eyelids and just under the eyes</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>More shots do not automatically mean a better result. What matters is setting the treatment range you need and distributing the shots appropriately by area.</p>
+		</div>
+		<h3 class="pz-sub">How Reyeonk Clinic distributes Thermage FLX 600 shots</h3>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>When treating the whole face with 600 shots for firmness management, we use the following distribution as a baseline.</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>Forehead: 100 shots</li>
+			<li>Mid and lower face: 400 shots</li>
+			<li>Under the chin and neck: 100 shots</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>This is a baseline example. In actual treatment it is adjusted to face size, skin thickness, degree of firmness loss and your concerns.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Thermage vs Ultherapy: what is Ulthermage?</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Thermage and Ultherapy are both non-surgical lifting treatments, but they differ in the energy used and the main goal.</p>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col"></th><th scope="col">Thermage FLX</th><th scope="col">Ultherapy PRIME</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">Energy</th><td>Monopolar radiofrequency (RF)</td><td>Focused ultrasound</td></tr>
+					<tr><th scope="row">Main target</th><td>Skin tissue including the dermis</td><td>Dermis and the fascia layer (SMAS), depending on the set depth</td></tr>
+					<tr><th scope="row">Main purpose</th><td>Firmness and fine-line improvement</td><td>Lifting of deeper tissue</td></tr>
+					<tr><th scope="row">Typical concern</th><td>Loss of firmness</td><td>Jawline and facial sagging</td></tr>
+					<tr><th scope="row">Combined treatment</th><td>Ulthermage</td><td>Ulthermage</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>If surface firmness loss and deeper sagging occur together, <a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">Ulthermage</a>, which makes use of both devices, can be considered. Ulthermage lifts from the surface and from within at the same time, so you can expect a double lifting effect on the outside and inside, and it can be done on the same day. For the whole face, we recommend a combination of Ultherapy PRIME 600 shots and Thermage FLX 600 shots. Not everyone needs both treatments, so the doctor's assessment comes first.</p>
+			<p>Learn more: <a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">Ulthermage</a> · <a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy</a></p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>When do Thermage results appear, and how long do they last?</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>You may feel a slight firmness right after treatment, and as collagen regenerates, results are best at around 1 to 1.5 months. Results generally last 9 to 12 months, with individual variation. The manufacturer's official information also describes the change as starting after treatment and appearing gradually over several months.</p>
+			<p>How long results last depends on skin condition, age, lifestyle and the pace of aging. The recommended interval varies with your skin, but we suggest about once a year, and we reassess your skin around the one-year mark before deciding on further treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Does more pain mean a better result? Is sleep anesthesia available?</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Thermage uses RF heat, so you may feel warmth or a prickling sensation during treatment. The intensity of the pain is not what decides the result. Sensitivity differs from person to person and also varies with skin thickness, treatment area and energy settings, so setting an appropriate level for you matters more than pushing the energy up.</p>
+			<p>Treatment of 600 shots or more can be painful for a long stretch, so we recommend sleep anesthesia if you are sensitive to pain. Reyeonk Clinic performs sleep anesthesia only in an operating room equipped with safety systems and monitors oxygen saturation and other signs. Operating room booking and a review of your medications are required, so same-day sleep anesthesia is difficult; please tell us when you book. Sleep anesthesia carries its own risks and requires a thorough consultation and prior assessment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Thermage FLX 600 shots price in Apgujeong (December 2026)</h2>
+		<div class="pz-event" style="margin-top: 0">
+			<div class="pz-label">December 2026 offer</div>
+			<h3>Thermage FLX 600 shots + sleep anesthesia</h3>
+			<div class="pz-big"><strong>KRW 1.95 million</strong><span>VAT excluded · Ongoing</span></div>
+		</div>
+		<div class="pz-table" style="margin-top: 20px">
+			<table>
+				<thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">Thermage FLX 600 shots + sleep anesthesia</th><td>KRW 1.95 million</td></tr>
+					<tr><th scope="row">Price including 10% VAT</th><td>KRW 2.145 million</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<div class="pz-fine"><span>* VAT excluded; based on the December 2026 offer</span><span>* Sleep anesthesia is performed after the doctor's prior assessment.</span><span>* Please contact the clinic for the offer conditions and end date.</span></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Thermage side effects and precautions</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Thermage is a non-surgical treatment, but side effects are possible. Typical ones include the following.</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>Temporary redness and swelling</li>
+			<li>Warmth and tenderness</li>
+			<li>Changes in skin sensation</li>
+			<li>Burns and blisters</li>
+			<li>Irregular changes in the skin surface</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>If you use an implanted electronic medical device such as a pacemaker, or are being treated for a particular condition, be sure to tell your doctor before treatment. See a doctor if you have severe pain, blisters or persistent skin changes after treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>7 things to check when choosing a Thermage clinic in Apgujeong</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Do not compare on price alone. Check the following as well.</p>
+		</div>
+		<ol class="pz-ol" style="margin-top: 14px">
+			<li>Whether the doctor personally consults and treats you</li>
+			<li>Whether a genuine Thermage device and genuine tip are used</li>
+			<li>Whether the one-tip-per-person rule is followed</li>
+			<li>Whether energy and shot count are designed around your skin</li>
+			<li>Whether unnecessary extra treatments are avoided</li>
+			<li>Whether pain management and a response system for side effects are in place</li>
+			<li>Whether the treatment price, anesthesia fee and VAT are stated clearly</li>
+		</ol>
+	</div>
+
+	<div class="pz-section">
+		<h2>Custom Thermage lifting at Reyeonk Clinic</h2>
+		<div class="pz-text" style="margin-top: 0px">
+			<p>Reyeonk Clinic in Apgujeong Rodeo, Seoul, has offered lifting and aesthetic treatments since opening in 2009.</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>More than 17 years of clinical experience</li>
+			<li>A one-to-one doctor system in which your doctor takes responsibility from consultation through treatment and finishing</li>
+			<li>A custom lifting design based on your skin condition</li>
+			<li>A rule of using genuine devices and genuine tips, with a KRW 100 million compensation policy if a tip is not genuine</li>
+			<li>Choosing between Thermage and Ulthermage after assessment</li>
+			<li>A care approach that avoids unnecessary treatments</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 14px">
+			<p>Even with the same 600 shots, the treatment plan differs from patient to patient. We look at the change you want and your current skin condition together before guiding you through a plan.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Thermage FAQ | Frequently asked questions</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>At what age should I start Thermage?</h3>
+				<p>There is no set age to start Thermage. Someone in their 20s can consider it after a consultation if they have loss of firmness or fine lines around the eyes and mouth, but it is not necessary if the skin is in good condition. We judge by skin thickness, collagen condition, degree of firmness loss and the cause of aging rather than by age.</p>
+			</li>
+			<li>
+				<h3>Does starting Thermage in my 20s prevent aging?</h3>
+				<p>It can help with firmness management, but having Thermage regularly from your 20s does not necessarily prevent long-term skin aging. We recommend an assessment of your current skin first.</p>
+			</li>
+			<li>
+				<h3>Why did I not see an effect after Thermage?</h3>
+				<p>The result can differ from what you expected depending on the treatment design and shot distribution, the energy settings, the doctor's planning and experience, sagging whose cause is not limited to the dermis, and the point at which you judge the result. The exact reason requires an assessment.</p>
+			</li>
+			<li>
+				<h3>How many Thermage shots are right?</h3>
+				<p>For the whole face we generally use 600 shots, and Reyeonk Clinic divides them into 100 for the forehead, 400 for the mid and lower face and 100 for under the chin and neck. For a wider area we recommend about 900 shots, and for the eyelids and just under the eyes we recommend 450 shots; if cost is a concern, 225 shots can be done. With the same shot count, a person with a smaller face benefits more, because the same energy goes into a smaller area.</p>
+			</li>
+			<li>
+				<h3>How much do Thermage 600 shots cost?</h3>
+				<p>As of the December 2026 offer at Reyeonk Clinic in Apgujeong, Thermage FLX 600 shots including sleep anesthesia costs KRW 1.95 million, VAT excluded. Please contact the clinic for the offer conditions and end date.</p>
+			</li>
+			<li>
+				<h3>Is Thermage a treatment to slim the face?</h3>
+				<p>Thermage is not a treatment whose main aim is to reduce fat. Its main purposes are firmness and fine-line improvement, and if facial volume is your concern, a separate assessment of the cause is needed.</p>
+			</li>
+			<li>
+				<h3>Is Thermage more effective if it hurts more?</h3>
+				<p>No. More pain does not necessarily mean a better result; setting an energy level suited to your skin is what matters. If you are sensitive to pain, sleep anesthesia can be considered based on the doctor's judgment.</p>
+			</li>
+			<li>
+				<h3>Can Ultherapy and Thermage be done on the same day?</h3>
+				<p>Yes. They can be done on the same day as the <a href="https://reyeonk.co.kr/ulthermage" target="_blank" rel="noopener">Ulthermage</a> combined treatment. Ultherapy handles deep lifting in the SMAS layer, while Thermage handles collagen regeneration and tightening in the dermis, so the two work in synergy layer by layer. It is Reyeonk's signature combined program, and we decide after an assessment based on your skin and health.</p>
+			</li>
+			<li>
+				<h3>When do Thermage results appear, and how long do they last?</h3>
+				<p>You may feel slight firmness right after treatment, and as collagen regenerates, results are best at around 1 to 1.5 months. They generally last 9 to 12 months, with individual variation.</p>
+			</li>
+			<li>
+				<h3>How often should I have Thermage?</h3>
+				<p>It varies with your skin condition, but we recommend about once a year. At Reyeonk Clinic we reassess your skin around the one-year mark and then decide on further treatment.</p>
+			</li>
+			<li>
+				<h3>How can I check that a Thermage tip is genuine?</h3>
+				<p>Ask before treatment whether a genuine device and genuine tip are used, whether the one-tip-per-person rule is followed, and what the clinic's verification procedure is. Reyeonk Clinic operates a compensation policy of KRW 100 million if a tip is not genuine.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<h2 style="margin-bottom: 14px">Closing thoughts</h2>
+		<div class="pz-text">
+			<p>Thermage is not a treatment you must have simply because you are getting older or worry about firmness. If you are wondering whether to start in your 20s, an accurate assessment of your current skin comes first.</p>
+			<p>If you have already had Thermage but did not feel the change you hoped for, check the cause of your skin aging and your earlier treatment plan again rather than simply adding more shots.</p>
+		</div>
+		<p class="pz-statement" style="margin-top: 24px">Lifting starts not with choosing a device but with understanding your own skin.</p>
+
+		<h2 style="margin: 40px 0 14px">Medical information</h2>
+		<div class="pz-text">
+			<p><strong>Dr. Choi Hyunho, Reyeonk Clinic</strong> · Personally consults on and performs laser and aesthetic treatments ("Kindness, thoroughness, sincerity")</p>
+		</div>
+		<ul class="pz-bul" style="margin-top: 14px">
+			<li>Regular member, Korean Society for Laser, Dermatology and Trichology (대한레이저피부모발학회)</li>
+			<li>Regular member, Korean Society for Aesthetic Plastic and Laser Medicine (대한미용성형레이저의학회)</li>
+			<li>Regular member, Korean Society for Obesity and Aesthetics (대한비만미용학회)</li>
+			<li>Associate member, Korean Filler Society (대한필러학회)</li>
+		</ul>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>Access</dt>
+				<dd>About a 5-minute walk from Apgujeong Rodeo Station Exit 6</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">One-to-one chat</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<div class="pz-fine">
+			<span>Reference: <a href="https://thermage.com/" target="_blank" rel="noopener">Thermage official website (thermage.com)</a></span>
+			<span>* This article is provided for general medical information. Treatment results, how long they last and side effects vary from person to person, so decide on treatment only after a thorough consultation with your doctor.</span>
+			<span>Last updated: December 10, 2026</span>
+		</div>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://reyeonk2.com/en/blog/thermage-20s-dissatisfaction/#article",
+   "headline": "Should You Start Thermage in Your 20s? Effects, Reasons for Dissatisfaction and 600-Shot Price Guide",
+   "description": "Do you need Thermage in your 20s? Dr. Choi Hyunho of Reyeonk Clinic in Apgujeong explains why some people are dissatisfied, how 600 shots are divided, when results appear, how Ulthermage differs, and the December 2026 price (KRW 1.95 million, VAT excluded).",
+   "inLanguage": "en",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/thermage-20s-dissatisfaction/",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "about": [
+    "Thermage",
+    "Thermage FLX 600 shots",
+    "Lifting in your 20s",
+    "Ulthermage"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Choi Hyunho",
+    "jobTitle": "Director",
+    "worksFor": {
+     "@id": "https://reyeonk2.com/#clinic"
+    }
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   },
+   "citation": [
+    {
+     "@type": "CreativeWork",
+     "name": "Thermage",
+     "url": "https://thermage.com/"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Reyeonk Clinic",
+     "item": "https://reyeonk2.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Should You Start Thermage in Your 20s? Effects, Reasons for Dissatisfaction and 600-Shot Price Guide",
+     "item": "https://reyeonk2.com/en/blog/thermage-20s-dissatisfaction/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "At what age should I start Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no set age to start Thermage. Someone in their 20s can consider it after a consultation if they have loss of firmness or fine lines around the eyes and mouth, but it is not necessary if the skin is in good condition. We judge by skin thickness, collagen condition, degree of firmness loss and the cause of aging rather than by age."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does starting Thermage in my 20s prevent aging?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can help with firmness management, but having Thermage regularly from your 20s does not necessarily prevent long-term skin aging. We recommend an assessment of your current skin first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did I not see an effect after Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The result can differ from what you expected depending on the treatment design and shot distribution, the energy settings, the doctor's planning and experience, sagging whose cause is not limited to the dermis, and the point at which you judge the result. The exact reason requires an assessment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many Thermage shots are right?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For the whole face we generally use 600 shots, and Reyeonk Clinic divides them into 100 for the forehead, 400 for the mid and lower face and 100 for under the chin and neck. For a wider area we recommend about 900 shots, and for the eyelids and just under the eyes we recommend 450 shots; if cost is a concern, 225 shots can be done. With the same shot count, a person with a smaller face benefits more, because the same energy goes into a smaller area."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do Thermage 600 shots cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As of the December 2026 offer at Reyeonk Clinic in Apgujeong, Thermage FLX 600 shots including sleep anesthesia costs KRW 1.95 million, VAT excluded. Please contact the clinic for the offer conditions and end date."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Thermage a treatment to slim the face?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Thermage is not a treatment whose main aim is to reduce fat. Its main purposes are firmness and fine-line improvement, and if facial volume is your concern, a separate assessment of the cause is needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Thermage more effective if it hurts more?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. More pain does not necessarily mean a better result; setting an energy level suited to your skin is what matters. If you are sensitive to pain, sleep anesthesia can be considered based on the doctor's judgment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Ultherapy and Thermage be done on the same day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. They can be done on the same day as the Ulthermage combined treatment. Ultherapy handles deep lifting in the SMAS layer, while Thermage handles collagen regeneration and tightening in the dermis, so the two work in synergy layer by layer. It is Reyeonk's signature combined program, and we decide after an assessment based on your skin and health."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do Thermage results appear, and how long do they last?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may feel slight firmness right after treatment, and as collagen regenerates, results are best at around 1 to 1.5 months. They generally last 9 to 12 months, with individual variation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should I have Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It varies with your skin condition, but we recommend about once a year. At Reyeonk Clinic we reassess your skin around the one-year mark and then decide on further treatment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I check that a Thermage tip is genuine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask before treatment whether a genuine device and genuine tip are used, whether the one-tip-per-person rule is followed, and what the clinic's verification procedure is. Reyeonk Clinic operates a compensation policy of KRW 100 million if a tip is not genuine."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "Selected";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "Copied"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
