@@ -1,0 +1,471 @@
+---js
+const permalink = "/zh/blog/virtue-rf-price-effect-pain/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "狎鸥亭 Virtue RF 提拉：价格、效果与疼痛全解析｜眼周与下颌线提拉、毛孔、肤质改善";
+const description = "狎鸥亭丽妍K医院以问答形式整理 Virtue RF 提拉的原理、见效时间与维持、疼痛感、红肿、治疗次数和价格。适合关注眼周与下颌线提拉、毛孔和肤质的您。";
+const date = "2026-12-11";
+const alternates = [
+	{ lang: "ko", url: "/blog/virtue-rf-price-effect-pain/" },
+	{ lang: "en", url: "/en/blog/virtue-rf-price-effect-pain/" },
+	{ lang: "ja", url: "/ja/blog/virtue-rf-price-effect-pain/" },
+	{ lang: "zh-Hans", url: "/zh/blog/virtue-rf-price-effect-pain/" },
+	{ lang: "x-default", url: "/blog/virtue-rf-price-effect-pain/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-toc { margin-top: 28px; max-width: 40rem; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 18px 22px; }
+.pz-toc strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-toc ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
+.pz-section[id] { scroll-margin-top: 16px; }
+.pz h3.pz-sub { font-size: 1.1rem; margin: 24px 0 10px; }
+.pz-steps { margin: 0; padding-left: 1.3em; display: grid; gap: 10px; max-width: 36rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">作者：崔贤镐院长（丽妍K医院）</p>
+	<p class="pz-hook">如果毛孔变得粗大、细纹增多，眼周和下颌线也不如从前</p>
+	<p class="pz-lead">Virtue RF 是诊室里被问得最多的治疗之一。我们围绕常见问题，整理了价格、效果和疼痛感。</p>
+
+	<div class="pz-summary">
+		<strong>一览</strong>
+		<ul>
+			<li><b>什么是 Virtue RF？</b> 是一种微针射频提拉治疗：细小的微针进入真皮层，并在针尖释放射频（RF）能量。</li>
+			<li><b>适合哪些困扰？</b> 常被咨询用于眼周与下颌线提拉、毛孔管理、细纹、肤质改善和痘疤等。</li>
+			<li><b>疼痛感如何？</b> 设备带有冷却系统（ACS），但提高强度时可能会感到疼痛，因此会配合超声辅助局部麻醉。</li>
+			<li><b>恢复期？</b> 可能出现红肿和凹凸不平的压痕感，通常几天内会消退（因人而异）。</li>
+			<li><b>价格？</b> 12月活动：Eye Thera（超声刀 Prime 200发 + Virtue Eye + Eye Tox）110万韩元（不含增值税）。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>什么是 Virtue RF 提拉？</h2>
+		<div class="pz-text">
+			<p>Virtue RF 是一种微针射频治疗：将微针置入皮肤真皮层，再从针尖释放射频（RF）能量，诱导胶原蛋白再生。皮肤表面会有冷却系统（ACS）运作，在保护表皮的同时，将能量传递到真皮层。</p>
+			<p style="margin-top: 12px">手柄会根据治疗部位选用。面部整体和颈部使用带有多根针的手柄，眼周、嘴周、下颌线等精细部位则使用可单针精准调节的手柄。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Virtue RF 与普通射频（热玛吉、Oligio）有什么不同？</h2>
+		<div class="pz-text">
+			<p>最大的区别在于能量进入皮肤的方式。热玛吉和 Oligio 是将治疗头贴在皮肤表面传递射频热量，而 Virtue RF 是由细微的针直接进入真皮层，并在其中传递能量。</p>
+			<p style="margin-top: 12px">因此，热玛吉和 Oligio 多用于整体紧致和弹力护理，Virtue RF 则常与毛孔、细纹、肤质、疤痕等想改善皮肤质地与结构的困扰一起咨询。不是哪一种更好，而是根据困扰和皮肤状态来选择或搭配。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>多久开始见效，能维持多久？</h2>
+		<div class="pz-text">
+			<p>治疗刚结束时，有些人会因肿胀和热感觉得皮肤有紧绷感。随着胶原蛋白再生，肤质通常在1～2周内开始变化，做完3次后，感到毛孔、疤痕和紧致度变化更明显的人较多。效果平均维持3～5个月，建议每1.5～3个月进行一次维持性治疗。具体因皮肤状态、年龄和生活习惯而异。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>针扎进去会很疼吗？</h2>
+		<div class="pz-text">
+			<p>Virtue RF 带有冷却系统（ACS），进针时会立即为皮肤表面降温。不过丽妍K医院为了追求效果，会将强度设置得较高，所以有些人会觉得比 Potenza 更疼。</p>
+			<p style="margin-top: 12px">对疼痛有顾虑的患者，我们会配合使用超声辅助局部麻醉：用 Sonostyler 将麻醉成分送到治疗所达的层次，以减轻疼痛。治疗后可以马上恢复日常生活。如果您对疼痛特别敏感，请在咨询时务必告知。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>治疗后的红肿和压痕能持续多久？</h2>
+		<div class="pz-text">
+			<p>治疗刚结束时，可能会出现发红、针孔痕迹和压痕（凹凸不平的感觉）。通常几天内会消退，可用化妆遮盖，但会因设置强度和皮肤状态而不同。治疗后2～3天，请注意清洁、保湿和防晒。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>需要做几次才有效果？</h2>
+		<div class="pz-text">
+			<p>也有人做1次就能感到肤质变化，但对于毛孔、疤痕这类结构性困扰，我们通常会安排3次，每次间隔4～6周。具体次数和间隔会因皮肤厚度、松弛程度和关注部位而不同，需要在诊室当面查看后决定。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Virtue RF 治疗后会出现脸颊凹陷吗？</h2>
+		<div class="pz-text">
+			<p>Virtue RF 会因深度和能量设置而对脂肪层产生影响，所以面颊脂肪较少或本来就有凹陷的人，设置时要格外谨慎。因此丽妍K医院会先确认面部饱满度和皮肤厚度，再调节深度和能量。如果已经为脸颊凹陷而烦恼，也会一并咨询治疗顺序以及填充剂等饱满度护理。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Virtue Eye 和 Eye Ulthera 可以一起做吗？</h2>
+		<div class="pz-text">
+			<p>眼周皮肤薄而敏感，是否联合以及顺序，要看眼周状态再决定。有时在同一天联合进行，有时间隔一段时间分阶段进行。如果松弛是主要困扰，通常以超声刀系列为咨询重点；如果肤质和细纹也是困扰，则多以 Virtue Eye 为咨询重点。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>按困扰划分的 Virtue RF 咨询要点</h2>
+		<ul class="pz-list">
+			<li><h3>毛孔与肤质改善</h3><p>随着年龄增长，弹力下降，再加上皮脂和紫外线的影响，毛孔会显得粗大、松弛。Virtue RF 向真皮层传递能量、诱导胶原蛋白再生，所以很多人为毛孔和肤质问题来咨询。</p></li>
+			<li><h3>皮肤弹力与细纹</h3><p>可促进胶原蛋白和弹性蛋白再生，对松弛和细纹的护理有帮助。适合想同时护理全脸肤质与紧致度的人。</p></li>
+			<li><h3>眼周弹力与眼角纹</h3><p>眼周皮肤很薄，需要精细调节能量和深度。我们使用眼周专用手柄，细致护理眼角纹和眼下弹力。</p></li>
+			<li><h3>眼睑提拉（Virtue Eye）</h3><p>Virtue Eye 的咨询目的，是改善上眼睑弹力，让眼线更清晰、睁眼更轻松。但如果眼睑松弛严重或皮肤松垂较多，仅靠治疗有局限，手术咨询可能更合适。我们会在检查后如实说明。</p></li>
+			<li><h3>下颌线提拉</h3><p>当皮肤变薄、变松、下颌线开始松垮时，我们从弹力护理的角度来处理。根据面颊松弛程度和脂肪量，有时也会与超声刀、热玛吉等其他提拉一起规划。</p></li>
+			<li><h3>痘疤</h3><p>由于能量可到达真皮层，会以帮助疤痕部位长出新组织为目的来咨询。反应会因疤痕类型（箱型、冰锥型、滚动型等）而不同，通常会搭配其他治疗。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Virtue RF 价格</h2>
+		<div class="pz-text">
+			<p>Virtue RF 是使用治疗头的治疗，有些医院会另外收取治疗头费用，所以比较医院时，请务必确认是否包含治疗头和麻醉费用。目前的活动和套餐，请来电咨询。</p>
+		</div>
+		<div class="pz-table" style="margin-top: 16px">
+			<table>
+				<thead><tr><th>项目</th><th>内容</th><th>12月活动价</th></tr></thead>
+				<tbody>
+					<tr><td>Eye Thera</td><td>超声刀 Prime 200发 + Virtue Eye + Eye Tox</td><td class="pz-price">110万韩元</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<ul class="pz-bullets">
+			<li>不含增值税。</li>
+		</ul>
+		<p class="pz-note">此组合适合想一次性咨询眼周及周边弹力的人，会根据眼周状态调整组合和发数。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>该如何选择 Virtue RF 医院？</h2>
+		<div class="pz-text">
+			<p>各家医院的治疗方式和强度不同，比起名气，建议先确认以下几点。</p>
+		</div>
+		<ul class="pz-bullets">
+			<li>从咨询、治疗到收尾，是否由医生亲自负责</li>
+			<li>是否根据皮肤厚度、松弛程度和饱满度来调节深度和能量</li>
+			<li>治疗头费用和麻醉费用是否包含在价格内</li>
+			<li>是否有疼痛管理方法（如超声辅助局部麻醉）</li>
+			<li>出现副作用或恢复问题时，诊疗和护理是否能持续</li>
+			<li>治疗设备是否为正品，以及医生的培训经历</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院如何进行 Virtue RF</h2>
+		<ul class="pz-list">
+			<li><h3>一对一专属医生制</h3><p>由负责的医疗团队亲自负责咨询、治疗和收尾。</p></li>
+			<li><h3>经验</h3><p>自2009年开业以来，我们进行提拉治疗已超过17年，并根据皮肤厚度、松弛程度和各部位症状为每位患者单独设置。</p></li>
+			<li><h3>疼痛管理</h3><p>通过超声辅助局部麻醉减轻疼痛，并帮助您治疗后马上恢复日常生活。</p></li>
+			<li><h3>预约制</h3><p>无需等待，并有英语、日语、中文咨询人员，外国患者也能放心咨询。外国患者招揽医疗机构登记号：M-2022-01-08-6785。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院医疗团队</h2>
+		<div class="pz-text">
+			<p>崔贤镐院长，以及李枓瓒、金鉉秀两位代表院长，会亲自咨询后再进行治疗。医疗团队的经历如下。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>崔贤镐（최현호） 院长</h3>
+				<p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Tones 医院（톤즈의원）院长</p>
+				<p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）准会员</p>
+			</li>
+			<li>
+				<h3>李枓瓒（이두찬） 代表院长</h3>
+				<p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Jaylin 医院（제이린의원）院长 · 原 Mimisum 医院（미미썸의원）院长</p>
+				<p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training 高级课程结业 · Atiere Key-doctor</p>
+				<p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）正式会员</p>
+			</li>
+			<li>
+				<h3>金鉉秀（김현수） 代表院长</h3>
+				<p>大韩美容外科学会（KACS）（대한미용외과학회）学术理事 · Sunsak 注射（순삭주사）的开发者及专利持有人</p>
+				<p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p>
+			</li>
+		</ul>
+		<p class="pz-note">详细介绍请见<a href="/zh/doctors/">医疗团队页面</a>。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K的诀窍：比设备更重要的是能带来结果的提问</h2>
+		<div class="pz-text">
+			<p>与其把 Virtue 和其他微针射频设备简单地分出高下，不如问清楚：针对您的困扰，为什么选择这样的治疗头和深度。一次较强的治疗，还是分多次循序渐进的治疗更适合，也要结合您的生活安排和皮肤反应来决定。</p>
+			<p style="margin-top: 12px">Virtue 的关键不在于做得有多强，而在于不遗漏、做得恰到好处：在目标层给予所需的能量，恢复后再用同一标准确认效果，下一次的设置才会更精准。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见问题</h2>
+		<ul class="pz-list">
+			<li><h3>Virtue RF 对缩小毛孔也有效吗？</h3><p>它通过诱导真皮胶原蛋白再生，是常被咨询用于改善粗大毛孔和肤质的治疗。会根据毛孔状态决定次数和间隔。</p></li>
+			<li><h3>Virtue RF 对皮肤弹力和细纹有帮助吗？</h3><p>可促进胶原蛋白和弹性蛋白再生，对弹力和细纹护理有帮助。效果因人而异。</p></li>
+			<li><h3>Virtue RF 能改善眼角纹和眼下弹力吗？</h3><p>使用眼周专用手柄，细致护理眼角纹和眼下弹力。眼下脂肪或明显松弛，可能需要其他治疗。</p></li>
+			<li><h3>Virtue RF 对痘疤也有效吗？</h3><p>会以缓解疤痕深度为目的进行咨询，反应和所需次数因疤痕类型而不同。</p></li>
+			<li><h3>Virtue Eye 能改善下垂的眼睑吗？</h3><p>用于改善上眼睑弹力，让眼线更清晰。如果松弛严重，手术咨询可能更合适。</p></li>
+			<li><h3>哪里有医生亲自做 Virtue RF 的医院？</h3><p>丽妍K医院实行一对一专属医生制，从咨询、治疗到收尾均由负责的医疗团队亲自进行。</p></li>
+			<li><h3>想了解狎鸥亭 Virtue RF 提拉的价格。</h3><p>12月活动：Eye Thera（超声刀 Prime 200发 + Virtue Eye + Eye Tox）110万韩元（不含增值税）。其他价格和活动，请来电确认（+82-2-558-5581）。</p></li>
+			<li><h3>在江南、狎鸥亭选择 Virtue RF 医院时要确认什么？</h3><p>请确认：是否由医生从咨询到收尾亲自诊疗，是否根据皮肤厚度和饱满度调节深度与能量，是否包含治疗头和麻醉费用，是否有疼痛管理和术后护理，以及设备是否为正品、医生是否有培训经历。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>了解更多</h2>
+		<ul class="pz-bullets">
+			<li><a href="https://reyeonk.co.kr/virtue" target="_blank" rel="noopener">Virtue RF 治疗介绍（丽妍K医院官网）</a></li>
+			<li><a href="https://reyeonk.co.kr/column/git-virtue-texture-firmness" target="_blank" rel="noopener">专栏：Virtue 为什么同时关注肤质与弹力（李枓瓒代表院长）</a></li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">眼周与下颌线提拉、毛孔、肤质的困扰，请先从咨询开始</p>
+		<p class="pz-invite">每个人的皮肤状态不同，即使是同一种治疗，设置不同，效果和恢复也可能不同。欢迎前来咨询。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街64号<br>地下1层、3层、4层<br>从狎鸥亭罗德奥站6号出口步行约5分钟</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:025585581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">一对一快速咨询</a></dd>
+				<dt>官网</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a></dd>
+				<dt>交通指南</dt>
+				<dd><a href="/zh/location/">查看交通指南</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文仅供一般性信息参考，治疗效果和恢复因人而异，可能出现副作用（发红、肿胀、色素沉着、烫伤等）。接受治疗前，请与医疗人员充分咨询。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "狎鸥亭 Virtue RF 提拉：价格、效果与疼痛全解析｜眼周与下颌线提拉、毛孔、肤质改善",
+   "description": "狎鸥亭丽妍K医院以问答形式整理 Virtue RF 提拉的原理、见效时间与维持、疼痛感、红肿、治疗次数和价格。适合关注眼周与下颌线提拉、毛孔和肤质的您。",
+   "datePublished": "2026-12-11T00:00:00+09:00",
+   "dateModified": "2026-12-11T00:00:00+09:00",
+   "inLanguage": "zh-Hans",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/virtue-rf-price-effect-pain/",
+   "author": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Virtue RF 对缩小毛孔也有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "它通过诱导真皮胶原蛋白再生，是常被咨询用于改善粗大毛孔和肤质的治疗。会根据毛孔状态决定次数和间隔。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Virtue RF 对皮肤弹力和细纹有帮助吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可促进胶原蛋白和弹性蛋白再生，对弹力和细纹护理有帮助。效果因人而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Virtue RF 能改善眼角纹和眼下弹力吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "使用眼周专用手柄，细致护理眼角纹和眼下弹力。眼下脂肪或明显松弛，可能需要其他治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Virtue RF 对痘疤也有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "会以缓解疤痕深度为目的进行咨询，反应和所需次数因疤痕类型而不同。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Virtue Eye 能改善下垂的眼睑吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用于改善上眼睑弹力，让眼线更清晰。如果松弛严重，手术咨询可能更合适。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "哪里有医生亲自做 Virtue RF 的医院？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "丽妍K医院实行一对一专属医生制，从咨询、治疗到收尾均由负责的医疗团队亲自进行。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "想了解狎鸥亭 Virtue RF 提拉的价格。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "12月活动：Eye Thera（超声刀 Prime 200发 + Virtue Eye + Eye Tox）110万韩元（不含增值税）。其他价格和活动，请来电确认（+82-2-558-5581）。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "在江南、狎鸥亭选择 Virtue RF 医院时要确认什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "请确认：是否由医生从咨询到收尾亲自诊疗，是否根据皮肤厚度和饱满度调节深度与能量，是否包含治疗头和麻醉费用，是否有疼痛管理和术后护理，以及设备是否为正品、医生是否有培训经历。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "复制号码"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "已选择";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "已复制"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
