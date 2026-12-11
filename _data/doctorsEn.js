@@ -11,7 +11,7 @@ export default [
 		title: "Representative Director",
 		quote: "Always with all my heart",
 		focus: "Fillers · Lasers · Lifting",
-		intro: "Dr. Lee personally consults on and performs fillers, laser treatments and lifting. Drawing on 16 years of experience, he designs one-on-one treatment plans around each patient's facial structure and skin condition.",
+		intro: "Dr. Lee personally consults on and performs fillers, laser treatments and lifting. Drawing on 17 years of experience, he designs one-on-one treatment plans around each patient's facial structure and skin condition.",
 		career: [
 			"Former Director, Mayfure Clinic (메이퓨어의원)",
 			"Former Director, Jaylin Clinic (제이린의원)",
