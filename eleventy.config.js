@@ -72,7 +72,7 @@ export default async function(eleventyConfig) {
 		metadata: {
 language: "ko",
 			title: "리연케이클리닉",
-			subtitle: "개원 16년, 상담부터 시술까지 원장님이 직접 봅니다.",
+			subtitle: "2009년 개원 17년, 상담부터 시술까지 원장님이 직접 봅니다.",
 			base: "https://reyeonk2.com/",
 			author: {
 				name: "리연케이클리닉"
