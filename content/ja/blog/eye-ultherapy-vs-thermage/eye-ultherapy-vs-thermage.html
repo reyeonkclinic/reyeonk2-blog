@@ -1,0 +1,441 @@
+---js
+const permalink = "/ja/blog/eye-ultherapy-vs-thermage/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "アイウルセラ vs アイサーマジ、自分に合う目元の施術は？（狎鴎亭 Reyeonk Clinic）";
+const description = "まぶたや眉のたるみにはアイウルセラ、目元のハリやキメにはアイサーマジ。効果、ショット数、12月のアイセラ価格、よくあるご質問まで、狎鴎亭のReyeonk Clinicが解説します。";
+const image = "/img/og/eyesera.jpg";
+const date = "2026-12-12";
+const alternates = [
+	{ lang: "ko", url: "/blog/eye-ultherapy-vs-thermage/" },
+	{ lang: "en", url: "/en/blog/eye-ultherapy-vs-thermage/" },
+	{ lang: "ja", url: "/ja/blog/eye-ultherapy-vs-thermage/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eye-ultherapy-vs-thermage/" },
+	{ lang: "x-default", url: "/blog/eye-ultherapy-vs-thermage/" }
+];
+---
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-depth { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; max-width: 40rem; }
+.pz-depth li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 4px 16px; padding: 16px; background: var(--pz-accent-soft); }
+.pz-depth li:nth-child(2) { margin-left: 12px; }
+.pz-depth li:nth-child(3) { margin-left: 24px; }
+.pz-depth .pz-layer { color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; padding-top: 2px; }
+.pz-depth h3 { font-size: 1.1rem; }
+.pz-depth p { grid-column: 2; color: var(--pz-muted); }
+.pz-video { position: relative; margin-top: 28px; aspect-ratio: 16 / 9; background: var(--pz-accent-soft); }
+.pz-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-quote { margin: 28px 0 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--pz-accent); max-width: 34rem; }
+.pz-quote p { font-family: var(--pz-display); font-weight: 500; font-size: 1.1rem; line-height: 1.6; }
+.pz-quote cite { display: block; margin-top: 10px; font-style: normal; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+@media (max-width: 480px) {
+	.pz-depth li, .pz-depth li:nth-child(2), .pz-depth li:nth-child(3) { margin-left: 0; grid-template-columns: 1fr; }
+	.pz-depth p { grid-column: 1; }
+}
+</style>
+
+<div class="pz">
+	<p class="pz-hook">まぶたが下がって目が小さく見える、目元のハリが気になる、そんなお悩みはありませんか？</p>
+	<p class="pz-lead">目元の皮膚は薄くデリケートなため、同じ「たるみ」でも原因となる層が異なります。狎鴎亭のReyeonk Clinicが、アイウルセラとアイサーマジの違いと選び方を解説します。</p>
+
+	<div class="pz-section">
+		<h2>アイウルセラ vs アイサーマジ 比較一覧</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th></th><th>アイウルセラ</th><th>アイサーマジ・第2世代デンシティ ノワール</th></tr></thead>
+				<tbody>
+					<tr><td>作用する部分</td><td>目元の深い層</td><td>目元の皮膚のハリ（まぶたを含む）</td></tr>
+					<tr><td>強み</td><td>引き上げる力</td><td>ハリとキメ</td></tr>
+					<tr><td>使用機器</td><td>目元専用チップ（1.5mm、3.0mm）</td><td>目元専用チップ、アイシールド装着</td></tr>
+					<tr><td>こんなお悩みなら</td><td>まぶたが下がって目が小さく見える、目尻が下がっている</td><td>まぶたや目元の皮膚のハリが低下している</td></tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>アイウルセラ：深い層、引き上げる力</h2>
+		<p class="pz-text">次のような場合は、まず検討してみることができます。</p>
+		<ul class="pz-effects">
+			<li>まぶたが下がって目が小さく見える</li>
+			<li>眉が下がった感じがする</li>
+			<li>二重のラインが細くなり、覆われる感じがする</li>
+			<li>目の下の細かいしわが多い</li>
+		</ul>
+		<div class="pz-text" style="margin-top: 24px">
+			<p><a href="https://reyeonk.co.kr/ultherapy">ウルセラ</a>は超音波で皮膚の深い層を刺激する施術です。目元専用チップ（1.5mm、3.0mm）で、眉・まぶた・目の下のラインの深い層を刺激し、コラーゲンの再生とハリの改善をサポートします。たるみの根本に近い層を扱うため、引き上げる力に強みがあります。</p>
+			<p>まぶたが下がって目が小さく見えたり、目尻が下がった印象がやわらぐことがあります。効果は施術直後ではなく徐々に現れ、個人差があります。目の下のくぼみのようにボリュームが減って生じるお悩みは、リフティングだけでは解決できないため、カウンセリングで見極めます。</p>
+			<p>Reyeonk Clinicでは通常200ショットを基準に計画し、皮膚の厚みやたるみの程度に合わせて調整します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>アイサーマジ・第2世代デンシティ ノワール：ハリとキメ</h2>
+		<div class="pz-text">
+			<p><a href="https://reyeonk.co.kr/thermage">サーマジ</a>は高周波の熱で真皮層を刺激し、コラーゲンの再生と皮膚のハリをサポートする施術です。目元専用チップとアイシールドを着用して、まぶたまでハリを高めることができます。リフティングよりハリがより必要と判断される方には、アイウルセラの代わりにアイサーマジをおすすめすることもあります。</p>
+			<p>目元の小じわ、皮膚のキメ、まぶたの皮膚のハリの改善が期待できます。効果は通常1〜1.5か月頃に最も良く、9〜12か月ほど持続します（個人差があります）。まぶたと目の下は450ショットで計画し、負担が大きい場合は225ショットにします。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>目の下のしわ：20代と40代では違います</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>20代</h3>
+				<p>20代の目の下のしわは、多くの場合、笑ったときだけできる表面のしわです。この場合、深い層に触れる理由はありません。表情筋をやわらげる方法（アイトックス）が先で、変化は2〜7日以内に現れます。</p>
+				<p>目元は狭くデリケートな部位のため、<a href="https://reyeonk.co.kr/botox">ボトックス</a>も注入位置と用量をより精密に設定します。広がりやすい性質のある製剤を目元に広く使ってはいけない理由です。</p>
+			</li>
+			<li>
+				<h3>40代以降</h3>
+				<p>笑わなくてもしわが残ります。真皮の弾力が低下しているため、表面だけでは不十分で、バーチューアイのように真皮にコラーゲンを満たす方法が入ります。4〜12週間かけて徐々に改善します。</p>
+			</li>
+			<li>
+				<h3>色・小じわ・クマ、目の下のくぼみ</h3>
+				<p>目のすぐ下の色・小じわ・クマが気になる方には、<a href="https://reyeonk.co.kr/skin-booster">Re2O</a>アイ＋アイトックスの組み合わせをおすすめすることもあります。それより下のくぼみには、<a href="https://reyeonk.co.kr/filler">目の下のフィラー</a>を行うこともあります。しわなのか、色なのか、くぼみなのかによって使うものが異なります。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>3つの層を一緒に扱う構成、アイセラ</h2>
+		<p class="pz-text">Reyeonk Clinicでは、ウルセラプライム＋バーチューアイ＋アイトックスを1回の来院で一緒に行う構成を<strong>アイセラ</strong>と呼んでいます。</p>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>① アイ<a href="https://reyeonk.co.kr/ultherapy">ウルセラ</a>：深い層、「引き上げる力」</h3>
+				<p>眉・まぶた・目の下のラインの深い層を刺激し、たるみの根本に最も近い層を扱います。</p>
+			</li>
+			<li>
+				<h3>② <a href="https://reyeonk.co.kr/virtue">バーチュー</a>アイ（マイクロニードリング）：中間の層、「肌の質」</h3>
+				<p>目元の皮膚は薄くデリケートで、ハリが落ちるとキメがすぐに崩れます。バーチューアイはマイクロニードルと高周波で真皮層を刺激し、ハリとキメを補います。アイウルセラとは作用する層が異なるため、重なることなく補い合います。</p>
+			</li>
+			<li>
+				<h3>③ アイトックス：表面、「小じわと目もと」</h3>
+				<p>笑ったり目を細めたりしたときにできる目元の小じわは、筋肉の動きから生じます。アイトックスはこの動きをやわらげ、小じわと目元の印象を整えます。</p>
+				<p>目の周りを囲む筋肉（眼輪筋）の外側上部に<a href="https://reyeonk.co.kr/botox">ボトックス</a>が作用すると、目尻を引き下げていた力が弱まり、目尻が上がって見えることがあります。</p>
+			</li>
+		</ul>
+		<p class="pz-text" style="margin-top: 20px">引き上げる力（アイウルセラ）＋肌の質の改善（バーチューアイ）＋小じわの整え（アイトックス）。1回の来院で3つの層を一緒に扱うことができ、状態によって構成を変えることもあります。ハリがより必要と判断される方には、アイウルセラの代わりにアイサーマジで構成します。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>12月イベント</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>施術</th><th>価格</th></tr></thead>
+				<tbody>
+					<tr><td>アイセラ（ウルセラプライム200ショット＋バーチューアイ＋アイトックス）</td><td class="pz-price">110万ウォン</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">すべてVAT別の価格です。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>アイセラ施術事例</h2>
+		<div class="pz-text">
+			<p><strong>狎鴎亭 Reyeonk Clinic［アイセラ］50代女性の実際の施術事例</strong></p>
+			<p>最近、目元のしわとまぶたのたるみのお悩みで狎鴎亭のReyeonk Clinicにお越しになった、50代女性の実際のケースです。</p>
+			<p>以前から深くなった目元のしわと、少しずつ下がってくるまぶたのせいで、目を開けるときに不自然で重く感じていらっしゃいました。</p>
+			<p>院長との1:1の診断を通じて、表面の小じわ、真皮のハリ、深い層のリフティングを一緒に扱うアイセラを行いました。</p>
+			<p>アイセラ施術後、深かった目元のしわがなめらかになっただけでなく、まぶたのハリも戻りました。</p>
+			<p>「目を開けるのがずっと軽くなって、疲れも減り、印象も明るくなってとても嬉しいです」と、大変満足されていました。</p>
+		</div>
+		<div class="pz-video" style="max-width: 360px; aspect-ratio: 9 / 16; margin-left: auto; margin-right: auto"><iframe src="https://www.youtube.com/embed/2TOapq6bTbg" title="Reyeonk Clinic アイセラ施術事例の動画" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+		<p class="pz-note">施術結果は個人の肌の状態によって異なる場合があります。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>参考研究</h2>
+		<div class="pz-text">
+			<p>Kimらは<em>Annals of Dermatology</em> 2023;35(5):360-366に「Periorbital Skin Rejuvenation of Asian Skin Using Microneedle Fractional Radiofrequency」を発表しました。しわのある健康な韓国人11名（30〜75歳）を追跡観察した研究です。マイクロニードル分画高周波の施術後、目尻側のしわが改善し、メラニン指数と経皮水分蒸散量（TEWL）が減少し、組織検査では真皮のコラーゲンとエラスチンの密度が増加しました。ただし、客観的なハリの指標は統計的に有意ではなく、対象者が11名の小規模な研究です。（<a href="https://pubmed.ncbi.nlm.nih.gov/37830418/" target="_blank" rel="noopener">PubMed</a>）</p>
+		</div>
+		<p class="pz-note">この研究はマイクロニードル高周波系の施術に関するもので、アイウルセラやアイサーマジの効果を直接立証した研究ではありません。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>よくあるご質問</h2>
+		<ul class="pz-list">
+			<li><h3>アイウルセラとアイサーマジは何が違いますか？</h3><p>作用する深さとエネルギーが異なります。アイウルセラは超音波で深い層を引き上げる力に、アイサーマジは高周波で真皮のハリとキメに強みがあります。</p></li>
+			<li><h3>目元は何ショット行いますか？</h3><p>アイウルセラは通常200ショットを基準に計画し、皮膚の厚みやたるみの程度に合わせて調整します。アイサーマジはまぶたと目の下が450ショットを基準とし、負担が大きい場合は225ショットに減らします。</p></li>
+			<li><h3>効果はいつ現れ、どのくらい持続しますか？</h3><p>施術後、徐々に現れ、個人差があります。アイサーマジは通常1〜1.5か月頃に効果が最も良く、9〜12か月ほど持続します。推奨周期は肌の状態によって異なりますが、1年単位をおすすめしています。</p></li>
+			<li><h3>痛みはありますか？</h3><p>目元は骨が近いため、痛みをより強く感じる方もいらっしゃいます。痛みに敏感な方は、ご予約の際に事前にお伝えください。睡眠麻酔は安全設備の整った手術室でのみ行い、手術室の予約と服用中のお薬の確認が必要なため、当日の対応は難しい場合があります。</p></li>
+			<li><h3>副作用はありますか？</h3><p>赤み、軽いむくみ、痛みが出ることがあります。多くは一時的ですが個人差があるため、施術前のカウンセリングでご説明します。</p></li>
+			<li><h3>目の下の脂肪が出ていたり、まぶたのたるみが大きい場合も施術で改善しますか？</h3><p>まぶたの皮膚がかなり伸びていたり、目の下の脂肪が目立つ場合は、施術だけでは限界があることがあります。カウンセリングで、施術が合うのか、別の方法が必要なのかをまず見極めてご案内します。</p></li>
+			<li><h3>アイウルセラとアイサーマジを一緒に受けても良いですか？</h3><p>目の状態に応じて、どちらか一方を選ぶか、構成を分けます。一度にすべて行うことが良いとは限らないため、カウンセリング後に決めます。</p></li>
+			<li><h3>料金はいくらですか？</h3><p>12月イベントとして、アイセラ（ウルセラプライム200ショット＋バーチューアイ＋アイトックス）を110万ウォン（VAT別）で行っています。その他の構成はショット数や目の状態によって異なるため、カウンセリング後にご案内します。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Reyeonk Clinicの1:1担当医制度</h2>
+		<div class="pz-text">
+			<p>Reyeonk Clinicは2009年の開院以来、17年以上診療を続けています。1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで直接担当します。</p>
+			<p>予約制のため待ち時間はなく、施術前に十分なカウンセリングを行い、目元の状態に合った方向をご案内します。</p>
+		</div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">目元の施術は、目の状態を直接見て決めます。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル市江南区彦州路172ギル64（Reyeonkビル）<br>地下1階・3階・4階<br>狎鴎亭ロデオ駅6番出口 徒歩5分</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">LINEで相談する</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">WhatsAppで相談する</a></dd>
+				<dt>アクセス</dt>
+				<dd><a href="/ja/location/">来院方法を見る</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本記事は一般的な情報提供を目的としたものです。施術の効果や副作用には個人差があります。施術後は一時的な赤み、腫れ、あざ、痛みなどが出ることがあるため、施術前に医療スタッフとよくご相談ください。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "アイウルセラ vs アイサーマジ、自分に合う目元の施術は？（狎鴎亭 Reyeonk Clinic）",
+   "description": "まぶたや眉のたるみにはアイウルセラ、目元のハリやキメにはアイサーマジ。効果、ショット数、12月のアイセラ価格、よくあるご質問まで、狎鴎亭のReyeonk Clinicが解説します。",
+   "inLanguage": "ja",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/eye-ultherapy-vs-thermage/",
+   "image": "https://reyeonk2.com/img/og/eyesera.jpg",
+   "about": [
+    "アイウルセラ",
+    "アイサーマジ",
+    "アイセラ",
+    "狎鴎亭皮膚科",
+    "Reyeonk Clinic"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Reyeonk Clinic アイセラ施術事例の動画",
+   "description": "狎鴎亭のReyeonk Clinicで行ったアイセラの施術事例動画です。",
+   "thumbnailUrl": "https://i.ytimg.com/vi/2TOapq6bTbg/hqdefault.jpg",
+   "uploadDate": "2026-12-12",
+   "embedUrl": "https://www.youtube.com/embed/2TOapq6bTbg",
+   "contentUrl": "https://youtube.com/shorts/2TOapq6bTbg"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "アイウルセラとアイサーマジは何が違いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "作用する深さとエネルギーが異なります。アイウルセラは超音波で深い層を引き上げる力に、アイサーマジは高周波で真皮のハリとキメに強みがあります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "目元は何ショット行いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アイウルセラは通常200ショットを基準に計画し、皮膚の厚みやたるみの程度に合わせて調整します。アイサーマジはまぶたと目の下が450ショットを基準とし、負担が大きい場合は225ショットに減らします。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "効果はいつ現れ、どのくらい持続しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術後、徐々に現れ、個人差があります。アイサーマジは通常1〜1.5か月頃に効果が最も良く、9〜12か月ほど持続します。推奨周期は肌の状態によって異なりますが、1年単位をおすすめしています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "痛みはありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "目元は骨が近いため、痛みをより強く感じる方もいらっしゃいます。痛みに敏感な方は、ご予約の際に事前にお伝えください。睡眠麻酔は安全設備の整った手術室でのみ行い、手術室の予約と服用中のお薬の確認が必要なため、当日の対応は難しい場合があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "副作用はありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "赤み、軽いむくみ、痛みが出ることがあります。多くは一時的ですが個人差があるため、施術前のカウンセリングでご説明します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "目の下の脂肪が出ていたり、まぶたのたるみが大きい場合も施術で改善しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "まぶたの皮膚がかなり伸びていたり、目の下の脂肪が目立つ場合は、施術だけでは限界があることがあります。カウンセリングで、施術が合うのか、別の方法が必要なのかをまず見極めてご案内します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "アイウルセラとアイサーマジを一緒に受けても良いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "目の状態に応じて、どちらか一方を選ぶか、構成を分けます。一度にすべて行うことが良いとは限らないため、カウンセリング後に決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "料金はいくらですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "12月イベントとして、アイセラ（ウルセラプライム200ショット＋バーチューアイ＋アイトックス）を110万ウォン（VAT別）で行っています。その他の構成はショット数や目の状態によって異なるため、カウンセリング後にご案内します。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "番号をコピー"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "選択しました";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "コピーしました"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
