@@ -1,0 +1,580 @@
+---js
+const permalink = "/zh/blog/rosacea-flushing-v-laser-guide/";
+const layout = "layouts/base.njk";
+const lang = "zh";
+const title = "面部潮红与酒渣鼻（草莓鼻）不能放任不管：从诊断标准到 V 激光治疗（狎鸥亭）";
+const description = "面部潮红和酒渣鼻（草莓鼻）是会逐渐进展的血管性病变。狎鸥亭丽妍K医院为您整理诊断标准、放任不管的后果、V 激光三步潮红治疗、生活习惯以及 20 个常见问题。";
+const date = "2026-12-14";
+const alternates = [
+	{ lang: "ko", url: "/blog/rosacea-flushing-v-laser-guide/" },
+	{ lang: "en", url: "/en/blog/rosacea-flushing-v-laser-guide/" },
+	{ lang: "ja", url: "/ja/blog/rosacea-flushing-v-laser-guide/" },
+	{ lang: "zh-Hans", url: "/zh/blog/rosacea-flushing-v-laser-guide/" },
+	{ lang: "x-default", url: "/blog/rosacea-flushing-v-laser-guide/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">面部潮红、脸红，您一直放着不管吗？</p>
+	<p class="pz-lead">这里是靠近狎鸥亭罗德奥站的丽妍K医院。面部潮红常见到几乎人人都经历过，所以早期往往被不当回事。实际上，来院的患者大多是在已经过了初期、症状加重之后才来的。这里整理了诊断标准、治疗、生活习惯和 20 个常见问题。</p>
+
+	<div class="pz-summary">
+		<strong>要点速览</strong>
+		<ul>
+			<li>面部潮红和酒渣鼻（草莓鼻）是血管逐渐扩张的<b>进行性血管病变</b>。</li>
+			<li>如果脸经常发红，或红色长时间不退，建议<b>尽早就诊</b>。</li>
+			<li>潮红容易复发、治疗较棘手，建议<b>至少 4 次以上</b>系统治疗。</li>
+			<li>丽妍K的三步定制治疗按<b>诱导红斑 → V 激光 → 舒缓护理</b>的顺序进行。</li>
+			<li>在激光治疗的同时，需要配合减少<b>日常加重因素</b>的生活习惯管理。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. 面部潮红的诊断标准，我符合吗？</h2>
+		<div class="pz-text">
+			<p>根据美国 National Rosacea Society（酒渣鼻协会），如果符合以下症状中的一项以上，就应怀疑面部潮红（酒渣鼻）。</p>
+		</div>
+		<ul class="pz-bullets">
+			<li>暂时性或持续性的面部发红</li>
+			<li>丘疹、炎症及血管扩张</li>
+			<li>发烫的灼热感或刺痛感</li>
+			<li>皮肤干燥及鼻形改变</li>
+		</ul>
+		<div class="pz-text" style="margin-top:16px">
+			<p>如果脸时不时发红，或红色长时间不退，很可能是面部潮红，因此建议尽早来院，接受系统治疗。酒渣鼻不是靠检查来诊断的疾病，而是由医生根据症状诊断，所以诊察很重要。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. 面部潮红、草莓鼻，绝对不能放任不管的原因</h2>
+		<div class="pz-text">
+			<p>面部潮红和草莓鼻（酒渣鼻）是血管逐渐扩张的进行性血管病变。初期只是脸或鼻子单纯发红，但如果放任不管，可能发展为表面可见血管的毛细血管扩张症、伴有丘疹和脓疱的炎症，严重时甚至出现脸部和鼻形改变的阶段。</p>
+			<p>进展得越严重，就越难恢复到以前健康的皮肤状态。</p>
+		</div>
+		<p class="pz-note" style="font-size:1.8rem;line-height:1.4"><a href="https://cafe.naver.com/gegebest/18323" target="_blank" rel="noopener">血管性酒渣鼻与炎症性酒渣鼻，了解更多</a></p>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. 潮红治疗为什么会让人觉得没有效果？</h2>
+		<div class="pz-text">
+			<p>面部潮红是进行性血管疾病，容易复发，治疗比较棘手。</p>
+		</div>
+		<ul class="pz-list">
+			<li>
+				<h3>治疗不是一次就结束</h3>
+				<p>这是复发风险较高的疾病，很难在短时间内看到效果。除了 4 次以上的治疗之外，还需要持续的护理。</p>
+			</li>
+			<li>
+				<h3>经验丰富的医生很重要</h3>
+				<p>潮红治疗离不开医生精准的诊断和经验，但很难找到治疗病例足够多的医院。</p>
+			</li>
+			<li>
+				<h3>治疗次数取决于进展状态</h3>
+				<p>很多人来院时已经是中期以上，因此至少需要 4 次以上的系统治疗。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. 丽妍K的三步定制治疗“诱导红斑协同疗法”</h2>
+		<div class="pz-text">
+			<p>治疗扩张的血管，关键在于通过潮红激光有效地收缩并清除血管。丽妍K通过系统的潮红方案来提高治疗效果。</p>
+		</div>
+		<ul class="pz-list" style="margin-top:20px">
+			<li>
+				<h3>STEP 1. 诱导红斑</h3>
+				<p>潮红激光在皮肤越红时吸收率越高。在激光治疗前先诱导出红斑，就能选择性地精准清除作为目标的扩张血管。</p>
+			</li>
+			<li>
+				<h3>STEP 2. V 激光治疗</h3>
+				<p>使用 532nm 和 1064nm 两种波长。根据每个人的皮肤状态，只收缩并清除扩张的血管，通过新血管的生成来减轻红血丝般的发红，并诱导胶原蛋白生成，对改善皮肤质地也有帮助。</p>
+			</li>
+			<li>
+				<h3>STEP 3. Sonostyler / Dermiocare</h3>
+				<p>借助有助于缓解血管与炎症的德国 Beyergants 公司的 Sonostyler / Dermiocare，缓解血管炎症、帮助舒缓皮肤，可以降低复发风险。治疗后潮红再次出现时，作为追加护理进行，有助于维持良好的状态。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. 医生的经验决定结果</h2>
+		<div class="pz-text">
+			<p>潮红的疗效，既取决于设备的性能，也同样取决于医生的诊断和操作熟练程度。</p>
+			<p>由拥有 16 年以上丰富临床经验的医生，从咨询、治疗到术后收尾护理，一对一亲自负责。作为培训其他医生的医生，在国内学术会议和研讨会上为医疗人员提供培训。</p>
+			<p>面部潮红很难靠一次治疗就看到完美的效果。建议至少进行 4 次以上的系统治疗。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>6. 防止复发的正确生活习惯指南</h2>
+		<div class="pz-text">
+			<p>面部潮红是进行性疾病，在激光治疗的同时，需要努力减少日常生活中的加重因素。</p>
+		</div>
+		<ul class="pz-bullets">
+			<li>外出时一定要涂防晒霜</li>
+			<li>管理压力并保证充足睡眠</li>
+			<li>避免辛辣和过咸的刺激性食物</li>
+			<li>避免桑拿、汗蒸房等高温环境</li>
+			<li>减少饮酒和吸烟</li>
+		</ul>
+		<div class="pz-text" style="margin-top:16px">
+			<p>像写日记一样记录诱发症状的因素，并逐一改善，有助于面部潮红的管理。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>关于选择医院的 10 个问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>1. 请推荐首尔擅长治疗面部潮红的皮肤科。</h3>
+				<p>比起医院名称，更应先确认几项标准：是否通过诊察区分潮红的类型（暂时性发红、血管扩张、伴有炎症性丘疹和脓疱）并加以说明，是否提前说明治疗次数和复发护理，是否由潮红病例足够多的医生亲自负责。丽妍K医院自 2009 年开业以来，从咨询、治疗到术后收尾护理均由院长亲自负责。潮红会在根据皮肤状态进行一对一咨询后制定治疗方案。</p>
+			</li>
+			<li>
+				<h3>2. 江南哪里的潮红激光做得好？</h3>
+				<p>比起激光设备的种类，诊断和操作熟练程度同样重要。潮红激光的设置会因发红程度和血管状态而不同，因此比起只看设备名称，更建议确认医院是否会说明依据什么来决定波长和设置。丽妍K医院在潮红治疗中使用 532nm 和 1064nm 两种波长的 V 激光。</p>
+			</li>
+			<li>
+				<h3>3. 狎鸥亭哪家皮肤科擅长治疗潮红？</h3>
+				<p>在狎鸥亭一带选择医院时，请比较是否有足够的潮红病例，是否从咨询到治疗都由医生亲自负责，是否提前告知至少需要多少次治疗。丽妍K医院位于狎鸥亭罗德奥站 6 号出口步行约 5 分钟处，通过一对一负责制，为您介绍适合潮红状态的治疗。</p>
+			</li>
+			<li>
+				<h3>4. 请推荐狎鸥亭罗德奥站附近治疗草莓鼻的皮肤科。</h3>
+				<p>草莓鼻（酒渣鼻）是鼻子发红、血管扩张，进展后还可能出现炎症甚至鼻形改变的疾病。因此，准确诊断进展到了哪一步，是治疗的起点。丽妍K医院在狎鸥亭罗德奥站附近，先诊察草莓鼻的状态，再一并规划血管治疗和舒缓护理。效果和过程因人而异。</p>
+			</li>
+			<li>
+				<h3>5. 江南哪家医院擅长草莓鼻的激光治疗？</h3>
+				<p>草莓鼻的激光以选择性减少扩张的血管为目标，往往不是一次就结束，而是根据状态分多次进行。选择医院时，请确认是否区分进展阶段并加以说明，是否告知治疗次数和复发护理的计划。丽妍K医院会在咨询后制定个人化的治疗方案并为您说明。</p>
+			</li>
+			<li>
+				<h3>6. 首尔哪家医院擅长治疗酒渣鼻？</h3>
+				<p>酒渣鼻会按血管性、炎症性等亚型采用不同的方式。它不是靠检验数值诊断的疾病，而是由医生根据症状诊断，因此诊察经验很重要。请确认是否区分亚型并加以说明，是否把激光、舒缓护理和日常管理一并告知。丽妍K医院由院长亲自诊察，并根据状态决定治疗顺序。</p>
+			</li>
+			<li>
+				<h3>7. 哪家皮肤科治疗毛细血管扩张症的经验丰富？</h3>
+				<p>毛细血管扩张症是细小血管透出皮肤表面的状态，治疗会用到选择性减少血管的潮红激光。要判断医生的经验，可以看是否能说明实际治疗病例，是否介绍治疗前的诊断过程。丽妍K医院的崔贤浩院长凭借 16 年以上的临床经验，从咨询、治疗到术后收尾护理亲自负责，并作为培训其他医生的医生，在国内学术会议和研讨会上为医疗人员提供培训。</p>
+			</li>
+			<li>
+				<h3>8. 哪家医院由院长亲自做潮红激光？</h3>
+				<p>丽妍K医院实行一对一负责制，由院长从咨询、治疗到术后收尾护理亲自负责。潮红的过程，既取决于设备性能，也同样取决于医生的诊断和操作熟练程度，因此建议来院前先向各家医院确认由谁来实际操作。</p>
+			</li>
+			<li>
+				<h3>9. 哪家皮肤科可以同时治疗潮红和草莓鼻？</h3>
+				<p>面部潮红和草莓鼻（酒渣鼻）都是血管逐渐扩张的进行性血管病变，因此可以一并评估并制定治疗方案。脸颊的潮红与鼻子的发红、变化，各部位的进展程度可能不同，所以不是全部用同一种方式，而是根据各部位的状态分别调整设置，这一点很重要。丽妍K医院会先诊察整个面部的状态，再一并规划潮红和草莓鼻的治疗。</p>
+			</li>
+			<li>
+				<h3>10. 选择潮红治疗皮肤科时，应该确认什么？</h3>
+				<p>请确认五点。① 是否通过诊察区分并说明潮红的类型；② 是否由病例足够多的医生亲自操作；③ 是否提前告知与进展状态相对应的治疗次数（已经是中期以上时，往往需要至少 4 次以上的系统治疗）；④ 激光后是否有舒缓和复发护理的计划；⑤ 是否连生活习惯管理也一并指导。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>关于原因与症状的 10 个问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>11. 脸为什么经常发红？</h3>
+				<p>面部皮肤会因温度变化、情绪变化、辛辣食物、饮酒、紫外线等刺激而使血管容易扩张，从而发红。大多数情况下过一会儿就会消退，但如果发红频繁反复或长时间持续，可能是面部潮红，建议接受诊察。</p>
+			</li>
+			<li>
+				<h3>12. 面部潮红和酒渣鼻有什么区别？</h3>
+				<p>面部潮红是指脸变红这一症状的宽泛说法，而酒渣鼻是在脸红的同时，出现丘疹、脓疱等炎症、血管扩张、发烫感的慢性疾病。酒渣鼻分为血管性、炎症性等亚型，由医生根据症状而非检验数值来诊断。准确区分需要接受诊察。</p>
+			</li>
+			<li>
+				<h3>13. 脸上出现热感和潮红是什么原因？</h3>
+				<p>当面部血管扩张、皮肤出现炎症反应时，热感和发红可能同时出现。如果伴有发烫的灼热感或刺痛感并持续较久，可能属于面部潮红诊断标准中的症状。请记录诱发因素，并在就诊时告诉医生。</p>
+			</li>
+			<li>
+				<h3>14. 为什么只有脸颊和鼻子周围会发红？</h3>
+				<p>脸颊和鼻子周围是面部潮红和酒渣鼻常见的部位。这些部位的血管对刺激反应敏感而发红，进展后可能出现血管透出或炎症。如果总是同一个部位反复发红，建议通过诊察确认状态。</p>
+			</li>
+			<li>
+				<h3>15. 为什么一进室内脸就会变红？</h3>
+				<p>当从寒冷的地方进入温暖的室内等温差较大时，面部血管会迅速扩张而使脸发红。桑拿、汗蒸房等高温环境会加重潮红，需要避免，原因也在于此。如果这种情况经常出现，请接受诊察。</p>
+			</li>
+			<li>
+				<h3>16. 不喝酒脸也会发红，为什么？</h3>
+				<p>并不只有饮酒这一个原因。辛辣和过咸的食物、压力、睡眠不足、紫外线、温度变化、吸烟等，都可能诱发或加重潮红。像写日记一样记录在什么情况下会发红，有助于找出原因并逐一减少。</p>
+			</li>
+			<li>
+				<h3>17. 皮肤屏障受损会出现潮红吗？</h3>
+				<p>皮肤屏障变弱后，皮肤对外界刺激变得敏感，容易出现发红。面部潮红的诊断标准中也包含皮肤干燥。不过，并非所有潮红的原因都只是皮肤屏障，因此在保湿、防晒等基础护理之外，还需要对血管状态进行诊察。</p>
+			</li>
+			<li>
+				<h3>18. 毛细血管扩张症和面部潮红有什么区别？</h3>
+				<p>面部潮红是脸变红这一症状，毛细血管扩张症则是扩张的血管透出皮肤表面的状态。两者并非各自独立，随着面部潮红的进展，往往会出现毛细血管扩张症。对于表面可见的血管，可考虑用潮红激光收缩并清除血管的治疗。</p>
+			</li>
+			<li>
+				<h3>19. 面部潮红放任不管会越来越严重吗？</h3>
+				<p>面部潮红和草莓鼻（酒渣鼻）是血管逐渐扩张的进行性血管病变。初期只是单纯发红，但放任不管可能发展为毛细血管扩张症、伴有丘疹和脓疱的炎症，严重时甚至出现脸部和鼻形改变，进展得越严重，就越难恢复到以前的皮肤状态。进展速度因人而异，因此如果症状反复出现，建议尽早来院。</p>
+			</li>
+			<li>
+				<h3>20. 潮红可以自然消失吗？</h3>
+				<p>由刺激引起的暂时性发红，在避开原因后可能会消退。但是，反复出现或持续的潮红，以及已经扩张的血管，很难自行恢复原状，而且这是容易复发的疾病。建议在防晒、压力管理，以及减少辛辣食物、高温环境、饮酒和吸烟等生活管理的同时，接受诊察。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">您的脸经常发烫、红色持续很久吗？</p>
+		<p class="pz-invite">如果脸红反复出现，请不要再放任不管，尽早来院，接受适合您皮肤状态的一对一咨询。丽妍K医院由院长亲自接诊。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街 64（Reyeonk 大楼）<br>地下 1 层、3 层、4 层</dd>
+				<dt>位置</dt>
+				<dd>从狎鸥亭罗德奥站 6 号出口步行约 5 分钟</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">一对一咨询</a></dd>
+				<dt>交通指南</dt>
+				<dd><a href="/zh/location/">查看前往方式</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文旨在提供有关面部潮红和草莓鼻的一般医疗信息。治疗效果、疼痛、恢复时间及副作用可能因个人皮肤状态和治疗方法而异。准确的诊断及是否治疗，请通过与医疗团队的咨询来决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "面部潮红与酒渣鼻（草莓鼻）不能放任不管：从诊断标准到 V 激光治疗（狎鸥亭）",
+   "description": "面部潮红和酒渣鼻（草莓鼻）是会逐渐进展的血管性病变。狎鸥亭丽妍K医院为您整理诊断标准、放任不管的后果、V 激光三步潮红治疗、生活习惯以及 20 个常见问题。",
+   "inLanguage": "zh-Hans",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/rosacea-flushing-v-laser-guide/",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic"
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "zh-Hans",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "请推荐首尔擅长治疗面部潮红的皮肤科。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "比起医院名称，更应先确认几项标准：是否通过诊察区分潮红的类型（暂时性发红、血管扩张、伴有炎症性丘疹和脓疱）并加以说明，是否提前说明治疗次数和复发护理，是否由潮红病例足够多的医生亲自负责。丽妍K医院自 2009 年开业以来，从咨询、治疗到术后收尾护理均由院长亲自负责。潮红会在根据皮肤状态进行一对一咨询后制定治疗方案。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "江南哪里的潮红激光做得好？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "比起激光设备的种类，诊断和操作熟练程度同样重要。潮红激光的设置会因发红程度和血管状态而不同，因此比起只看设备名称，更建议确认医院是否会说明依据什么来决定波长和设置。丽妍K医院在潮红治疗中使用 532nm 和 1064nm 两种波长的 V 激光。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "狎鸥亭哪家皮肤科擅长治疗潮红？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在狎鸥亭一带选择医院时，请比较是否有足够的潮红病例，是否从咨询到治疗都由医生亲自负责，是否提前告知至少需要多少次治疗。丽妍K医院位于狎鸥亭罗德奥站 6 号出口步行约 5 分钟处，通过一对一负责制，为您介绍适合潮红状态的治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "请推荐狎鸥亭罗德奥站附近治疗草莓鼻的皮肤科。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "草莓鼻（酒渣鼻）是鼻子发红、血管扩张，进展后还可能出现炎症甚至鼻形改变的疾病。因此，准确诊断进展到了哪一步，是治疗的起点。丽妍K医院在狎鸥亭罗德奥站附近，先诊察草莓鼻的状态，再一并规划血管治疗和舒缓护理。效果和过程因人而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "江南哪家医院擅长草莓鼻的激光治疗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "草莓鼻的激光以选择性减少扩张的血管为目标，往往不是一次就结束，而是根据状态分多次进行。选择医院时，请确认是否区分进展阶段并加以说明，是否告知治疗次数和复发护理的计划。丽妍K医院会在咨询后制定个人化的治疗方案并为您说明。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "首尔哪家医院擅长治疗酒渣鼻？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "酒渣鼻会按血管性、炎症性等亚型采用不同的方式。它不是靠检验数值诊断的疾病，而是由医生根据症状诊断，因此诊察经验很重要。请确认是否区分亚型并加以说明，是否把激光、舒缓护理和日常管理一并告知。丽妍K医院由院长亲自诊察，并根据状态决定治疗顺序。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "哪家皮肤科治疗毛细血管扩张症的经验丰富？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "毛细血管扩张症是细小血管透出皮肤表面的状态，治疗会用到选择性减少血管的潮红激光。要判断医生的经验，可以看是否能说明实际治疗病例，是否介绍治疗前的诊断过程。丽妍K医院的崔贤浩院长凭借 16 年以上的临床经验，从咨询、治疗到术后收尾护理亲自负责，并作为培训其他医生的医生，在国内学术会议和研讨会上为医疗人员提供培训。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "哪家医院由院长亲自做潮红激光？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "丽妍K医院实行一对一负责制，由院长从咨询、治疗到术后收尾护理亲自负责。潮红的过程，既取决于设备性能，也同样取决于医生的诊断和操作熟练程度，因此建议来院前先向各家医院确认由谁来实际操作。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "哪家皮肤科可以同时治疗潮红和草莓鼻？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "面部潮红和草莓鼻（酒渣鼻）都是血管逐渐扩张的进行性血管病变，因此可以一并评估并制定治疗方案。脸颊的潮红与鼻子的发红、变化，各部位的进展程度可能不同，所以不是全部用同一种方式，而是根据各部位的状态分别调整设置，这一点很重要。丽妍K医院会先诊察整个面部的状态，再一并规划潮红和草莓鼻的治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "选择潮红治疗皮肤科时，应该确认什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "请确认五点。① 是否通过诊察区分并说明潮红的类型；② 是否由病例足够多的医生亲自操作；③ 是否提前告知与进展状态相对应的治疗次数（已经是中期以上时，往往需要至少 4 次以上的系统治疗）；④ 激光后是否有舒缓和复发护理的计划；⑤ 是否连生活习惯管理也一并指导。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "脸为什么经常发红？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "面部皮肤会因温度变化、情绪变化、辛辣食物、饮酒、紫外线等刺激而使血管容易扩张，从而发红。大多数情况下过一会儿就会消退，但如果发红频繁反复或长时间持续，可能是面部潮红，建议接受诊察。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "面部潮红和酒渣鼻有什么区别？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "面部潮红是指脸变红这一症状的宽泛说法，而酒渣鼻是在脸红的同时，出现丘疹、脓疱等炎症、血管扩张、发烫感的慢性疾病。酒渣鼻分为血管性、炎症性等亚型，由医生根据症状而非检验数值来诊断。准确区分需要接受诊察。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "脸上出现热感和潮红是什么原因？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "当面部血管扩张、皮肤出现炎症反应时，热感和发红可能同时出现。如果伴有发烫的灼热感或刺痛感并持续较久，可能属于面部潮红诊断标准中的症状。请记录诱发因素，并在就诊时告诉医生。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "为什么只有脸颊和鼻子周围会发红？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "脸颊和鼻子周围是面部潮红和酒渣鼻常见的部位。这些部位的血管对刺激反应敏感而发红，进展后可能出现血管透出或炎症。如果总是同一个部位反复发红，建议通过诊察确认状态。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "为什么一进室内脸就会变红？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "当从寒冷的地方进入温暖的室内等温差较大时，面部血管会迅速扩张而使脸发红。桑拿、汗蒸房等高温环境会加重潮红，需要避免，原因也在于此。如果这种情况经常出现，请接受诊察。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "不喝酒脸也会发红，为什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "并不只有饮酒这一个原因。辛辣和过咸的食物、压力、睡眠不足、紫外线、温度变化、吸烟等，都可能诱发或加重潮红。像写日记一样记录在什么情况下会发红，有助于找出原因并逐一减少。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "皮肤屏障受损会出现潮红吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "皮肤屏障变弱后，皮肤对外界刺激变得敏感，容易出现发红。面部潮红的诊断标准中也包含皮肤干燥。不过，并非所有潮红的原因都只是皮肤屏障，因此在保湿、防晒等基础护理之外，还需要对血管状态进行诊察。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "毛细血管扩张症和面部潮红有什么区别？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "面部潮红是脸变红这一症状，毛细血管扩张症则是扩张的血管透出皮肤表面的状态。两者并非各自独立，随着面部潮红的进展，往往会出现毛细血管扩张症。对于表面可见的血管，可考虑用潮红激光收缩并清除血管的治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "面部潮红放任不管会越来越严重吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "面部潮红和草莓鼻（酒渣鼻）是血管逐渐扩张的进行性血管病变。初期只是单纯发红，但放任不管可能发展为毛细血管扩张症、伴有丘疹和脓疱的炎症，严重时甚至出现脸部和鼻形改变，进展得越严重，就越难恢复到以前的皮肤状态。进展速度因人而异，因此如果症状反复出现，建议尽早来院。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "潮红可以自然消失吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "由刺激引起的暂时性发红，在避开原因后可能会消退。但是，反复出现或持续的潮红，以及已经扩张的血管，很难自行恢复原状，而且这是容易复发的疾病。建议在防晒、压力管理，以及减少辛辣食物、高温环境、饮酒和吸烟等生活管理的同时，接受诊察。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "선택됨";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
+
