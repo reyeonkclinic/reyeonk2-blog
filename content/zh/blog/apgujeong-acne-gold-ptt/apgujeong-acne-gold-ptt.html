@@ -1,0 +1,490 @@
+---js
+const permalink = "/zh/blog/apgujeong-acne-gold-ptt/";
+const layout = "layouts/base.njk";
+const lang = "zh";
+const title = "狎鸥亭痤疮治疗与 Gold PTT：反复长闭口粉刺、化脓性痘痘的 15 个常见问题";
+const description = "Gold PTT 对皮脂腺和炎症性痤疮有效吗？狎鸥亭丽妍K医院为您解答闭口粉刺、化脓性痘痘、成人痘、复发、痘印与疤痕、术后注意事项等 15 个常见问题。";
+const date = "2026-12-15";
+const image = "/img/og/apgujeong-acne-gold-ptt.jpg";
+const alternates = [
+	{ lang: "ko", url: "/blog/apgujeong-acne-gold-ptt/" },
+	{ lang: "en", url: "/en/blog/apgujeong-acne-gold-ptt/" },
+	{ lang: "ja", url: "/ja/blog/apgujeong-acne-gold-ptt/" },
+	{ lang: "zh-Hans", url: "/zh/blog/apgujeong-acne-gold-ptt/" },
+	{ lang: "x-default", url: "/blog/apgujeong-acne-gold-ptt/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">反复长闭口粉刺、化脓性痘痘，Gold PTT 能帮上忙吗？</p>
+	<p class="pz-lead">这里是狎鸥亭罗德奥站附近的丽妍K医院。如果清痘后同一个位置的痘痘还是反复出现，或者红肿的化脓性痘痘不断发作，也许是时候重新审视治疗方向了。我们整理了关于 Gold PTT 最常被问到的 15 个问题。</p>
+
+	<div class="pz-summary">
+		<strong>一目了然</strong>
+		<ul>
+			<li><b>Gold PTT</b> 是先用超声波把金纳米粒子导入皮肤，再照射激光，设计上作用于皮脂腺和痤疮杆菌的治疗。</li>
+			<li>反复长闭口粉刺或化脓性痘痘的人可以前来咨询，<b>是否适合需经诊断后</b>由医生判断。</li>
+			<li>无需口服药物即可进行，据称与传统光动力疗法（PDT）相比，防晒方面的限制负担较小。</li>
+			<li>已经留下的<b>红色痘印和疤痕</b>，会通过其他治疗另行咨询。</li>
+			<li>反应和恢复过程<b>因人而异</b>。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>狎鸥亭痤疮治疗，什么是 Gold PTT？</h2>
+		<div class="pz-text">
+			<p>Gold PTT 是先用超声波把特殊设计的金纳米粒子导入皮肤，再照射 800nm 以上特定波长激光的治疗。据称其设计上作用于与痤疮相关的皮脂腺和痤疮杆菌。</p>
+			<p>无需口服药物即可进行，据称与传统光动力疗法（PDT）相比，术后防晒方面的限制负担较小。但并不是所有痘痘都适合同一种方法，所以会先检查您的皮肤状态再决定。</p>
+		</div>
+		<figure class="pz-fig"><img src="./img/gold-ptt-intro.jpg" alt="Gold PTT 介绍：使用纳米金颗粒的治疗说明" width="1000" height="1000" loading="lazy"></figure>
+		<figure class="pz-fig"><img src="./img/gold-ptt-vs-pdt.jpg" alt="传统光动力疗法（PDT）与 Gold PTT 的原理、日常生活、光敏性、效果对比表" width="1000" height="1107" loading="lazy"></figure>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院的 Gold PTT 是这样进行的</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>整瓶 Gold PTT 全部使用</h3>
+				<p>每次治疗都会用完整整一瓶 Gold PTT。</p>
+			</li>
+			<li>
+				<h3>主治医生从头到尾亲自负责</h3>
+				<p>实行一对一专属诊疗，从咨询、治疗到收尾护理，都由主治医生亲自进行。</p>
+			</li>
+			<li>
+				<h3>从清痘到吸收护理</h3>
+				<p>由拥有 10 年以上经验的皮肤管理师负责清痘、超声波吸收护理和清洁。</p>
+			</li>
+			<li>
+				<h3>使用获得 FDA 批准的优选设备</h3>
+				<p>使用 V 激光 Genesis 模式、MCL31、PicoSure 等设备，根据皮肤状态进行定制治疗。</p>
+			</li>
+		</ul>
+		<figure class="pz-fig" style="margin-top: 24px"><img src="./img/doctor-treatment.jpg" alt="丽妍K医院主治医生使用激光设备手柄进行治疗的场景" width="1000" height="1001" loading="lazy"></figure>
+		<figure class="pz-vid" style="margin: 24px 0 0">
+			<video controls playsinline preload="metadata" poster="/video/gold-ptt-video-poster.jpg" width="720" height="1280">
+				<source src="/video/gold-ptt-video.mp4" type="video/mp4">
+			</video>
+			<figcaption>Gold PTT 涂抹过程（已对面部做马赛克处理）</figcaption>
+		</figure>
+		<p class="pz-note">※ 治疗反应和结果可能因人而异。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>关于 Gold PTT 效果与原理的问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>1. Gold PTT 能减少皮脂腺吗？</h3>
+				<p>Gold PTT 据称是先用超声波把金纳米粒子导入皮肤，再照射 800nm 以上特定波长的激光，设计上作用于皮脂腺和痤疮杆菌的治疗。它以皮脂腺护理为目标，但皮脂分泌量会有多大变化、能维持多久，会因皮肤状态、激素和生活习惯而有很大差异。治疗次数和间隔会在检查后通过咨询确定。</p>
+			</li>
+			<li>
+				<h3>2. Gold PTT 对炎症性痤疮有效吗？</h3>
+				<p>红肿的炎症性痘痘往往与皮脂腺和痤疮杆菌有关，因此可以咨询 Gold PTT。不过，结节、囊肿这类较深且炎症严重的痘痘，可能需要其他治疗或配合进行。适合哪种方法由医生在检查后判断，反应因人而异。</p>
+			</li>
+			<li>
+				<h3>3. 闭口粉刺（小颗粒痘痘）也能用 Gold PTT 治疗吗？</h3>
+				<p>闭口粉刺多由毛孔堵塞引起，如果在同一位置反复出现，可以从皮脂腺护理的角度咨询 Gold PTT。在丽妍K医院，由拥有 10 年以上经验的皮肤管理师负责清痘、超声波吸收护理和清洁，因此可以把治疗和护理一起规划。是否适合，会在查看您的皮肤状态后告知。</p>
+			</li>
+			<li>
+				<h3>4. 成人痘和反复发作的痘痘也有效吗？</h3>
+				<p>成人痘常常反复出现在下巴和嘴周，由皮脂、激素变化、压力、睡眠、使用的化妆品等多种因素叠加造成，所以很难只用一种治疗来解释。如果痘痘总是反复，建议先确认原因，再制定包含 Gold PTT 的治疗计划。反应因人而异。</p>
+			</li>
+			<li>
+				<h3>5. Gold PTT 能减少痘痘复发吗？</h3>
+				<p>Gold PTT 是破坏皮脂腺和痤疮杆菌的治疗，因此可以减少反复发作的痘痘及其复发。从资料来看，也有研究结果显示，治疗 3 次左右后，约有 6 个月没有长痘。</p>
+			</li>
+			<li>
+				<h3>6. Gold PTT 对痘印和疤痕也有效吗？</h3>
+				<p>Gold PTT 据称主要针对痘痘形成的过程，也就是皮脂腺和痤疮杆菌，并不是直接治疗已经留下的红色痘印或凹陷疤痕的方法。红色痘印、色素沉着和疤痕，需要另行咨询适合其状态的其他治疗。丽妍K医院会使用 V 激光等设备，把痘痘之后的痘印护理也接着一并查看。疤痕越深，改善可能越有限。</p>
+			</li>
+		</ul>
+	</div>
+	<div class="pz-section">
+		<h2>关于术后反应与注意事项的问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>7. 做完 Gold PTT 后痘痘反而冒得更多，是为什么？</h3>
+				<p>在破坏扩大的皮脂腺的过程中，周围的皮脂腺也会受到影响，所以可能会有 2 到 3 天左右冒出痘痘。这是自然的过程，大约 4 天后就会消退，请不用担心。如果觉得不舒服，也可以来院进行清痘。</p>
+			</li>
+			<li>
+				<h3>8. Gold PTT 术后有哪些注意事项？</h3>
+				<p>术后可能出现暂时的发红、刺痛、干燥。建议以温和洁面、充分保湿和防晒为基础，避免自己挤痘痘或强力去角质等刺激皮肤的行为。具体注意事项会根据治疗当天的皮肤状态告知，请按照指导执行。</p>
+			</li>
+		</ul>
+	</div>
+	<div class="pz-section">
+		<h2>按症状划分的咨询问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>9. 下巴反复长痘，Gold PTT 有效吗？</h3>
+				<p>下巴周围的痘痘常因激素变化，或口罩、手触摸脸部等刺激而反复出现。如果总是长在同一个位置，可以从皮脂腺护理的角度咨询 Gold PTT，同时也建议一并检查生活中的原因。效果和恢复过程因人而异，是否适合需经检查后判断。</p>
+			</li>
+			<li>
+				<h3>10. 脸上出油太多，做 Gold PTT 会变好吗？</h3>
+				<p>如果油性皮肤同时反复长痘，可以以皮脂腺护理为目的咨询 Gold PTT。不过，并不是出油多的人都适合这种治疗，如果您更在意毛孔粗大，也可能有更适合的其他项目。如果您在意毛孔，也请参考我们的<a href="/zh/blog/potenza-pore-guide/">Potenza 毛孔指南</a>。</p>
+			</li>
+			<li>
+				<h3>11. 化脓性痘痘很严重，应该做哪种激光？</h3>
+				<p>化脓性痘痘要根据炎症程度、皮肤类型和是否留有痘印来选择，没有适用于所有人的唯一一种激光。丽妍K医院使用 V 激光 Genesis 模式、MCL31、PicoSure 等设备，包括 Gold PTT 在内，根据皮肤状态进行定制治疗。如果炎症严重，也可能建议配合服药。</p>
+			</li>
+			<li>
+				<h3>12. 痘痘总是复发，需要做皮脂腺治疗吗？</h3>
+				<p>如果清痘和护肤之后，同一个位置的痘痘仍然反复，就有必要查看皮脂腺方面的情况。像 Gold PTT 这样设计上作用于皮脂腺的治疗可以作为选择之一，但是否需要，要在确认目前的痘痘状态、日常护理习惯和正在服用的药物后，通过诊断来判断。</p>
+			</li>
+			<li>
+				<h3>13. 敏感肌也可以做 Gold PTT 吗？</h3>
+				<p>敏感肌并不一定不能做，但如果皮肤屏障较弱，或发红、刺痛比较明显，可能会调整治疗时间和强度，或建议先做舒缓护理。咨询时，请务必告知正在服用的药物、是否怀孕或哺乳、过敏及皮肤疾病病史，以及最近做过的治疗。</p>
+			</li>
+			<li>
+				<h3>14. 发红和痘痘可以同时治疗吗？</h3>
+				<p>痘痘炎症引起的发红，与面部潮红、酒渣鼻这类血管问题引起的发红，原因并不相同，所以首先需要通过检查加以区分。如果两者同时存在，会根据状态规划治疗的顺序和方法。如果您在意发红，也请参考我们的<a href="/zh/blog/rosacea-flushing-v-laser-guide/">面部潮红与酒渣鼻（草莓鼻）V 激光治疗文章</a>。</p>
+			</li>
+			<li>
+				<h3>15. 男性痘痘治疗，Gold PTT 也有效吗？</h3>
+				<p>男性同样可以前来咨询。男性皮肤的皮脂分泌往往较多，再加上剃须的刺激，痘痘容易反复，因此可以从皮脂腺护理的角度考虑 Gold PTT。是否适合以及反应如何，无论性别都由检查后判断，且因人而异。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>如何选择痤疮治疗医院</h2>
+		<ul class="pz-bullets">
+			<li>诊断与咨询：是否会确认您目前的痘痘状态、日常护理习惯和正在服用的药物</li>
+			<li>定制治疗计划：是否会说明治疗方法和次数、可期待的变化与局限，以及术后反应</li>
+			<li>治疗后护理：痘痘消退后，是否会接着查看红色痘印和疤痕</li>
+		</ul>
+		<figure class="pz-fig"><img src="./img/acne-clinic-checkpoints.jpg" alt="选择痤疮医院时的检查要点：学术活动、治疗方法、治疗经验、设备" width="1000" height="1651" loading="lazy"></figure>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">趁痘印还没变深之前，用适合自己皮肤的方法尽早检查。</p>
+		<p class="pz-invite">如果您正为反复发作的痘痘烦恼，请来丽妍K医院检查皮肤状态，接受一对一的定制咨询。治疗费用会因方法、次数和皮肤状态而不同，咨询后为您说明。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街 64（Reyeonk 大楼）<br>地下 1 层、3 层、4 层</dd>
+				<dt>位置</dt>
+				<dd>从狎鸥亭罗德奥站 6 号出口步行约 5 分钟</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>KakaoTalk</dt>
+				<dd><a href="https://pf.kakao.com/_MTfIxd" target="_blank" rel="noopener">一对一咨询</a></dd>
+				<dt>交通指南</dt>
+				<dd><a href="/zh/location/">查看前往方式</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文旨在提供有关痤疮和 Gold PTT 的一般信息。治疗效果、反应、恢复时间及副作用可能因个人皮肤状态而异。准确的诊断及是否治疗，请通过与医疗团队的咨询来决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "狎鸥亭痤疮治疗与 Gold PTT：反复长闭口粉刺、化脓性痘痘的 15 个常见问题",
+   "description": "Gold PTT 对皮脂腺和炎症性痤疮有效吗？狎鸥亭丽妍K医院为您解答闭口粉刺、化脓性痘痘、成人痘、复发、痘印与疤痕、术后注意事项等 15 个常见问题。",
+   "inLanguage": "zh",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/apgujeong-acne-gold-ptt/",
+   "image": "https://reyeonk2.com/img/og/apgujeong-acne-gold-ptt.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "丽妍K医院"
+   },
+   "publisher": {
+    "@id": "https://reyeonk2.com/#clinic"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Gold PTT 涂抹过程视频",
+   "description": "Gold PTT 涂抹过程（已对面部做马赛克处理）",
+   "thumbnailUrl": "https://reyeonk2.com/video/gold-ptt-video-poster.jpg",
+   "contentUrl": "https://reyeonk2.com/video/gold-ptt-video.mp4",
+   "uploadDate": "2026-10-27",
+   "duration": "PT3S"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Gold PTT 能减少皮脂腺吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gold PTT 据称是先用超声波把金纳米粒子导入皮肤，再照射 800nm 以上特定波长的激光，设计上作用于皮脂腺和痤疮杆菌的治疗。它以皮脂腺护理为目标，但皮脂分泌量会有多大变化、能维持多久，会因皮肤状态、激素和生活习惯而有很大差异。治疗次数和间隔会在检查后通过咨询确定。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gold PTT 对炎症性痤疮有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "红肿的炎症性痘痘往往与皮脂腺和痤疮杆菌有关，因此可以咨询 Gold PTT。不过，结节、囊肿这类较深且炎症严重的痘痘，可能需要其他治疗或配合进行。适合哪种方法由医生在检查后判断，反应因人而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "闭口粉刺（小颗粒痘痘）也能用 Gold PTT 治疗吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "闭口粉刺多由毛孔堵塞引起，如果在同一位置反复出现，可以从皮脂腺护理的角度咨询 Gold PTT。在丽妍K医院，由拥有 10 年以上经验的皮肤管理师负责清痘、超声波吸收护理和清洁，因此可以把治疗和护理一起规划。是否适合，会在查看您的皮肤状态后告知。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "成人痘和反复发作的痘痘也有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "成人痘常常反复出现在下巴和嘴周，由皮脂、激素变化、压力、睡眠、使用的化妆品等多种因素叠加造成，所以很难只用一种治疗来解释。如果痘痘总是反复，建议先确认原因，再制定包含 Gold PTT 的治疗计划。反应因人而异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gold PTT 能减少痘痘复发吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gold PTT 是破坏皮脂腺和痤疮杆菌的治疗，因此可以减少反复发作的痘痘及其复发。从资料来看，也有研究结果显示，治疗 3 次左右后，约有 6 个月没有长痘。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gold PTT 对痘印和疤痕也有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gold PTT 据称主要针对痘痘形成的过程，也就是皮脂腺和痤疮杆菌，并不是直接治疗已经留下的红色痘印或凹陷疤痕的方法。红色痘印、色素沉着和疤痕，需要另行咨询适合其状态的其他治疗。丽妍K医院会使用 V 激光等设备，把痘痘之后的痘印护理也接着一并查看。疤痕越深，改善可能越有限。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "做完 Gold PTT 后痘痘反而冒得更多，是为什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在破坏扩大的皮脂腺的过程中，周围的皮脂腺也会受到影响，所以可能会有 2 到 3 天左右冒出痘痘。这是自然的过程，大约 4 天后就会消退，请不用担心。如果觉得不舒服，也可以来院进行清痘。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gold PTT 术后有哪些注意事项？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "术后可能出现暂时的发红、刺痛、干燥。建议以温和洁面、充分保湿和防晒为基础，避免自己挤痘痘或强力去角质等刺激皮肤的行为。具体注意事项会根据治疗当天的皮肤状态告知，请按照指导执行。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "下巴反复长痘，Gold PTT 有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "下巴周围的痘痘常因激素变化，或口罩、手触摸脸部等刺激而反复出现。如果总是长在同一个位置，可以从皮脂腺护理的角度咨询 Gold PTT，同时也建议一并检查生活中的原因。效果和恢复过程因人而异，是否适合需经检查后判断。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "脸上出油太多，做 Gold PTT 会变好吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "如果油性皮肤同时反复长痘，可以以皮脂腺护理为目的咨询 Gold PTT。不过，并不是出油多的人都适合这种治疗，如果您更在意毛孔粗大，也可能有更适合的其他项目。如果您在意毛孔，也请参考我们的Potenza 毛孔指南。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "化脓性痘痘很严重，应该做哪种激光？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "化脓性痘痘要根据炎症程度、皮肤类型和是否留有痘印来选择，没有适用于所有人的唯一一种激光。丽妍K医院使用 V 激光 Genesis 模式、MCL31、PicoSure 等设备，包括 Gold PTT 在内，根据皮肤状态进行定制治疗。如果炎症严重，也可能建议配合服药。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "痘痘总是复发，需要做皮脂腺治疗吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "如果清痘和护肤之后，同一个位置的痘痘仍然反复，就有必要查看皮脂腺方面的情况。像 Gold PTT 这样设计上作用于皮脂腺的治疗可以作为选择之一，但是否需要，要在确认目前的痘痘状态、日常护理习惯和正在服用的药物后，通过诊断来判断。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "敏感肌也可以做 Gold PTT 吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "敏感肌并不一定不能做，但如果皮肤屏障较弱，或发红、刺痛比较明显，可能会调整治疗时间和强度，或建议先做舒缓护理。咨询时，请务必告知正在服用的药物、是否怀孕或哺乳、过敏及皮肤疾病病史，以及最近做过的治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "发红和痘痘可以同时治疗吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "痘痘炎症引起的发红，与面部潮红、酒渣鼻这类血管问题引起的发红，原因并不相同，所以首先需要通过检查加以区分。如果两者同时存在，会根据状态规划治疗的顺序和方法。如果您在意发红，也请参考我们的面部潮红与酒渣鼻（草莓鼻）V 激光治疗文章。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "男性痘痘治疗，Gold PTT 也有效吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "男性同样可以前来咨询。男性皮肤的皮脂分泌往往较多，再加上剃须的刺激，痘痘容易反复，因此可以从皮脂腺护理的角度考虑 Gold PTT。是否适合以及反应如何，无论性别都由检查后判断，且因人而异。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "선택됨";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
+
