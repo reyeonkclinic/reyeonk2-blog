@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 		{% set absoluteUrl %}{{ page.url | htmlBaseUrl(metadata.url) }}{% endset %}
 		<url>
 			<loc>{{ absoluteUrl }}</loc>
-			<lastmod>{{ page.date | htmlDateString }}</lastmod>
+			<lastmod>{{ (page.data.modified or page.date) | htmlDateString }}</lastmod>
 			{%- for a in page.data.alternates %}
 			<xhtml:link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url | htmlBaseUrl(metadata.url) }}"/>
 			{%- endfor %}

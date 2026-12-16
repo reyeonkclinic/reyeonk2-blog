@@ -363,3 +363,17 @@ header {
 .qr-list li { text-align: center; font-size: 0.85rem; line-height: 1.4; }
 .qr-list img { display: block; width: 100%; max-width: 120px; height: auto; aspect-ratio: 1; object-fit: contain; margin: 0 auto 0.4rem; background: #fff; padding: 4px; border-radius: 4px; }
 @media (max-width: 480px) { .qr-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 18rem; } }
+
+.breadcrumb ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25em 0.5em;
+	list-style: none;
+	margin: 0 0 0.75em;
+	padding: 0;
+	font-size: 0.85em;
+}
+.breadcrumb li + li::before {
+	content: "›";
+	margin-right: 0.5em;
+}

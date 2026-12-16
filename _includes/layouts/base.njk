@@ -150,6 +150,30 @@
 		</header>
 
 		<main id="main">
+			{#- 번역 글(/en|ja|zh/blog/<slug>/)은 post 레이아웃을 쓰지 않으므로 경로 표시와 BreadcrumbList를 여기서 붙인다 #}
+			{%- if lang and lang != "ko" and "/blog/" in page.url and (page.url.split("/") | length) > 4 and "BreadcrumbList" not in content %}
+			{%- if lang == "en" %}{% set bc = { home: "Home", blog: "Columns", homeUrl: "/en/", blogUrl: "/en/blog/" } %}
+			{%- elif lang == "ja" %}{% set bc = { home: "ホーム", blog: "コラム", homeUrl: "/ja/", blogUrl: "/ja/blog/" } %}
+			{%- else %}{% set bc = { home: "首页", blog: "专栏", homeUrl: "/zh/", blogUrl: "/zh/blog/" } %}{% endif %}
+			<nav class="breadcrumb" aria-label="Breadcrumb">
+				<ol>
+					<li><a href="{{ bc.homeUrl }}">{{ bc.home }}</a></li>
+					<li><a href="{{ bc.blogUrl }}">{{ bc.blog }}</a></li>
+					<li aria-current="page">{{ title }}</li>
+				</ol>
+			</nav>
+			<script type="application/ld+json" eleventy:ignore>
+			{
+				"@context": "https://schema.org",
+				"@type": "BreadcrumbList",
+				"itemListElement": [
+					{ "@type": "ListItem", "position": 1, "name": {{ bc.home | dump | safe }}, "item": "{{ bc.homeUrl | htmlBaseUrl(metadata.url) }}" },
+					{ "@type": "ListItem", "position": 2, "name": {{ bc.blog | dump | safe }}, "item": "{{ bc.blogUrl | htmlBaseUrl(metadata.url) }}" },
+					{ "@type": "ListItem", "position": 3, "name": {{ title | dump | safe }}, "item": "{{ page.url | htmlBaseUrl(metadata.url) }}" }
+				]
+			}
+			</script>
+			{%- endif %}
 			<heading-anchors>
 				{{ content | safe }}
 			</heading-anchors>
