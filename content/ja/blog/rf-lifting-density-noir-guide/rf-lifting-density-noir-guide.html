@@ -1,0 +1,453 @@
+---js
+const permalink = "/ja/blog/rf-lifting-density-noir-guide/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "デンシティの料金・効果・ノワールの違いまとめ｜高周波リフティング、サーマジとの比較、痛み、頬のこけ";
+const description = "デンシティの料金と効果、2世代デンシティ ノワールの違い、高周波リフティングの仕組み、クラシックとアルファの比較、サーマジとの違い、痛み・腫れ・回復・術後の注意点、クリニックの選び方まで、狎鴎亭のReyeonk Clinicが質問ごとにまとめました。";
+const date = "2026-12-17";
+const alternates = [
+	{ lang: "ko", url: "/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "en", url: "/en/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "ja", url: "/ja/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "zh-Hans", url: "/zh/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "x-default", url: "/blog/rf-lifting-density-noir-guide/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+</style>
+<div class="pz">
+	<p class="pz-hook">肌が下がって見えたり、小じわが増えたと感じたら、高周波リフティングを調べる方が多いはずです。</p>
+	<p class="pz-lead">狎鴎亭のReyeonk Clinicが、デンシティの料金と効果、2世代デンシティ ノワールの違い、サーマジとの比較、痛みと回復まで、よくあるご質問の順にまとめました。</p>
+	<figure class="pz-fig"><img src="./img/treatment-scene.jpg" alt="デンシティのハンドピースで高周波リフティングを施術する様子" width="1000" height="1334"></figure>
+
+	<div class="pz-summary">
+		<strong>ひと目でわかるポイント</strong>
+		<ul><li><b>デンシティ</b>は、高周波（RF）エネルギーを肌に届けて組織に熱反応を起こし、ハリの改善を目指す非侵襲のリフティング施術です。</li><li><b>デンシティ ノワール</b>は従来のデンシティをアップグレードした2世代の機器で、ジェントルモードとインフィニットモードがあります。</li><li><b>クラシック</b>はモノポーラ高周波、<b>アルファ（アルファチップ）</b>はモノポーラとバイポーラを併用する構成です。</li><li><b>Reyeonk Clinicの12月イベント価格</b>は、2世代デンシティ ノワール クラシック600ショット99万ウォン、アルファ600ショット149万ウォンです（VAT別）。</li><li>痛み・効果・回復には個人差が大きいため、<b>院長がカウンセリングのうえでショット数とエネルギーを決めること</b>が大切です。</li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>高周波リフティングとは？ デンシティはどんな施術？</h2>
+		<div class="pz-text"><p>年齢とともに、真皮のコラーゲンやエラスチンなど肌の構造をつくる成分が変化し、肌のハリや支える力が低下することがあります。スキンケアや機能性化粧品を続けても、以前のようなハリを感じにくいという方が多い理由です。</p><p>高周波（RF）リフティングは、熱エネルギーを肌に届けてコラーゲンの再形成とハリの改善を目指す施術です。その中で<b>デンシティ（DENSITY）</b>は非侵襲の高周波リフティングで、肌の状態や施術条件によって、次のような変化が期待できます。</p></div>
+		<ul class="pz-effects"><li>肌のハリの改善</li><li>小じわの緩和</li><li>肌の引き締め</li></ul>
+		<p class="pz-note">毛穴の大きさやシワ、たるみの程度によって結果は異なり、すべてのお悩みが高周波リフティングだけで解決するわけではありません。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティとデンシティ ノワールの違い</h2>
+		<div class="pz-text"><p><b>ノワールは従来のデンシティをアップグレードした2世代の機器</b>です。従来のデンシティの高周波の効果に、2つのモードが加わりました。</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>ジェントルモード</h3><p>肌に押し当てる深さを調整し、部位ごとに接触条件を合わせられるモードです。</p></li>
+			<li><h3>インフィニットモード</h3><p>設定した範囲内で連続的に出力し、広い部位にも均一にエネルギーを届けるモードです。</p></li>
+		</ul>
+		<figure class="pz-fig"><img src="./img/noir-device.jpg" alt="デンシティ ノワール機器：ジェントルモードとインフィニットモード" width="1000" height="1000" loading="lazy"></figure>
+		<p class="pz-note">モードごとの実際の痛みや効果は、肌の状態や施術設定によって異なります。モデル名だけで効果が高いと決めつけず、適用できるモードと施術計画を医師にご確認ください。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティ クラシックとアルファの違い</h2>
+		<div class="pz-table"><table><thead><tr><th>区分</th><th>高周波方式</th><th>検討するとき</th></tr></thead><tbody><tr><td>クラシック</td><td>モノポーラ（単極）</td><td>真皮の深い層のハリを中心にケアしたいとき</td></tr><tr><td>アルファ（アルファチップ）</td><td>モノポーラ + バイポーラ（双極）</td><td>ハリとあわせて小じわや肌のキメまでケアしたいとき</td></tr></tbody></table></div>
+		<figure class="pz-fig"><img src="./img/mono-bipolar.jpg" alt="デンシティがモノポーラとバイポーラの高周波を1ショットで交互に照射する原理の図" width="1000" height="1000" loading="lazy"></figure>
+		<p class="pz-note">アルファだからといって、誰にでも良い結果が出るわけではありません。肌の状態、施術の目的、ご予算を考慮して選びます。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティとサーマジは何が違うの？</h2>
+		<div class="pz-text"><p>どちらも高周波リフティングですが、高周波の方式と構成が異なります。サーマジFLXはFDA承認を受けて20年以上使われてきたモノポーラ高周波の機器で、デンシティ アルファはモノポーラとバイポーラを併用します。</p></div>
+		<div style="margin-top: 16px"><div class="pz-table"><table><thead><tr><th>項目</th><th>サーマジ FLX</th><th>デンシティ アルファ</th></tr></thead><tbody><tr><td>高周波方式</td><td>モノポーラ</td><td>モノポーラ + バイポーラ</td></tr><tr><td>作用する部位</td><td>真皮の深部</td><td>浅い層 + 深い層</td></tr><tr><td>痛み</td><td>強いと感じる方が多い</td><td>比較的穏やかと感じる方が多い</td></tr><tr><td>料金</td><td>ショット数・麻酔の有無により異なる</td><td>サーマジより低め</td></tr></tbody></table></div></div>
+		<p class="pz-note">痛みや効果は、施術部位、エネルギー設定、ショット数、個人の敏感さによって異なるため、一律に比べることは難しいです。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティの料金｜12月イベント価格</h2>
+		<div class="pz-text"><p>デンシティの料金は、機器の世代、チップの構成、ショット数によって異なります。Reyeonk Clinicの12月イベント価格は次のとおりです。</p></div>
+		<div class="pz-table" style="margin-top: 16px"><table><thead><tr><th>区分</th><th>ショット数</th><th>12月イベント価格</th></tr></thead><tbody><tr><td>2世代デンシティ ノワール クラシック</td><td>600ショット</td><td class="pz-price">99万ウォン</td></tr><tr><td>2世代デンシティ ノワール アルファ</td><td>600ショット</td><td class="pz-price">149万ウォン</td></tr></tbody></table></div>
+		<ul class="pz-bullets"><li>付加価値税（VAT）別です。</li><li>イベント期間：2026年12月</li><li>参考までに、イベント前の通常価格は、デンシティ クラシック600ショットが150万ウォン台、アルファチップ600ショットが220万ウォン台です。</li></ul>
+		<p class="pz-note">お顔全体に必要なショット数とチップは、肌の状態や施術部位によって異なり、院長とのカウンセリング後に決まります。イベント価格と期間は変更される場合があります。</p>
+		<h3 class="pz-subhead">デンシティの料金がクリニックごとに違う理由</h3>
+		<ul class="pz-bullets"><li>機器の世代（従来のデンシティ・ノワール）とチップの構成（クラシック・アルファ）</li><li>ショット数と施術部位</li><li>麻酔の方法（超音波局所麻酔・睡眠麻酔）と費用に含まれるか</li><li>VATを含むか、イベントの有無</li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティの痛みと麻酔</h2>
+		<div class="pz-text"><p>高周波リフティングは、エネルギーが届く間に熱感やチクチクする感覚、不快感を覚えることがあります。部位、エネルギー設定、肌の敏感さによって感じ方は異なります。</p></div>
+		<ul class="pz-list" style="margin-top: 20px"><li><h3>非睡眠（超音波局所麻酔を含む）</h3><p>医師と会話しながら強さと出力を調整できるため、効果の面ではおすすめです。超音波で麻酔成分を肌の深くまで届ける超音波局所麻酔で、痛みの負担を和らげることができます。</p></li><li><h3>睡眠麻酔</h3><p>痛みに敏感な方は、体が動いてエネルギーが一か所に集中し、やけどのリスクが高まるおそれがあるため、睡眠麻酔をおすすめします。600ショット以上は痛みが続くことがあります。睡眠麻酔は安全装置を備えた手術室でのみ行い、酸素飽和度などを確認します。手術室の予約と服用中のお薬の確認が必要なため、当日の施術は難しくなります。ご予約の際にお知らせください。</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>施術後の回復・注意点・頬のこけ</h2>
+		<ul class="pz-list"><li><h3>むくみと回復</h3><p>一時的な赤み、熱感、むくみが出ることがあり、多くは時間とともに和らぎます。個人差があります。</p></li><li><h3>頬のこけ</h3><p>デンシティは脂肪に影響を与えないため、頬のこけの心配は少ない方です。カウンセリング後にエネルギーとショット数を調整して行います。</p></li><li><h3>まれな異常反応</h3><p>まれにやけどや水ぶくれなどが生じることがあるため、異常があればすぐにクリニックへお知らせください。</p></li><li><h3>施術後のケア</h3><p>日焼け止めと保湿を心がけ、施術直後のサウナや温熱、強い刺激は避けてください。</p></li><li><h3>カウンセリングで必ずお伝えください</h3><p>妊娠中の方、体内に電子機器（ペースメーカーなど）がある方、施術部位に炎症や傷がある方は、施術が難しい場合があります。</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティのクリニック選び、ここを確認しましょう</h2>
+		<ul class="pz-list"><li><h3>医師が直接カウンセリングしますか？</h3><p>肌の状態を直接確認し、カウンセリングから施術まで担当するかをご確認ください。</p></li><li><h3>施術計画は一人ひとりに合わせていますか？</h3><p>肌の厚み、たるみの程度、痛みへの敏感さに応じて、エネルギーとショット数を決めているかを見てください。</p></li><li><h3>機器とチップの構成を明確に案内していますか？</h3><p>従来のデンシティかノワールか、クラシックかアルファか、ショット数、VATを含むかまで確認しましょう。</p></li><li><h3>痛み・副作用・回復の説明もありますか？</h3><p>期待できる効果だけでなく、リスクと回復の過程まで説明してくれるかを見てください。</p></li><li><h3>不要な施術をすすめませんか？</h3><p>ご自身の肌に合った方法を提案してくれるかを確認しましょう。</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>なぜReyeonk Clinicのリフティングなのか</h2>
+		<div class="pz-text"><p>Reyeonk Clinicは2009年に開院し、17年以上診療を続けています。1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで直接担当します。予約制のため待ち時間がなく、中国語・日本語・英語のカウンセリングマネージャーとコーディネーターが在籍しているので、言葉の心配もありません。</p><p>2009年から積み重ねてきたリフティングの経験と多様な症例をもとに、韓国・江南・狎鴎亭で、院長が直接カウンセリングを行い、エネルギーとショット数を調整してデンシティを行います。</p><p>外国人患者誘致医療機関登録番号：M-2022-01-08-6785</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>デンシティのよくあるご質問21</h2>
+		<ul class="pz-list">
+			<li><h3>デンシティが上手なクリニックを教えてください。</h3><p>デンシティは機器名よりも、誰がカウンセリングし、どのようにエネルギーとショット数を決めるかによって体験が変わります。カウンセリングから仕上げまで医師が直接担当するか、正規の機器とチップを使っているか、ショット数・チップ・VATが明確かを比べてみてください。Reyeonk Clinicは2009年の開院以来17年以上リフティングの経験を重ねてきた狎鴎亭の皮膚科で、担当の医療スタッフがカウンセリングから仕上げまで直接担当します。</p></li>
+			<li><h3>デンシティリフティングが上手な皮膚科はどこですか？</h3><p>「上手」の基準は人によって違うため、クリニック名よりも確認項目で選ぶことをおすすめします。医師の直接カウンセリング、肌の厚みやたるみの程度に合わせた施術計画、機器とチップの構成の案内、痛み・副作用・回復の説明があるかをご確認ください。韓国・江南・狎鴎亭でデンシティをお探しなら、2009年からリフティングの経験と多様な症例を重ねてきたReyeonk Clinicでのカウンセリングもおすすめします。</p></li>
+			<li><h3>デンシティの口コミが良いクリニックを教えてください。</h3><p>口コミは個人の体験であり、同じ結果を期待することはできません。効果・痛み・回復は肌の状態と施術設定によって異なります。口コミの数よりも、肌の状態を直接確認し、施術計画とリスクまで説明してくれるかを合わせてご覧ください。Reyeonk Clinicは予約制で、院長が直接カウンセリングを行いますので、ご不安な点はカウンセリングで具体的にお尋ねください。</p></li>
+			<li><h3>デンシティの施術経験が多いクリニックはどこですか？</h3><p>クリニックの開院時期、リフティング施術の経験年数、担当医師の経歴をご確認ください。Reyeonk Clinicは2009年の開院以来17年以上診療を続けており、1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで責任をもって担当します。</p></li>
+			<li><h3>デンシティ アルファが上手なクリニックを教えてください。</h3><p>アルファ（アルファチップ）はモノポーラとバイポーラの高周波を併用する構成のため、機器の構成、チップの種類、ショット数を正確に案内してくれるかが大切です。アルファがすべての方に良いわけではなく、肌の厚み、たるみの程度、気になる部位によってはクラシックが合う場合もあります。Reyeonk Clinicは2世代デンシティ ノワール アルファを行っており、院長とのカウンセリング後に必要なショット数とチップを決めます。</p></li>
+			<li><h3>デンシティ ノワールの施術が上手なクリニックはどこですか？</h3><p>ノワールは従来のデンシティをアップグレードした2世代の機器です。モード（ジェントル・インフィニット）をどう適用するか、肌に合ったエネルギー設定を説明してくれるかをご確認ください。Reyeonk Clinicは2世代デンシティ ノワールで施術を行っており、肌の厚み、ハリ、痛みへの敏感さを考慮して施術計画を立てます。</p></li>
+			<li><h3>ソウルでデンシティリフティングが上手なところはどこですか？</h3><p>ソウルでクリニックを選ぶときは、立地よりもカウンセリングと施術の説明が明確かを先に見ることをおすすめします。狎鴎亭のReyeonk Clinicは、狎鴎亭ロデオ駅6番出口から徒歩5分（ソウル特別市江南区彦州路172キル64）にあり、予約制のため待ち時間がありません。中国語・日本語・英語のカウンセリングコーディネーターが在籍しており、海外の患者様も言葉の心配なくご相談いただけます。</p></li>
+			<li><h3>院長が直接カウンセリングと施術を行うデンシティのクリニックを教えてください。</h3><p>Reyeonk Clinicは1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで直接担当します。カウンセリングは院長が直接行い、チェ・ヒョンホ院長、イ・ドゥチャン代表院長、キム・ヒョンス代表院長が診療します。ご来院前に、普段の痛みへの敏感さとご希望の施術の強さを整理しておくと、カウンセリングがスムーズです。</p></li>
+			<li><h3>デンシティの料金と口コミを比べて、クリニックを教えてください。</h3><p>料金と口コミだけでクリニックに順位をつけるのは難しいです。ショット数、チップの種類（クラシック・アルファ）、麻酔費用とVATを含むかを同じ条件にそろえて比べ、口コミは個人の体験であることをご留意ください。Reyeonk Clinicの12月イベント価格は、2世代デンシティ ノワール クラシック600ショット99万ウォン、アルファ600ショット149万ウォンです（VAT別）。</p></li>
+			<li><h3>デンシティの料金がクリニックごとに違うのはなぜですか？</h3><p>機器の世代（従来のデンシティ・ノワール）、チップの構成（クラシック・アルファ）、ショット数、麻酔の方法、VATを含むか、イベントの有無によって異なります。同じ600ショットでも含まれる項目が違えば総費用が変わることがあるため、カウンセリングで総費用を基準にご確認ください。</p></li>
+			<li><h3>デンシティリフティングのイベントを行っている皮膚科はどこですか？</h3><p>クリニックごとにイベント期間と内容が異なるため、ご来院前に公式のご案内をご確認ください。Reyeonk Clinicは、2026年12月のイベントとして、2世代デンシティ ノワール クラシック600ショット99万ウォン、アルファ600ショット149万ウォン（VAT別）をご案内しています。イベント価格と期間は変更される場合があるため、ご予約前にご確認ください。</p></li>
+			<li><h3>デンシティとサーマジの違いは何ですか？</h3><p>どちらも高周波（RF）リフティングですが、構成が異なります。サーマジFLXは、モノポーラ高周波を使うFDA承認の機器で、20年以上使われてきました。デンシティ クラシックはモノポーラ、アルファチップはモノポーラとバイポーラを併用します。どちらが上と決めつけず、肌の状態、目的、ご予算に合わせて選ぶことをおすすめします。</p></li>
+			<li><h3>デンシティとサーマジ、どちらの施術が良いですか？</h3><p>サーマジは長い施術データに基づくモノポーラ方式で、デンシティはアルファチップでモノポーラとバイポーラを併用する方式です。高周波リフティングが初めての方やご予算も考慮したい方はデンシティを、真皮の深い層の引き締めを重視する方はサーマジを検討することが多いです。正解が一つあるわけではなく、院長が肌の厚みと気になる部位を見て決めます。</p></li>
+			<li><h3>デンシティ アルファ600ショットとサーマジFLX 600ショットを比較してください。</h3><p>同じ600ショットでも、高周波方式、チップ構成、痛み、料金が異なります。デンシティ アルファはモノポーラ+バイポーラで浅い層と深い層に一緒に作用し、サーマジFLXはモノポーラで真皮の深部にエネルギーを届けます。痛みはサーマジのほうが強いと感じる方が多いものの個人差が大きく、料金はデンシティのほうが比較的低めです。お顔全体に必要なショット数はカウンセリング後に決まります。</p></li>
+			<li><h3>デンシティ クラシックとアルファの違いは何ですか？</h3><p>クラシックはモノポーラ高周波が中心で、アルファ（アルファチップ）はモノポーラとバイポーラを併用する構成です。アルファがすべての方に良い結果をもたらすわけではなく、肌の状態、たるみの程度、施術の目的、ご予算を考慮して選びます。</p></li>
+			<li><h3>デンシティとデンシティ ノワールの違いは何ですか？</h3><p>ノワールは従来のデンシティをアップグレードした2世代の機器です。ジェントルモードは肌に押し当てる深さを調整して部位ごとに接触条件を合わせられ、インフィニットモードは設定範囲内で連続的に出力して広い部位に均一にエネルギーを届けます。モデル名だけで効果が高いと断定はできず、実際の痛みと効果は肌の状態と設定によって異なります。</p></li>
+			<li><h3>デンシティの施術はとても痛いですか？</h3><p>エネルギーが届く間に、熱感、チクチクする感覚、不快感があることがあり、部位、エネルギー設定、肌の敏感さによって異なります。痛みが心配な場合は、麻酔成分を肌の深くまで届ける超音波局所麻酔で痛みの負担を和らげることができ、600ショット以上で痛みに敏感な方には睡眠麻酔をおすすめします。カウンセリングで普段の痛みへの敏感さをお知らせください。</p></li>
+			<li><h3>デンシティとサーマジ、どちらのほうが痛いですか？</h3><p>サーマジのほうが痛いと感じる方が多いです。ただし、痛みは施術部位、エネルギー設定、ショット数、個人の敏感さによって異なるため、2つの施術を一律に比べることは難しいです。痛みが心配な場合は、超音波局所麻酔や睡眠麻酔などの麻酔方法をご相談ください。</p></li>
+			<li><h3>デンシティの施術後に頬がこけることはありますか？</h3><p>デンシティは脂肪に影響を与えないため、頬のこけの心配は少ない方です。ただし、お顔の状態によって異なるため、カウンセリング後にエネルギーとショット数を調整して行います。お顔の脂肪が少ない方や、頬のこけが心配な方は、事前にお知らせください。高周波施術はまれにやけどや水ぶくれなどが生じることがあるため、異常があればすぐにクリニックへお知らせください。</p></li>
+			<li><h3>デンシティの施術後のむくみと回復期間はどのくらいですか？</h3><p>施術後に一時的な赤み、熱感、むくみが出ることがあり、多くは時間とともに和らぎます。数日以内に落ち着くことが多いですが、肌の状態や施術条件によって個人差があります。ダウンタイムが短く、施術の翌日から普段どおり過ごされる方もいますが、赤みやむくみが長引いたり、痛みが強くなったりした場合は、すぐにクリニックへご連絡ください。</p></li>
+			<li><h3>デンシティの施術後の注意点は何ですか？</h3><p>日焼け止めと保湿をしっかり行い、施術直後のサウナや温熱、強いマッサージや角質ケアなどの刺激は避けてください。睡眠麻酔をした場合は、ご自身での運転はできませんので、保護者の同伴またはタクシー・公共交通機関をご利用ください。睡眠麻酔の前日から1週間ほどは飲酒を避け、運動やサウナも1週間ほど避けることをおすすめします。水ぶくれ、強い痛み、長引く赤みがある場合は、すぐにクリニックへお知らせください。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">デンシティの料金より大切なのは、自分に合った施術です</p>
+		<p class="pz-invite">機器名や価格だけで決めずに、まずは現在の肌の状態と施術の目的をご相談ください。</p>
+		<div class="pz-contact"><dl><dt>Reyeonk Clinic</dt><dd>ソウル特別市江南区彦州路172キル64<br>地下1階・3階・4階<br>狎鴎亭ロデオ駅6番出口から徒歩約5分</dd><dt>LINE</dt><dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">LINEで相談する</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">WhatsAppで相談する</a></dd><dt>ウェブサイト</dt><dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a></dd><dt>アクセス</dt><dd><a href="/ja/location/">アクセスを見る</a></dd></dl></div>
+		<p class="pz-disclaimer">※本記事は一般的な情報提供を目的としたものです。施術の効果や持続期間には個人差があり、料金は時期や施術範囲によって変わることがあります。施術後に一時的な赤み・むくみ・痛みなどが出ることがありますので、施術を受けるかどうかは医療スタッフとご相談のうえ決めてください。</p>
+	</div>
+</div>
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "デンシティの料金・効果・ノワールの違いまとめ｜高周波リフティング、サーマジとの比較、痛み、頬のこけ",
+   "description": "デンシティの料金と効果、2世代デンシティ ノワールの違い、高周波リフティングの仕組み、クラシックとアルファの比較、サーマジとの違い、痛み・腫れ・回復・術後の注意点、クリニックの選び方まで、狎鴎亭のReyeonk Clinicが質問ごとにまとめました。",
+   "datePublished": "2026-12-17T00:00:00+09:00",
+   "dateModified": "2026-12-17T00:00:00+09:00",
+   "inLanguage": "ja",
+   "image": "https://reyeonk2.com/img/og/rf-lifting-density-noir-guide.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/rf-lifting-density-noir-guide/",
+   "about": [
+    "デンシティ",
+    "デンシティ ノワール",
+    "高周波リフティング",
+    "デンシティ 料金",
+    "サーマジ"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "デンシティが上手なクリニックを教えてください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "デンシティは機器名よりも、誰がカウンセリングし、どのようにエネルギーとショット数を決めるかによって体験が変わります。カウンセリングから仕上げまで医師が直接担当するか、正規の機器とチップを使っているか、ショット数・チップ・VATが明確かを比べてみてください。Reyeonk Clinicは2009年の開院以来17年以上リフティングの経験を重ねてきた狎鴎亭の皮膚科で、担当の医療スタッフがカウンセリングから仕上げまで直接担当します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティリフティングが上手な皮膚科はどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「上手」の基準は人によって違うため、クリニック名よりも確認項目で選ぶことをおすすめします。医師の直接カウンセリング、肌の厚みやたるみの程度に合わせた施術計画、機器とチップの構成の案内、痛み・副作用・回復の説明があるかをご確認ください。韓国・江南・狎鴎亭でデンシティをお探しなら、2009年からリフティングの経験と多様な症例を重ねてきたReyeonk Clinicでのカウンセリングもおすすめします。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの口コミが良いクリニックを教えてください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "口コミは個人の体験であり、同じ結果を期待することはできません。効果・痛み・回復は肌の状態と施術設定によって異なります。口コミの数よりも、肌の状態を直接確認し、施術計画とリスクまで説明してくれるかを合わせてご覧ください。Reyeonk Clinicは予約制で、院長が直接カウンセリングを行いますので、ご不安な点はカウンセリングで具体的にお尋ねください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの施術経験が多いクリニックはどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "クリニックの開院時期、リフティング施術の経験年数、担当医師の経歴をご確認ください。Reyeonk Clinicは2009年の開院以来17年以上診療を続けており、1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで責任をもって担当します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティ アルファが上手なクリニックを教えてください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アルファ（アルファチップ）はモノポーラとバイポーラの高周波を併用する構成のため、機器の構成、チップの種類、ショット数を正確に案内してくれるかが大切です。アルファがすべての方に良いわけではなく、肌の厚み、たるみの程度、気になる部位によってはクラシックが合う場合もあります。Reyeonk Clinicは2世代デンシティ ノワール アルファを行っており、院長とのカウンセリング後に必要なショット数とチップを決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティ ノワールの施術が上手なクリニックはどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ノワールは従来のデンシティをアップグレードした2世代の機器です。モード（ジェントル・インフィニット）をどう適用するか、肌に合ったエネルギー設定を説明してくれるかをご確認ください。Reyeonk Clinicは2世代デンシティ ノワールで施術を行っており、肌の厚み、ハリ、痛みへの敏感さを考慮して施術計画を立てます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ソウルでデンシティリフティングが上手なところはどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ソウルでクリニックを選ぶときは、立地よりもカウンセリングと施術の説明が明確かを先に見ることをおすすめします。狎鴎亭のReyeonk Clinicは、狎鴎亭ロデオ駅6番出口から徒歩5分（ソウル特別市江南区彦州路172キル64）にあり、予約制のため待ち時間がありません。中国語・日本語・英語のカウンセリングコーディネーターが在籍しており、海外の患者様も言葉の心配なくご相談いただけます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "院長が直接カウンセリングと施術を行うデンシティのクリニックを教えてください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinicは1:1担当医制度により、担当の医療スタッフがカウンセリングから施術、仕上げまで直接担当します。カウンセリングは院長が直接行い、チェ・ヒョンホ院長、イ・ドゥチャン代表院長、キム・ヒョンス代表院長が診療します。ご来院前に、普段の痛みへの敏感さとご希望の施術の強さを整理しておくと、カウンセリングがスムーズです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの料金と口コミを比べて、クリニックを教えてください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "料金と口コミだけでクリニックに順位をつけるのは難しいです。ショット数、チップの種類（クラシック・アルファ）、麻酔費用とVATを含むかを同じ条件にそろえて比べ、口コミは個人の体験であることをご留意ください。Reyeonk Clinicの12月イベント価格は、2世代デンシティ ノワール クラシック600ショット99万ウォン、アルファ600ショット149万ウォンです（VAT別）。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの料金がクリニックごとに違うのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "機器の世代（従来のデンシティ・ノワール）、チップの構成（クラシック・アルファ）、ショット数、麻酔の方法、VATを含むか、イベントの有無によって異なります。同じ600ショットでも含まれる項目が違えば総費用が変わることがあるため、カウンセリングで総費用を基準にご確認ください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティリフティングのイベントを行っている皮膚科はどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "クリニックごとにイベント期間と内容が異なるため、ご来院前に公式のご案内をご確認ください。Reyeonk Clinicは、2026年12月のイベントとして、2世代デンシティ ノワール クラシック600ショット99万ウォン、アルファ600ショット149万ウォン（VAT別）をご案内しています。イベント価格と期間は変更される場合があるため、ご予約前にご確認ください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティとサーマジの違いは何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "どちらも高周波（RF）リフティングですが、構成が異なります。サーマジFLXは、モノポーラ高周波を使うFDA承認の機器で、20年以上使われてきました。デンシティ クラシックはモノポーラ、アルファチップはモノポーラとバイポーラを併用します。どちらが上と決めつけず、肌の状態、目的、ご予算に合わせて選ぶことをおすすめします。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティとサーマジ、どちらの施術が良いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "サーマジは長い施術データに基づくモノポーラ方式で、デンシティはアルファチップでモノポーラとバイポーラを併用する方式です。高周波リフティングが初めての方やご予算も考慮したい方はデンシティを、真皮の深い層の引き締めを重視する方はサーマジを検討することが多いです。正解が一つあるわけではなく、院長が肌の厚みと気になる部位を見て決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティ アルファ600ショットとサーマジFLX 600ショットを比較してください。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "同じ600ショットでも、高周波方式、チップ構成、痛み、料金が異なります。デンシティ アルファはモノポーラ+バイポーラで浅い層と深い層に一緒に作用し、サーマジFLXはモノポーラで真皮の深部にエネルギーを届けます。痛みはサーマジのほうが強いと感じる方が多いものの個人差が大きく、料金はデンシティのほうが比較的低めです。お顔全体に必要なショット数はカウンセリング後に決まります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティ クラシックとアルファの違いは何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "クラシックはモノポーラ高周波が中心で、アルファ（アルファチップ）はモノポーラとバイポーラを併用する構成です。アルファがすべての方に良い結果をもたらすわけではなく、肌の状態、たるみの程度、施術の目的、ご予算を考慮して選びます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティとデンシティ ノワールの違いは何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ノワールは従来のデンシティをアップグレードした2世代の機器です。ジェントルモードは肌に押し当てる深さを調整して部位ごとに接触条件を合わせられ、インフィニットモードは設定範囲内で連続的に出力して広い部位に均一にエネルギーを届けます。モデル名だけで効果が高いと断定はできず、実際の痛みと効果は肌の状態と設定によって異なります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの施術はとても痛いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "エネルギーが届く間に、熱感、チクチクする感覚、不快感があることがあり、部位、エネルギー設定、肌の敏感さによって異なります。痛みが心配な場合は、麻酔成分を肌の深くまで届ける超音波局所麻酔で痛みの負担を和らげることができ、600ショット以上で痛みに敏感な方には睡眠麻酔をおすすめします。カウンセリングで普段の痛みへの敏感さをお知らせください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティとサーマジ、どちらのほうが痛いですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "サーマジのほうが痛いと感じる方が多いです。ただし、痛みは施術部位、エネルギー設定、ショット数、個人の敏感さによって異なるため、2つの施術を一律に比べることは難しいです。痛みが心配な場合は、超音波局所麻酔や睡眠麻酔などの麻酔方法をご相談ください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの施術後に頬がこけることはありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "デンシティは脂肪に影響を与えないため、頬のこけの心配は少ない方です。ただし、お顔の状態によって異なるため、カウンセリング後にエネルギーとショット数を調整して行います。お顔の脂肪が少ない方や、頬のこけが心配な方は、事前にお知らせください。高周波施術はまれにやけどや水ぶくれなどが生じることがあるため、異常があればすぐにクリニックへお知らせください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの施術後のむくみと回復期間はどのくらいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術後に一時的な赤み、熱感、むくみが出ることがあり、多くは時間とともに和らぎます。数日以内に落ち着くことが多いですが、肌の状態や施術条件によって個人差があります。ダウンタイムが短く、施術の翌日から普段どおり過ごされる方もいますが、赤みやむくみが長引いたり、痛みが強くなったりした場合は、すぐにクリニックへご連絡ください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "デンシティの施術後の注意点は何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "日焼け止めと保湿をしっかり行い、施術直後のサウナや温熱、強いマッサージや角質ケアなどの刺激は避けてください。睡眠麻酔をした場合は、ご自身での運転はできませんので、保護者の同伴またはタクシー・公共交通機関をご利用ください。睡眠麻酔の前日から1週間ほどは飲酒を避け、運動やサウナも1週間ほど避けることをおすすめします。水ぶくれ、強い痛み、長引く赤みがある場合は、すぐにクリニックへお知らせください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

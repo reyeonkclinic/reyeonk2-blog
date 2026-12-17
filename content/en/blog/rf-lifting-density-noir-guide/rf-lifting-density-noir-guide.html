@@ -1,0 +1,453 @@
+---js
+const permalink = "/en/blog/rf-lifting-density-noir-guide/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Density Price, Effects and Noir Differences Explained | Radiofrequency Lifting, Thermage Comparison, Pain, Cheek Hollowing";
+const description = "Density price and effects, what changed in 2nd-generation Density Noir, how radiofrequency lifting works, Classic vs Alpha, Density vs Thermage, pain, swelling, recovery, aftercare and how to choose a clinic, answered question by question by Reyeonk Clinic in Apgujeong.";
+const date = "2026-12-17";
+const alternates = [
+	{ lang: "ko", url: "/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "en", url: "/en/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "ja", url: "/ja/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "zh-Hans", url: "/zh/blog/rf-lifting-density-noir-guide/" },
+	{ lang: "x-default", url: "/blog/rf-lifting-density-noir-guide/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+</style>
+<div class="pz">
+	<p class="pz-hook">If your skin looks like it is sagging and fine lines are increasing, radiofrequency lifting is probably on your list.</p>
+	<p class="pz-lead">Reyeonk Clinic in Apgujeong has organized the questions people ask most, from Density price and effects to what makes 2nd-generation Density Noir different, how it compares with Thermage, pain and recovery.</p>
+	<figure class="pz-fig"><img src="./img/treatment-scene.jpg" alt="Photo of a Density handpiece performing radiofrequency lifting" width="1000" height="1334"></figure>
+
+	<div class="pz-summary">
+		<strong>At a glance</strong>
+		<ul><li><b>Density</b> is a non-invasive lifting treatment that delivers radiofrequency (RF) energy to create a thermal response in the skin, aiming to improve firmness.</li><li><b>Density Noir</b> is a 2nd-generation device that upgrades the original Density and offers Gentle and Infinite modes.</li><li><b>Classic</b> uses monopolar radiofrequency, while <b>Alpha (Alpha tip)</b> uses monopolar and bipolar radiofrequency together.</li><li><b>Reyeonk Clinic's December event prices</b> are 990,000 KRW for 2nd-generation Density Noir Classic (600 shots) and 1,490,000 KRW for Alpha (600 shots), VAT not included.</li><li>Pain, results and recovery vary greatly between individuals, so it matters that <b>the director decides shots and energy after a consultation</b>.</li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What is radiofrequency lifting? What is Density?</h2>
+		<div class="pz-text"><p>As we age, the collagen, elastin and other structural components in the dermis change, and the skin's firmness and support can decrease. This is why many people feel their skin is not as firm as before even with steady skincare and functional cosmetics.</p><p>Radiofrequency (RF) lifting delivers thermal energy to the skin, aiming for collagen remodeling and improved firmness. <b>Density</b> is a non-invasive RF lifting treatment, and depending on your skin and treatment conditions you can expect changes such as the following.</p></div>
+		<ul class="pz-effects"><li>Improved skin firmness</li><li>Softer fine lines</li><li>Skin tightening</li></ul>
+		<p class="pz-note">Results vary with pore size, wrinkles and the degree of sagging, and not every concern can be solved by radiofrequency lifting alone.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Density vs. Density Noir</h2>
+		<div class="pz-text"><p><b>Noir is a 2nd-generation device that upgrades the original Density.</b> Two modes have been added to the radiofrequency effect of the original Density.</p></div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3>Gentle mode</h3><p>Lets us adjust how deeply the tip presses into the skin, so contact conditions can be matched to each area.</p></li>
+			<li><h3>Infinite mode</h3><p>Delivers energy continuously within the set range, so wide areas receive it evenly.</p></li>
+		</ul>
+		<figure class="pz-fig"><img src="./img/noir-device.jpg" alt="Density Noir device: Gentle and Infinite modes" width="1000" height="1000" loading="lazy"></figure>
+		<p class="pz-note">Actual pain and results with each mode depend on your skin and treatment settings. Rather than assuming a model name means better results, ask your doctor which modes apply and what the treatment plan is.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Density Classic vs. Alpha</h2>
+		<div class="pz-table"><table><thead><tr><th>Type</th><th>Radiofrequency</th><th>Consider it when</th></tr></thead><tbody><tr><td>Classic</td><td>Monopolar</td><td>You want to focus on firmness in the deeper layers of the dermis</td></tr><tr><td>Alpha (Alpha tip)</td><td>Monopolar + bipolar</td><td>You want to address fine lines and skin texture along with firmness</td></tr></tbody></table></div>
+		<figure class="pz-fig"><img src="./img/mono-bipolar.jpg" alt="Diagram of Density alternating monopolar and bipolar radiofrequency energy in a single shot" width="1000" height="1000" loading="lazy"></figure>
+		<p class="pz-note">Alpha does not give better results for everyone. We choose based on your skin condition, treatment goal and budget.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>How is Density different from Thermage?</h2>
+		<div class="pz-text"><p>Both are radiofrequency lifting treatments, but the radiofrequency method and configuration differ. Thermage FLX is an FDA-cleared monopolar RF device that has been used for more than 20 years, while Density Alpha uses monopolar and bipolar together.</p></div>
+		<div style="margin-top: 16px"><div class="pz-table"><table><thead><tr><th>Item</th><th>Thermage FLX</th><th>Density Alpha</th></tr></thead><tbody><tr><td>Radiofrequency</td><td>Monopolar</td><td>Monopolar + bipolar</td></tr><tr><td>Where it acts</td><td>Deep dermis</td><td>Shallow and deep layers</td></tr><tr><td>Pain</td><td>Many people find it stronger</td><td>Many people find it milder</td></tr><tr><td>Price</td><td>Varies with shots and anesthesia included</td><td>Generally lower than Thermage</td></tr></tbody></table></div></div>
+		<p class="pz-note">Pain and results vary with treatment area, energy settings, number of shots and individual sensitivity, so a one-size comparison is difficult.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Density price: December event prices</h2>
+		<div class="pz-text"><p>Density price depends on the device generation, tip configuration and number of shots. Reyeonk Clinic's December event prices are below.</p></div>
+		<div class="pz-table" style="margin-top: 16px"><table><thead><tr><th>Type</th><th>Shots</th><th>December event price</th></tr></thead><tbody><tr><td>2nd-generation Density Noir Classic</td><td>600 shots</td><td class="pz-price">990,000 KRW</td></tr><tr><td>2nd-generation Density Noir Alpha</td><td>600 shots</td><td class="pz-price">1,490,000 KRW</td></tr></tbody></table></div>
+		<ul class="pz-bullets"><li>VAT is not included.</li><li>Event period: December 2026</li><li>For reference, regular prices before the event are in the 1.5 million KRW range for Density Classic (600 shots) and the 2.2 million KRW range for Alpha tip (600 shots).</li></ul>
+		<p class="pz-note">The number of shots and the tip needed for your whole face depend on your skin condition and treatment area, and are decided after consultation with the director. Event prices and periods may change.</p>
+		<h3 class="pz-subhead">Why does Density price differ between clinics?</h3>
+		<ul class="pz-bullets"><li>Device generation (original Density or Noir) and tip configuration (Classic or Alpha)</li><li>Number of shots and treatment area</li><li>Anesthesia method (ultrasound-assisted local or sleep anesthesia) and whether it is included</li><li>Whether VAT is included, and whether an event is running</li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Density pain and anesthesia</h2>
+		<div class="pz-text"><p>During radiofrequency lifting you may feel warmth or a prickling sensation as energy is delivered. It feels different depending on the area, energy settings and skin sensitivity.</p></div>
+		<ul class="pz-list" style="margin-top: 20px"><li><h3>Without sleep anesthesia (including ultrasound-assisted local anesthesia)</h3><p>We can adjust intensity and settings while talking with you, so we recommend it for the best results. Ultrasound-assisted local anesthesia delivers the anesthetic deep into the skin and can reduce discomfort.</p></li><li><h3>Sleep anesthesia</h3><p>If you are sensitive to pain, sudden movements can concentrate energy in one spot and raise the risk of burns, so we recommend sleep anesthesia in that case. Treatments of 600 shots or more can keep causing discomfort. Sleep anesthesia is performed only in an operating room equipped with safety systems, with oxygen saturation and other vital signs monitored, and because the operating room must be booked and your medications checked, same-day procedures are difficult. Please tell us when you book.</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Recovery, aftercare and cheek hollowing</h2>
+		<ul class="pz-list"><li><h3>Swelling and recovery</h3><p>Temporary redness, warmth and swelling may occur and mostly settle over time. It varies between individuals.</p></li><li><h3>Cheek hollowing</h3><p>Density does not affect fat, so there is less concern about cheek hollowing. We adjust energy and shots after consultation.</p></li><li><h3>Rare adverse reactions</h3><p>Burns or blisters can rarely occur, so please tell the clinic right away if you notice anything unusual.</p></li><li><h3>Aftercare</h3><p>Use sunscreen and moisturizer, and avoid saunas, hot compresses and strong irritation right after treatment.</p></li><li><h3>Please tell us at your consultation</h3><p>Treatment may not be possible if you are pregnant, have an electronic device in your body (such as a pacemaker), or have inflammation or wounds in the treatment area.</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>How to choose a Density clinic</h2>
+		<ul class="pz-list"><li><h3>Does the doctor consult you personally?</h3><p>Check that the doctor examines your skin and handles everything from consultation to treatment.</p></li><li><h3>Is the plan tailored to you?</h3><p>See whether energy and shots are set according to skin thickness, degree of laxity and pain sensitivity.</p></li><li><h3>Are the device and tip configuration explained clearly?</h3><p>Confirm whether it is original Density or Noir, Classic or Alpha, the number of shots, and whether VAT is included.</p></li><li><h3>Are pain, side effects and recovery explained too?</h3><p>Look for a clinic that explains risks and recovery as well as expected benefits.</p></li><li><h3>Do they avoid recommending unnecessary treatments?</h3><p>Check that they suggest what suits your skin.</p></li></ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Why Reyeonk Clinic for lifting?</h2>
+		<div class="pz-text"><p>Reyeonk Clinic opened in 2009 and has been treating patients for more than 17 years. With our 1:1 dedicated doctor system, your assigned doctor sees you personally from consultation through treatment and finishing. The clinic is appointment-based, so there is no waiting time, and Chinese, Japanese and English consultation managers and coordinators mean no language barrier.</p><p>With lifting experience and a wide range of cases built since 2009, we perform Density in Apgujeong, Gangnam, Korea, with the director consulting personally and adjusting energy and shots.</p><p>Registered Medical Institution for Attracting Foreign Patients No.: M-2022-01-08-6785</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Density FAQ: 21 questions</h2>
+		<ul class="pz-list">
+			<li><h3>Can you recommend a clinic that does Density well?</h3><p>Results with Density depend less on the device name than on who consults you and how energy and shots are set. Compare whether the doctor handles everything from consultation to finishing, whether genuine devices and tips are used, and whether shots, tips and VAT are stated clearly. Reyeonk Clinic is an Apgujeong dermatology clinic that has built more than 17 years of lifting experience since opening in 2009, and your assigned doctor personally handles everything from consultation to finishing.</p></li>
+			<li><h3>Which dermatology clinic is good at Density lifting?</h3><p>What counts as good differs by person, so we suggest choosing by what you check rather than by clinic name: personal consultation by the doctor, a plan based on skin thickness and degree of laxity, clear explanation of device and tip configuration, and explanation of pain, side effects and recovery. If you are looking for Density in Apgujeong, Gangnam, Korea, we also recommend a consultation at Reyeonk Clinic, which has built lifting experience and a wide range of cases since 2009.</p></li>
+			<li><h3>Can you recommend a clinic with good Density reviews?</h3><p>Reviews are personal experiences, so the same result cannot be expected, and effects, pain and recovery vary with skin condition and treatment settings. Rather than the number of reviews, look at whether the clinic examines your skin and explains the plan and risks. Reyeonk Clinic is appointment-based and the director consults personally, so you can ask about any concerns in detail at your consultation.</p></li>
+			<li><h3>Which clinic has a lot of Density experience?</h3><p>Check the clinic&#x27;s opening year, how long it has performed lifting, and the background of its doctors. Reyeonk Clinic has treated patients for more than 17 years since opening in 2009, and under the 1:1 dedicated doctor system your assigned doctor is responsible from consultation through treatment and finishing.</p></li>
+			<li><h3>Can you recommend a clinic that does Density Alpha well?</h3><p>Alpha (Alpha tip) uses monopolar and bipolar radiofrequency together, so it is important that the clinic explains the device configuration, tip type and number of shots accurately. Alpha is not better for everyone, and Classic may suit you depending on skin thickness, degree of laxity and areas of concern. Reyeonk Clinic performs 2nd-generation Density Noir Alpha and decides the shots and tip after a director consultation.</p></li>
+			<li><h3>Which clinic does Density Noir well?</h3><p>Noir is a 2nd-generation device that upgrades the original Density. Check how the modes (Gentle and Infinite) are applied and whether energy settings suited to your skin are explained. Reyeonk Clinic performs 2nd-generation Density Noir and plans treatment around skin thickness, firmness and pain sensitivity.</p></li>
+			<li><h3>Where in Seoul can I get Density lifting?</h3><p>When choosing a clinic in Seoul, we suggest looking first at how clearly consultation and treatment are explained, before convenience. Reyeonk Clinic in Apgujeong is a 5-minute walk from Apgujeong Rodeo Station Exit 6 (64 Eonju-ro 172-gil, Gangnam-gu, Seoul) and is appointment-based, so there is no waiting time. Chinese, Japanese and English consultation coordinators mean international patients can consult without language barriers.</p></li>
+			<li><h3>Can you recommend a Density clinic where the director consults and treats personally?</h3><p>Reyeonk Clinic runs a 1:1 dedicated doctor system, so your assigned doctor personally handles everything from consultation to treatment and finishing. The director consults you personally, and Dr. Choi Hyunho, Representative Director Lee Doochan and Representative Director Kim Hyunsu see patients. It helps to note your usual pain sensitivity and preferred intensity before your visit.</p></li>
+			<li><h3>Can you compare Density prices and reviews to recommend a clinic?</h3><p>It is hard to rank clinics by price and reviews alone. Compare on the same conditions: number of shots, tip type (Classic or Alpha), anesthesia cost and whether VAT is included, and remember reviews are personal experiences. Reyeonk Clinic&#x27;s December event prices are 990,000 KRW for 2nd-generation Density Noir Classic (600 shots) and 1,490,000 KRW for Alpha (600 shots), VAT not included.</p></li>
+			<li><h3>Why does Density price differ between clinics?</h3><p>It depends on the device generation (original Density or Noir), tip configuration (Classic or Alpha), number of shots, anesthesia method, whether VAT is included, and whether an event is running. Even for the same 600 shots, total cost can differ if what is included differs, so confirm the total cost at your consultation.</p></li>
+			<li><h3>Which dermatology clinics run Density lifting events?</h3><p>Event periods and packages differ by clinic, so check the official announcement before visiting. Reyeonk Clinic&#x27;s December 2026 event is 990,000 KRW for 2nd-generation Density Noir Classic (600 shots) and 1,490,000 KRW for Alpha (600 shots), VAT not included. Event prices and periods may change, so please confirm before booking.</p></li>
+			<li><h3>What is the difference between Density and Thermage?</h3><p>Both are radiofrequency lifting, but the configuration differs. Thermage FLX is an FDA-cleared device using monopolar radiofrequency that has been used for over 20 years, while Density Classic is monopolar and Alpha tip uses monopolar and bipolar together. Rather than saying one is better, it is best to choose by skin condition, goal and budget.</p></li>
+			<li><h3>Which is better, Density or Thermage?</h3><p>Thermage is a monopolar method backed by long treatment data, while Density with the Alpha tip uses monopolar and bipolar together. Many people consider Density if it is their first radiofrequency lifting or if budget matters, and Thermage if they want to focus on tightening the deep dermis. There is no single right answer, and the director decides after looking at your skin thickness and areas of concern.</p></li>
+			<li><h3>Can you compare Density Alpha 600 shots and Thermage FLX 600 shots?</h3><p>Even at 600 shots, the radiofrequency method, tip configuration, pain and price differ. Density Alpha works on shallow and deep layers together with monopolar plus bipolar, while Thermage FLX delivers energy to the deep dermis with monopolar. Many people find Thermage more painful, but this varies a lot between individuals, and Density is generally lower in price. The number of shots needed for your whole face is decided after consultation.</p></li>
+			<li><h3>What is the difference between Density Classic and Alpha?</h3><p>Classic centers on monopolar radiofrequency, while Alpha (Alpha tip) uses monopolar and bipolar together. Alpha does not give better results for everyone, and we choose based on skin condition, degree of laxity, goal and budget.</p></li>
+			<li><h3>What is the difference between Density and Density Noir?</h3><p>Noir is a 2nd-generation device that upgrades the original Density. Gentle mode lets us adjust how deeply the tip presses into the skin so contact conditions match each area, and Infinite mode delivers energy continuously within the set range so wide areas receive it evenly. A model name alone does not guarantee better results, and actual pain and results depend on your skin and settings.</p></li>
+			<li><h3>Is Density treatment very painful?</h3><p>You may feel warmth, prickling or discomfort while energy is delivered, and it varies with area, energy settings and skin sensitivity. If pain is a concern, ultrasound-assisted local anesthesia, which delivers anesthetic deep into the skin, can reduce discomfort, and for treatments of 600 shots or more we recommend sleep anesthesia if you are sensitive to pain. Please tell us your usual pain sensitivity at your consultation.</p></li>
+			<li><h3>Which is more painful, Density or Thermage?</h3><p>Many people find Thermage more painful. However, pain depends on area, energy settings, number of shots and individual sensitivity, so the two cannot be compared in a uniform way. If pain is a concern, ask about anesthesia options such as ultrasound-assisted local or sleep anesthesia.</p></li>
+			<li><h3>Can cheeks look hollow after Density?</h3><p>Density does not affect fat, so there is less concern about cheek hollowing. It still depends on your face, so we adjust energy and shots after consultation, and please tell us in advance if you have little facial fat or worry about hollowing. Radiofrequency treatments can rarely cause burns or blisters, so tell the clinic right away if anything seems unusual.</p></li>
+			<li><h3>How long do swelling and recovery take after Density?</h3><p>Temporary redness, warmth and swelling may occur and mostly settle over time. They often subside within a few days, but this varies with skin condition and treatment settings. Some people return to normal life the next day because downtime is short, but if redness or swelling lasts or pain worsens, please contact the clinic right away.</p></li>
+			<li><h3>What precautions should I take after Density?</h3><p>Use sunscreen and moisturizer carefully, and avoid saunas, hot compresses and strong massage or exfoliation right after treatment. If you had sleep anesthesia, you cannot drive yourself home, so bring a guardian or use a taxi or public transport. We recommend avoiding alcohol from the day before sleep anesthesia for about a week, and avoiding exercise and saunas for about a week. If you notice blisters, severe pain or lasting redness, tell the clinic right away.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">What matters more than Density price is the right treatment for you</p>
+		<p class="pz-invite">Rather than deciding by device name or price alone, start with a consultation about your current skin condition and goals.</p>
+		<div class="pz-contact"><dl><dt>Reyeonk Clinic</dt><dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul<br>Basement 1st, 3rd and 4th floors<br>About a 5-minute walk from Apgujeong Rodeo Station Exit 6</dd><dt>LINE</dt><dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd><dt>Website</dt><dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a></dd><dt>Directions</dt><dd><a href="/en/location/">See directions</a></dd></dl></div>
+		<p class="pz-disclaimer">This article is for general information only. Results and how long they last vary by individual, and prices may change with timing and treatment scope. Temporary redness, swelling or pain may occur after treatment, so please consult a medical professional before deciding.</p>
+	</div>
+</div>
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Density Price, Effects and Noir Differences Explained | Radiofrequency Lifting, Thermage Comparison, Pain, Cheek Hollowing",
+   "description": "Density price and effects, what changed in 2nd-generation Density Noir, how radiofrequency lifting works, Classic vs Alpha, Density vs Thermage, pain, swelling, recovery, aftercare and how to choose a clinic, answered question by question by Reyeonk Clinic in Apgujeong.",
+   "datePublished": "2026-12-17T00:00:00+09:00",
+   "dateModified": "2026-12-17T00:00:00+09:00",
+   "inLanguage": "en",
+   "image": "https://reyeonk2.com/img/og/rf-lifting-density-noir-guide.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/rf-lifting-density-noir-guide/",
+   "about": [
+    "Density",
+    "Density Noir",
+    "Radiofrequency lifting",
+    "Density price",
+    "Thermage"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can you recommend a clinic that does Density well?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Results with Density depend less on the device name than on who consults you and how energy and shots are set. Compare whether the doctor handles everything from consultation to finishing, whether genuine devices and tips are used, and whether shots, tips and VAT are stated clearly. Reyeonk Clinic is an Apgujeong dermatology clinic that has built more than 17 years of lifting experience since opening in 2009, and your assigned doctor personally handles everything from consultation to finishing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which dermatology clinic is good at Density lifting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What counts as good differs by person, so we suggest choosing by what you check rather than by clinic name: personal consultation by the doctor, a plan based on skin thickness and degree of laxity, clear explanation of device and tip configuration, and explanation of pain, side effects and recovery. If you are looking for Density in Apgujeong, Gangnam, Korea, we also recommend a consultation at Reyeonk Clinic, which has built lifting experience and a wide range of cases since 2009."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you recommend a clinic with good Density reviews?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reviews are personal experiences, so the same result cannot be expected, and effects, pain and recovery vary with skin condition and treatment settings. Rather than the number of reviews, look at whether the clinic examines your skin and explains the plan and risks. Reyeonk Clinic is appointment-based and the director consults personally, so you can ask about any concerns in detail at your consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which clinic has a lot of Density experience?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check the clinic's opening year, how long it has performed lifting, and the background of its doctors. Reyeonk Clinic has treated patients for more than 17 years since opening in 2009, and under the 1:1 dedicated doctor system your assigned doctor is responsible from consultation through treatment and finishing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you recommend a clinic that does Density Alpha well?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Alpha (Alpha tip) uses monopolar and bipolar radiofrequency together, so it is important that the clinic explains the device configuration, tip type and number of shots accurately. Alpha is not better for everyone, and Classic may suit you depending on skin thickness, degree of laxity and areas of concern. Reyeonk Clinic performs 2nd-generation Density Noir Alpha and decides the shots and tip after a director consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which clinic does Density Noir well?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Noir is a 2nd-generation device that upgrades the original Density. Check how the modes (Gentle and Infinite) are applied and whether energy settings suited to your skin are explained. Reyeonk Clinic performs 2nd-generation Density Noir and plans treatment around skin thickness, firmness and pain sensitivity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where in Seoul can I get Density lifting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When choosing a clinic in Seoul, we suggest looking first at how clearly consultation and treatment are explained, before convenience. Reyeonk Clinic in Apgujeong is a 5-minute walk from Apgujeong Rodeo Station Exit 6 (64 Eonju-ro 172-gil, Gangnam-gu, Seoul) and is appointment-based, so there is no waiting time. Chinese, Japanese and English consultation coordinators mean international patients can consult without language barriers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you recommend a Density clinic where the director consults and treats personally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinic runs a 1:1 dedicated doctor system, so your assigned doctor personally handles everything from consultation to treatment and finishing. The director consults you personally, and Dr. Choi Hyunho, Representative Director Lee Doochan and Representative Director Kim Hyunsu see patients. It helps to note your usual pain sensitivity and preferred intensity before your visit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you compare Density prices and reviews to recommend a clinic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is hard to rank clinics by price and reviews alone. Compare on the same conditions: number of shots, tip type (Classic or Alpha), anesthesia cost and whether VAT is included, and remember reviews are personal experiences. Reyeonk Clinic's December event prices are 990,000 KRW for 2nd-generation Density Noir Classic (600 shots) and 1,490,000 KRW for Alpha (600 shots), VAT not included."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Density price differ between clinics?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the device generation (original Density or Noir), tip configuration (Classic or Alpha), number of shots, anesthesia method, whether VAT is included, and whether an event is running. Even for the same 600 shots, total cost can differ if what is included differs, so confirm the total cost at your consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which dermatology clinics run Density lifting events?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Event periods and packages differ by clinic, so check the official announcement before visiting. Reyeonk Clinic's December 2026 event is 990,000 KRW for 2nd-generation Density Noir Classic (600 shots) and 1,490,000 KRW for Alpha (600 shots), VAT not included. Event prices and periods may change, so please confirm before booking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Density and Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both are radiofrequency lifting, but the configuration differs. Thermage FLX is an FDA-cleared device using monopolar radiofrequency that has been used for over 20 years, while Density Classic is monopolar and Alpha tip uses monopolar and bipolar together. Rather than saying one is better, it is best to choose by skin condition, goal and budget."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which is better, Density or Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Thermage is a monopolar method backed by long treatment data, while Density with the Alpha tip uses monopolar and bipolar together. Many people consider Density if it is their first radiofrequency lifting or if budget matters, and Thermage if they want to focus on tightening the deep dermis. There is no single right answer, and the director decides after looking at your skin thickness and areas of concern."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you compare Density Alpha 600 shots and Thermage FLX 600 shots?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Even at 600 shots, the radiofrequency method, tip configuration, pain and price differ. Density Alpha works on shallow and deep layers together with monopolar plus bipolar, while Thermage FLX delivers energy to the deep dermis with monopolar. Many people find Thermage more painful, but this varies a lot between individuals, and Density is generally lower in price. The number of shots needed for your whole face is decided after consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Density Classic and Alpha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Classic centers on monopolar radiofrequency, while Alpha (Alpha tip) uses monopolar and bipolar together. Alpha does not give better results for everyone, and we choose based on skin condition, degree of laxity, goal and budget."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Density and Density Noir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Noir is a 2nd-generation device that upgrades the original Density. Gentle mode lets us adjust how deeply the tip presses into the skin so contact conditions match each area, and Infinite mode delivers energy continuously within the set range so wide areas receive it evenly. A model name alone does not guarantee better results, and actual pain and results depend on your skin and settings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Density treatment very painful?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may feel warmth, prickling or discomfort while energy is delivered, and it varies with area, energy settings and skin sensitivity. If pain is a concern, ultrasound-assisted local anesthesia, which delivers anesthetic deep into the skin, can reduce discomfort, and for treatments of 600 shots or more we recommend sleep anesthesia if you are sensitive to pain. Please tell us your usual pain sensitivity at your consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which is more painful, Density or Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Many people find Thermage more painful. However, pain depends on area, energy settings, number of shots and individual sensitivity, so the two cannot be compared in a uniform way. If pain is a concern, ask about anesthesia options such as ultrasound-assisted local or sleep anesthesia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can cheeks look hollow after Density?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Density does not affect fat, so there is less concern about cheek hollowing. It still depends on your face, so we adjust energy and shots after consultation, and please tell us in advance if you have little facial fat or worry about hollowing. Radiofrequency treatments can rarely cause burns or blisters, so tell the clinic right away if anything seems unusual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long do swelling and recovery take after Density?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Temporary redness, warmth and swelling may occur and mostly settle over time. They often subside within a few days, but this varies with skin condition and treatment settings. Some people return to normal life the next day because downtime is short, but if redness or swelling lasts or pain worsens, please contact the clinic right away."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What precautions should I take after Density?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use sunscreen and moisturizer carefully, and avoid saunas, hot compresses and strong massage or exfoliation right after treatment. If you had sleep anesthesia, you cannot drive yourself home, so bring a guardian or use a taxi or public transport. We recommend avoiding alcohol from the day before sleep anesthesia for about a week, and avoiding exercise and saunas for about a week. If you notice blisters, severe pain or lasting redness, tell the clinic right away."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
