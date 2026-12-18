@@ -1,0 +1,488 @@
+---js
+const permalink = "/en/blog/apgujeong-filler-clinic-choice/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Where to Find a Good Filler Clinic in Apgujeong? 5 Criteria for Choosing a Filler Clinic";
+const description = "Choosing a filler clinic in Apgujeong? Five criteria to check: doctor-led consultation, natural design, product checks, side-effect explanation and transparent pricing.";
+const date = "2026-12-18";
+const alternates = [
+	{ lang: "ko", url: "/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "en", url: "/en/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "ja", url: "/ja/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "zh-Hans", url: "/zh/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "x-default", url: "/blog/apgujeong-filler-clinic-choice/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+.pz-column-link { margin: 0 0 20px; font-size: 2.2em; font-weight: 700; line-height: 1.4; font-family: var(--pz-display); text-wrap: balance; }
+.pz-column-link a { color: var(--pz-accent); }
+.pz-bul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">Written by Dr. Kim Hyunsu (Reyeonk Clinic)</p>
+	<p class="pz-hook">How do you choose a good filler clinic in Apgujeong?</p>
+	<p class="pz-lead">Even with the same product and the same volume, filler results vary greatly depending on where, at which layer and how much is placed. It helps to settle your selection criteria before you look at clinic names.</p>
+	<div class="pz-summary">
+		<strong>Key points</strong>
+		<ul>
+			<li>Filler results depend on the doctor's consultation and design.</li>
+			<li>When choosing a clinic, check <b>doctor-led consultation, natural design, product explanation and authenticity checks, side-effect explanation, and transparent pricing</b>.</li>
+			<li>Effects and duration vary by product, area, injection layer and the individual.</li>
+			<li>Swelling, bruising and pain may occur after treatment.</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>5 Criteria for Choosing a Filler Clinic</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>1. Does the doctor consult and design the treatment personally?</h3>
+				<p>Filler planning depends on facial proportions, expressions, skin thickness and how much volume is lost. If consultation and treatment are handled separately, the result can drift from what you first wanted. Check whether the doctor who consults also performs the treatment and follows up afterwards. At Reyeonk Clinic, a dedicated 1:1 doctor system means one doctor is responsible from consultation through treatment and finish.</p>
+			</li>
+			<li>
+				<h3>2. Does the clinic put a natural look first?</h3>
+				<p>The same 1cc feels different in the lips, nose, nasolabial folds or chin, and differs again from person to person even in the same area. A good clinic explains each area separately and discusses how much to place now and how much to top up later, rather than recommending a large amount from the start. A natural result often depends more on placement and proportion than on volume.</p>
+			</li>
+			<li>
+				<h3>3. Is the product explained clearly, and can you verify authenticity?</h3>
+				<p>Fillers differ in particle size, cross-linking and elasticity, so different products suit different areas. Whether a product is domestic or imported alone does not make it better or worse. Check whether the clinic tells you the product name and volume before treatment, explains why that product suits your area and goal, and lets you verify the packaging and authenticity.</p>
+			</li>
+			<li>
+				<h3>4. Does the clinic honestly explain side effects and duration?</h3>
+				<p>After filler you may experience swelling, bruising, pain, asymmetry or palpable lumps. Vascular complications are rare but have been reported, so it matters that the doctor understands the anatomy and can respond if a problem occurs. Be cautious of definitive claims about duration and migration as well. We cover this in the Doctor's Column below.</p>
+			</li>
+			<li>
+				<h3>5. Is the pricing transparent and the scope of treatment clear?</h3>
+				<p>Price varies by product, volume, area and scope, so comparing numbers alone can be misleading. Check whether the product and volume are clearly included, whether the clinic tells you in advance when extra costs may arise, and whether it avoids recommending treatments you do not need after the consultation.</p>
+			</li>
+		</ul>
+		<p class="pz-note">These criteria are general points to check when comparing clinics.</p>
+	</div>
+
+	<div class="pz-section">
+		<p class="pz-column-link">Doctor's Column - <a href="https://reyeonk.co.kr/column/git-filler-migration">Hyaluronic Acid Filler Migration and Longevity: Myths and Facts</a> (Korean)</p>
+		<h2>Does filler move? Will it disappear after a year?</h2>
+		<div class="pz-text">
+			<p>There are reported cases of <a href="https://reyeonk.co.kr/filler">filler</a> migrating from the injection site, but in general it stays within the injected area and the surrounding tissue. Hyaluronic acid filler also cannot be said to "disappear completely after a year": how long it remains depends on the product, area, injection layer and the individual.</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>Does filler travel around the face?</h3>
+				<p>The face has compartments such as fat layers, muscles and retaining ligaments, so filler does not float freely across the whole face. Its distribution is influenced by the injection site and layer, the physical properties of the product (firmness, viscoelasticity), the volume and the movement of nearby muscles.</p>
+			</li>
+			<li>
+				<h3>What if the area around nasolabial filler looks bulging?</h3>
+				<p>It does not necessarily mean the filler has migrated. A large initial volume, or filler that has spread locally, can also look bulging. That is why the volume of the midface and the balance of the whole face should be assessed together, not just the nasolabial fold.</p>
+			</li>
+			<li>
+				<h3>Does it disappear after one year?</h3>
+				<p>Hyaluronic acid breaks down gradually over time, but not at a constant rate. A 2024 review pooling MRI studies reported midface filler still present in patients several years after their last treatment.</p>
+				<p>There is also research reporting new collagen formation in surrounding tissue after cross-linked hyaluronic acid injection. This does not mean hyaluronic acid turns into collagen.</p>
+			</li>
+			<li>
+				<h3>Is it better if it lasts longer?</h3>
+				<p>What matters is not "how long" but "where, and in what condition" it remains. If the right amount is naturally maintained where it is needed, there is no need to add more at fixed intervals. Conversely, continuing to add filler when a lot remains can build up unnatural volume.</p>
+			</li>
+		</ul>
+		<ul class="pz-bul" style="margin-top: 20px">
+			<li>Tell us your previous filler history (product, area, timing) before treatment</li>
+			<li>Additional treatment is decided after assessing the volume that remains</li>
+			<li>If over-correction is the issue, the use of hyaluronidase can be considered</li>
+		</ul>
+		<p class="pz-statement" style="margin-top: 28px">Filler is not about filling a lot; it is about supplementing what is lacking.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Filler Treatments at Reyeonk Clinic</h2>
+		<div class="pz-text">
+			<p>We can treat any area that needs filler, including the peanut-shaped face (temple and midface hollows), temples, ears and shoulders. Depending on the doctor's consultation, treatment may sometimes be difficult.</p>
+			<p>We use a range of fillers including Chaeum (채움), Restylane, Juvederm and Nuvia, chosen after consultation to suit your area and goal.</p>
+		</div>
+		<div class="pz-event">
+			<div class="pz-label">DECEMBER EVENT</div>
+			<h3>Peanut-shaped face · Ears · Shoulders · Collarbone</h3>
+			<div class="pz-big"><strong>KRW 690,000</strong><span>VAT excluded · Product: Chaeum (채움)</span></div>
+			<p class="pz-note">Details are on the <a href="https://reyeonk.co.kr/filler">Reyeonk Clinic filler page</a> (Korean).</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>FAQ</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Can you recommend a clinic that does filler well?</h3>
+				<p>Rather than recommending a specific clinic, we suggest comparing clinics yourself using the five criteria above. Check at the consultation whether the explanation is thorough and whether the scope and cost are clear.</p>
+			</li>
+			<li>
+				<h3>Which dermatology clinic in Apgujeong does filler well?</h3>
+				<p>Rather than the clinic name, check first whether the doctor consults and treats personally, whether products and side effects are explained clearly and whether the pricing is clear. We recommend comparing consultations at several clinics.</p>
+			</li>
+			<li>
+				<h3>Which clinic in Gangnam gives natural-looking filler?</h3>
+				<p>A natural result starts with area-by-area planning and a consultation with the doctor. Check whether the clinic explains each area separately and decides the volume together with you.</p>
+			</li>
+			<li>
+				<h3>Which clinic has the doctor consult and design the filler personally?</h3>
+				<p>At Reyeonk Clinic, a dedicated 1:1 doctor system means one doctor is responsible from consultation through treatment and finish.</p>
+			</li>
+			<li>
+				<h3>How much does filler cost in Apgujeong?</h3>
+				<p>It depends on the product, volume and area. As a December event, Reyeonk Clinic offers the peanut-shaped face, ears, shoulders and collarbone for KRW 690,000 (VAT excluded). We recommend confirming the exact price at your consultation.</p>
+			</li>
+			<li>
+				<h3>What can 1cc of filler achieve?</h3>
+				<p>It depends on the area and the individual's tissue. The doctor decides the amount needed after examining the area.</p>
+			</li>
+			<li>
+				<h3>What is the difference between domestic and imported filler?</h3>
+				<p>Each product has different characteristics, so choosing one that suits the area and goal matters. Origin alone is not a reliable way to rank them.</p>
+			</li>
+			<li>
+				<h3>Which clinic should I choose to reduce filler side effects?</h3>
+				<p>Choose a clinic that explains side effects and how they are handled thoroughly before treatment, and follows up on your progress afterwards.</p>
+			</li>
+			<li>
+				<h3>What is the difference between filler and a collagen booster?</h3>
+				<p>Filler is used to fill lost volume and contour, while collagen boosters and other skin boosters are often aimed at improving skin firmness and texture. Their purposes differ, so we choose one or discuss both depending on your concern.</p>
+			</li>
+			<li>
+				<h3>What is the difference between lip filler and mouth-corner filler?</h3>
+				<p>Lip filler shapes the volume and outline of the lips, while mouth-corner filler is used to soften a downturned look and the line around the corners of the mouth. The area should be decided by looking at the proportions of the whole face to avoid an unnatural look.</p>
+			</li>
+			<li>
+				<h3>When should I get shoulder filler before a wedding photo shoot?</h3>
+				<p>Allow enough time for swelling and bruising to settle before your shoot. Recovery speed differs from person to person, so please tell us your shoot date at the consultation.</p>
+			</li>
+			<li>
+				<h3>What filler treatments can I get at Reyeonk Clinic?</h3>
+				<p>We can treat any area that needs filler, including the peanut-shaped face, temples, ears and shoulders. Depending on the doctor's consultation, treatment may sometimes be difficult.</p>
+			</li>
+			<li>
+				<h3>What are Reyeonk Clinic's filler prices and products?</h3>
+				<p>As a December event, the peanut-shaped face, ears, shoulders and collarbone are KRW 690,000 (VAT excluded), using Chaeum (채움). We also use Restylane, Juvederm, Nuvia and other fillers, chosen after consultation to suit your area and goal. See the <a href="https://reyeonk.co.kr/filler">Reyeonk Clinic filler page</a> (Korean) for details.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">Filler is about adding what you need, naturally.</p>
+		<p class="pz-invite">If there is an area you are concerned about, please talk it over with our doctor first. Your doctor is responsible from consultation through treatment and finish.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+				<dt>Filler page</dt>
+				<dd><a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">Reyeonk Clinic filler page</a> (Korean)</dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd><a href="/en/location/">See how to get here</a></dd>
+				<dt>Registration</dt>
+				<dd>Registered medical institution for foreign patients: M-2022-01-08-6785</dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* Swelling, bruising, pain, asymmetry and other side effects may occur after treatment, and the effect and duration of treatment vary from person to person. This article is provided for general information. Please decide on diagnosis and treatment through a consultation with a medical professional.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "Article",
+			"headline": "Where to Find a Good Filler Clinic in Apgujeong? 5 Criteria for Choosing a Filler Clinic",
+			"description": "Choosing a filler clinic in Apgujeong? Five criteria to check: doctor-led consultation, natural design, product checks, side-effect explanation and transparent pricing.",
+			"datePublished": "2026-12-18T00:00:00+09:00",
+			"dateModified": "2026-12-18T00:00:00+09:00",
+			"inLanguage": "en",
+			"image": "https://reyeonk2.com/img/og/default.jpg",
+			"mainEntityOfPage": "https://reyeonk2.com/en/blog/apgujeong-filler-clinic-choice/",
+			"about": [
+				"Apgujeong filler",
+				"how to choose a filler clinic",
+				"filler clinic Gangnam"
+			],
+			"author": {
+				"@type": "Person",
+				"name": "Kim Hyunsu",
+				"jobTitle": "Director",
+				"worksFor": {
+					"@id": "https://reyeonk2.com/#clinic"
+				}
+			},
+			"publisher": {
+				"@id": "https://reyeonk2.com/#clinic"
+			}
+		},
+		{
+			"@type": "FAQPage",
+			"mainEntity": [
+				{
+					"@type": "Question",
+					"name": "Can you recommend a clinic that does filler well?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Rather than recommending a specific clinic, we suggest comparing clinics yourself using the five criteria above. Check at the consultation whether the explanation is thorough and whether the scope and cost are clear."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Which dermatology clinic in Apgujeong does filler well?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Rather than the clinic name, check first whether the doctor consults and treats personally, whether products and side effects are explained clearly and whether the pricing is clear. We recommend comparing consultations at several clinics."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Which clinic in Gangnam gives natural-looking filler?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "A natural result starts with area-by-area planning and a consultation with the doctor. Check whether the clinic explains each area separately and decides the volume together with you."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Which clinic has the doctor consult and design the filler personally?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "At Reyeonk Clinic, a dedicated 1:1 doctor system means one doctor is responsible from consultation through treatment and finish."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "How much does filler cost in Apgujeong?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "It depends on the product, volume and area. As a December event, Reyeonk Clinic offers the peanut-shaped face, ears, shoulders and collarbone for KRW 690,000 (VAT excluded). We recommend confirming the exact price at your consultation."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What can 1cc of filler achieve?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "It depends on the area and the individual's tissue. The doctor decides the amount needed after examining the area."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What is the difference between domestic and imported filler?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Each product has different characteristics, so choosing one that suits the area and goal matters. Origin alone is not a reliable way to rank them."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Which clinic should I choose to reduce filler side effects?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Choose a clinic that explains side effects and how they are handled thoroughly before treatment, and follows up on your progress afterwards."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What is the difference between filler and a collagen booster?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Filler is used to fill lost volume and contour, while collagen boosters and other skin boosters are often aimed at improving skin firmness and texture. Their purposes differ, so we choose one or discuss both depending on your concern."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What is the difference between lip filler and mouth-corner filler?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Lip filler shapes the volume and outline of the lips, while mouth-corner filler is used to soften a downturned look and the line around the corners of the mouth. The area should be decided by looking at the proportions of the whole face to avoid an unnatural look."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "When should I get shoulder filler before a wedding photo shoot?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Allow enough time for swelling and bruising to settle before your shoot. Recovery speed differs from person to person, so please tell us your shoot date at the consultation."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What filler treatments can I get at Reyeonk Clinic?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "We can treat any area that needs filler, including the peanut-shaped face, temples, ears and shoulders. Depending on the doctor's consultation, treatment may sometimes be difficult."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What are Reyeonk Clinic's filler prices and products?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "As a December event, the peanut-shaped face, ears, shoulders and collarbone are KRW 690,000 (VAT excluded), using Chaeum (채움). We also use Restylane, Juvederm, Nuvia and other fillers, chosen after consultation to suit your area and goal. See the Reyeonk Clinic filler page (Korean) for details."
+					}
+				}
+			]
+		}
+	]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "Selected";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "Copied"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>

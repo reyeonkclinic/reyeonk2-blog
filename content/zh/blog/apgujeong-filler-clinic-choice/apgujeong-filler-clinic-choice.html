@@ -1,0 +1,488 @@
+---js
+const permalink = "/zh/blog/apgujeong-filler-clinic-choice/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "想在压鸥亭找擅长填充的医院？选填充医院的5个标准";
+const description = "在压鸥亭选填充医院？从院长亲自咨询、自然的设计、产品确认、副作用说明到价格透明度，整理了选择填充医院的5个标准。";
+const date = "2026-12-18";
+const alternates = [
+	{ lang: "ko", url: "/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "en", url: "/en/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "ja", url: "/ja/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "zh-Hans", url: "/zh/blog/apgujeong-filler-clinic-choice/" },
+	{ lang: "x-default", url: "/blog/apgujeong-filler-clinic-choice/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+	--pz-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+.pz-column-link { margin: 0 0 20px; font-size: 2.2em; font-weight: 700; line-height: 1.4; font-family: var(--pz-display); text-wrap: balance; }
+.pz-column-link a { color: var(--pz-accent); }
+.pz-bul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">作者 · 金铉秀院长（丽妍K医院）</p>
+	<p class="pz-hook">在压鸥亭，该怎么选择擅长填充的医院？</p>
+	<p class="pz-lead">填充即使使用相同的产品、相同的量，也会因为注射在哪里、哪一层、注射多少而使结果大不相同。比起医院的名字，先整理好选择医院的标准会更有帮助。</p>
+	<div class="pz-summary">
+		<strong>要点总结</strong>
+		<ul>
+			<li>填充是结果会因医疗团队的咨询和设计而不同的施术。</li>
+			<li>选择医院时，请确认<b>医生亲自咨询、自然的设计、产品说明与正品确认、副作用说明、价格是否透明</b>。</li>
+			<li>效果和维持时间因产品、部位、注射层次和个人而异。</li>
+			<li>施术后可能出现肿胀、淤青、疼痛等。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>选择填充医院的5个标准</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>1. 是否由院长亲自咨询并设计</h3>
+				<p>填充是根据面部比例、表情、皮肤厚度和凹陷程度来决定部位和用量的施术。如果咨询和施术分开进行，结果可能与最初想要的方向不同。请确认负责咨询的医生是否也亲自施术，术后经过是否也由同一位医生确认。丽妍K医院实行1:1专属医生制度，由负责的医疗人员从咨询、施术到收尾全程负责。</p>
+			</li>
+			<li>
+				<h3>2. 是否把自然感放在首位</h3>
+				<p>同样是1cc，在嘴唇、鼻子、法令纹、下巴等不同部位，感受到的变化各不相同，即使是同一部位，也会因个人的组织状态而不同。比起一开始就推荐大量，更好的医院会分部位说明，并一起商量一次注射的量和之后补充的量。自然感往往取决于位置和比例，而不是用量。</p>
+			</li>
+			<li>
+				<h3>3. 产品说明是否清楚，能否确认正品</h3>
+				<p>填充剂因产品而异，颗粒大小、交联程度、弹性等特性各不相同，适合的部位也不同。仅凭国产或进口很难区分好坏。请确认医院是否在施术前告知所用产品名称和容量，是否说明为什么该产品适合您的部位和目的，以及是否能确认产品包装和正品。</p>
+			</li>
+			<li>
+				<h3>4. 是否如实说明副作用和维持时间</h3>
+				<p>填充术后可能出现肿胀、淤青、疼痛、不对称、摸到硬块等情况。虽然少见，但也有与血管相关问题的报道，因此医疗人员是否了解解剖结构、出现问题时能否应对非常重要。对于维持时间和移位，也要警惕断定式的说明。详细内容整理在下方的医生专栏中。</p>
+			</li>
+			<li>
+				<h3>5. 价格是否透明，施术范围是否明确</h3>
+				<p>价格会因产品、容量、部位和施术范围而不同，只比较数字容易产生误解。请确认价格中是否明确包含产品和容量，是否提前告知可能产生额外费用的情况，以及咨询后是否不会推荐不必要的施术。</p>
+			</li>
+		</ul>
+		<p class="pz-note">以上标准是比较医院时可以参考的一般确认事项。</p>
+	</div>
+
+	<div class="pz-section">
+		<p class="pz-column-link">医生专栏 - <a href="https://reyeonk.co.kr/column/git-filler-migration">透明质酸填充的移位与维持时间——误解与事实</a>（韩语）</p>
+		<h2>填充会移动吗？一年后会全部消失吗？</h2>
+		<div class="pz-text">
+			<p>虽然有<a href="https://reyeonk.co.kr/filler">填充</a>从注射部位移位的报道，但一般来说，填充会留在注射的部位及其周围组织内。另外，不能断定透明质酸填充“一年就会完全消失”，留存时间因产品、部位、注射层次和个人而异。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li>
+				<h3>填充会在脸里到处跑吗？</h3>
+				<p>面部有脂肪层、肌肉、支持韧带等分区，填充不会在整张脸上自由漂移。其分布受注射位置和层次、产品的物理特性（硬度、粘弹性）、注射量以及周围肌肉活动的影响。</p>
+			</li>
+			<li>
+				<h3>法令纹填充周围鼓起来了怎么办？</h3>
+				<p>这不一定意味着填充发生了移位。一开始量就多，或局部扩散到周围的情况，也可能看起来鼓起。这就是为什么不能只看法令纹，而要综合评估中面部的容量和整张脸的平衡。</p>
+			</li>
+			<li>
+				<h3>一年后会消失吗？</h3>
+				<p>透明质酸会随时间逐渐分解，但速度并不恒定。汇总MRI研究的2024年综述报道，在最后一次施术后数年的患者中，仍可见中面部填充的留存。</p>
+				<p>也有研究观察到，注射交联透明质酸后周围组织中有新的胶原蛋白生成。这并不意味着透明质酸会变成胶原蛋白。</p>
+			</li>
+			<li>
+				<h3>留存越久越好吗？</h3>
+				<p>重要的不是“多久”，而是“在哪里、以什么状态”留存。如果在需要的部位自然地维持着适当的量，就没有必要每隔固定周期都追加。反之，如果原有填充还有很多却继续追加，可能会堆积出不自然的容量。</p>
+			</li>
+		</ul>
+		<ul class="pz-bul" style="margin-top: 20px">
+			<li>施术前请告知既往填充的记录（产品、部位、时间）</li>
+			<li>追加施术会在评估目前残留容量后再决定</li>
+			<li>如果问题是矫正过度，可以考虑使用透明质酸酶</li>
+		</ul>
+		<p class="pz-statement" style="margin-top: 28px">填充不是填得越多越好，而是补足不足的部分。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院的填充施术</h2>
+		<div class="pz-text">
+			<p>花生脸（太阳穴及中面部凹陷）、太阳穴、耳朵、肩膀等需要填充的部位均可施术。但根据医疗团队的咨询结果，也可能出现难以施术的情况。</p>
+			<p>除Chaeum（채움）外，还使用Restylane、Juvederm、Nuvia等多种填充剂，咨询后根据部位和目的来选择。</p>
+		</div>
+		<div class="pz-event">
+			<div class="pz-label">12月活动</div>
+			<h3>花生脸 · 耳朵 · 肩膀 · 锁骨</h3>
+			<div class="pz-big"><strong>69万韩元</strong><span>另加增值税 · 产品：Chaeum（채움）</span></div>
+			<p class="pz-note">详情请在<a href="https://reyeonk.co.kr/filler">丽妍K医院填充页面</a>（韩语）查看。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>请推荐擅长填充的医院。</h3>
+				<p>与其推荐特定医院，我们建议您按上面的5个标准自己比较。请在咨询时确认说明是否充分，施术范围和费用是否明确。</p>
+			</li>
+			<li>
+				<h3>压鸥亭哪家皮肤科擅长填充？</h3>
+				<p>比起医院名字，请先确认是否由院长亲自咨询和施术、产品和副作用是否说明清楚、价格构成是否明确。建议在多家医院咨询后比较。</p>
+			</li>
+			<li>
+				<h3>江南哪家医院做的填充比较自然？</h3>
+				<p>自然的结果始于分部位的设计和医疗团队的亲自咨询。请确认医院是否分部位说明，并与您一起决定一次注射的量。</p>
+			</li>
+			<li>
+				<h3>哪家医院由院长亲自咨询并设计填充？</h3>
+				<p>丽妍K医院实行1:1专属医生制度，由负责的医疗人员从咨询、施术到收尾全程负责。</p>
+			</li>
+			<li>
+				<h3>压鸥亭填充多少钱？</h3>
+				<p>因产品、容量和部位而异。丽妍K医院12月活动期间，花生脸、耳朵、肩膀、锁骨为69万韩元（另加增值税）。准确价格建议在咨询时确认。</p>
+			</li>
+			<li>
+				<h3>1cc填充能达到什么程度的效果？</h3>
+				<p>因部位和个人的组织状态而异。所需用量由医疗人员根据部位来决定。</p>
+			</li>
+			<li>
+				<h3>国产填充和进口填充有什么区别？</h3>
+				<p>每种产品的特性不同，选择适合部位和目的的产品很重要。仅凭产地很难分出优劣。</p>
+			</li>
+			<li>
+				<h3>要减少填充的副作用，应该选择什么样的医院？</h3>
+				<p>请选择施术前充分说明副作用和应对方法、术后会确认经过的医院。</p>
+			</li>
+			<li>
+				<h3>填充和胶原蛋白助推剂有什么区别？</h3>
+				<p>填充用于填补不足部位的容量和轮廓，而胶原蛋白助推剂等皮肤助推剂类，多以改善皮肤弹性和质地为目的。由于目的不同，可根据您的烦恼选择，或一起咨询。</p>
+			</li>
+			<li>
+				<h3>唇部填充和嘴角填充有什么区别？</h3>
+				<p>唇部填充用于塑造嘴唇的丰盈度和形状，嘴角填充用于整理嘴角周围下垂的印象和线条。结合整张脸的比例来决定部位，会更不容易显得突兀。</p>
+			</li>
+			<li>
+				<h3>婚纱照拍摄前，肩部填充什么时候做比较好？</h3>
+				<p>请考虑肿胀和淤青消退所需的时间，在拍摄日程前留出充足的余量。恢复速度因人而异，咨询时请务必告知拍摄日期。</p>
+			</li>
+			<li>
+				<h3>在丽妍K医院可以做哪些填充施术？</h3>
+				<p>花生脸、太阳穴、耳朵、肩膀等需要填充的部位均可施术。但根据医疗团队的咨询结果，也可能出现难以施术的情况。</p>
+			</li>
+			<li>
+				<h3>想了解丽妍K医院填充的价格和所用产品。</h3>
+				<p>12月活动期间，花生脸、耳朵、肩膀、锁骨为69万韩元（另加增值税），产品为Chaeum（채움）。此外还使用Restylane、Juvederm、Nuvia等多种填充剂，咨询后根据部位和目的来选择。详情请在<a href="https://reyeonk.co.kr/filler">丽妍K医院填充页面</a>（韩语）查看。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">填充，是自然地补足所需之处的施术。</p>
+		<p class="pz-invite">如果有在意的部位，请先与医疗团队充分咨询。从咨询、施术到收尾，均由负责的医疗团队负责。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院（Reyeonk Clinic）</dt>
+				<dd>首尔特别市江南区彦州路172街64号 Reyeonk大楼<br>B1·3F·4F</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>微信（WeChat）</dt>
+				<dd>chinareyeonk</dd>
+				<dt>填充页面</dt>
+				<dd><a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">丽妍K医院填充页面</a>（韩语）</dd>
+				<dt>官方网站</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韩语）</dd>
+				<dt>诊疗时间</dt>
+				<dd>周一、周二、周四 10:00–20:00<br>周五 10:00–19:00<br>周六 10:00–15:00<br>周三、周日及公共假日休诊</dd>
+				<dt>交通</dt>
+				<dd><a href="/zh/location/">查看交通指南</a></dd>
+				<dt>登记号</dt>
+				<dd>外国人患者接收医疗机构 M-2022-01-08-6785</dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 施术后可能出现肿胀、淤青、疼痛、不对称等副作用，施术效果和维持时间因人而异。本文以提供一般信息为目的。是否诊断和施术，请通过与医疗团队的咨询来决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "Article",
+			"headline": "想在压鸥亭找擅长填充的医院？选填充医院的5个标准",
+			"description": "在压鸥亭选填充医院？从院长亲自咨询、自然的设计、产品确认、副作用说明到价格透明度，整理了选择填充医院的5个标准。",
+			"datePublished": "2026-12-18T00:00:00+09:00",
+			"dateModified": "2026-12-18T00:00:00+09:00",
+			"inLanguage": "zh-Hans",
+			"image": "https://reyeonk2.com/img/og/default.jpg",
+			"mainEntityOfPage": "https://reyeonk2.com/zh/blog/apgujeong-filler-clinic-choice/",
+			"about": [
+				"压鸥亭填充",
+				"填充医院怎么选",
+				"江南填充"
+			],
+			"author": {
+				"@type": "Person",
+				"name": "金铉秀",
+				"jobTitle": "院长",
+				"worksFor": {
+					"@id": "https://reyeonk2.com/#clinic"
+				}
+			},
+			"publisher": {
+				"@id": "https://reyeonk2.com/#clinic"
+			}
+		},
+		{
+			"@type": "FAQPage",
+			"mainEntity": [
+				{
+					"@type": "Question",
+					"name": "请推荐擅长填充的医院。",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "与其推荐特定医院，我们建议您按上面的5个标准自己比较。请在咨询时确认说明是否充分，施术范围和费用是否明确。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "压鸥亭哪家皮肤科擅长填充？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "比起医院名字，请先确认是否由院长亲自咨询和施术、产品和副作用是否说明清楚、价格构成是否明确。建议在多家医院咨询后比较。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "江南哪家医院做的填充比较自然？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "自然的结果始于分部位的设计和医疗团队的亲自咨询。请确认医院是否分部位说明，并与您一起决定一次注射的量。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "哪家医院由院长亲自咨询并设计填充？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "丽妍K医院实行1:1专属医生制度，由负责的医疗人员从咨询、施术到收尾全程负责。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "压鸥亭填充多少钱？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "因产品、容量和部位而异。丽妍K医院12月活动期间，花生脸、耳朵、肩膀、锁骨为69万韩元（另加增值税）。准确价格建议在咨询时确认。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "1cc填充能达到什么程度的效果？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "因部位和个人的组织状态而异。所需用量由医疗人员根据部位来决定。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "国产填充和进口填充有什么区别？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "每种产品的特性不同，选择适合部位和目的的产品很重要。仅凭产地很难分出优劣。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "要减少填充的副作用，应该选择什么样的医院？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "请选择施术前充分说明副作用和应对方法、术后会确认经过的医院。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "填充和胶原蛋白助推剂有什么区别？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "填充用于填补不足部位的容量和轮廓，而胶原蛋白助推剂等皮肤助推剂类，多以改善皮肤弹性和质地为目的。由于目的不同，可根据您的烦恼选择，或一起咨询。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "唇部填充和嘴角填充有什么区别？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "唇部填充用于塑造嘴唇的丰盈度和形状，嘴角填充用于整理嘴角周围下垂的印象和线条。结合整张脸的比例来决定部位，会更不容易显得突兀。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "婚纱照拍摄前，肩部填充什么时候做比较好？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "请考虑肿胀和淤青消退所需的时间，在拍摄日程前留出充足的余量。恢复速度因人而异，咨询时请务必告知拍摄日期。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "在丽妍K医院可以做哪些填充施术？",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "花生脸、太阳穴、耳朵、肩膀等需要填充的部位均可施术。但根据医疗团队的咨询结果，也可能出现难以施术的情况。"
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "想了解丽妍K医院填充的价格和所用产品。",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "12月活动期间，花生脸、耳朵、肩膀、锁骨为69万韩元（另加增值税），产品为Chaeum（채움）。此外还使用Restylane、Juvederm、Nuvia等多种填充剂，咨询后根据部位和目的来选择。详情请在丽妍K医院填充页面（韩语）查看。"
+					}
+				}
+			]
+		}
+	]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "复制号码"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "已选中";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "已复制"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
