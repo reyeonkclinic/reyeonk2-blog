@@ -21,7 +21,9 @@ layout: layouts/base.njk
 <ul class="post-metadata">
 	<li>{{ bc.by }} {{ byline or metadata.title }}</li>
 	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
+	{%- if not hideModified %}
 	<li>{{ bc.upd }} <time datetime="{{ modifiedDate | htmlDateString }}">{{ modifiedDate | readableDate }}</time></li>
+	{%- endif %}
 	{%- for tag in tags | filterTagList %}
 	{%- set tagUrl %}/tags/{{ tag | slugify }}/{% endset %}
 	<li><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
