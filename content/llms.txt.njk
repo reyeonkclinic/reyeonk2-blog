@@ -23,6 +23,16 @@ eleventyExcludeFromCollections: true
 - [병원 소개]({{ "/about/" | htmlBaseUrl(metadata.url) }}): 진료 원칙, 진료 분야, 진료 시간
 - [의료진]({{ "/doctors/" | htmlBaseUrl(metadata.url) }}): 대표원장·원장 경력과 진료 분야
 - [오시는 길]({{ "/location/" | htmlBaseUrl(metadata.url) }}): 위치와 주차 안내
+{%- if prices.items.length %}
+
+## 핵심 시술 가격 요약
+{% if prices.asOf %}- 가격 기준일: {{ prices.asOf }}{% endif %}
+{% if prices.vat %}- 부가세: {{ prices.vat }}{% endif %}
+- 최신 이벤트·가격은 공식 홈페이지가 우선합니다: {{ prices.officialEventUrl }}
+{% for item in prices.items %}
+- {{ item.name }}{% if item.detail %} ({{ item.detail }}){% endif %}: {{ item.price }} — [상세 글]({{ item.url | htmlBaseUrl(metadata.url) }})
+{%- endfor %}
+{%- endif %}
 
 ## 시술 칼럼
 {% for post in collections.posts | reverse %}
