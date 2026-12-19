@@ -26,11 +26,11 @@ eleventyExcludeFromCollections: true
 {%- if prices.items.length %}
 
 ## 핵심 시술 가격 요약
-{% if prices.asOf %}- 가격 기준일: {{ prices.asOf }}{% endif %}
-{% if prices.vat %}- 부가세: {{ prices.vat }}{% endif %}
+{% if prices.asOf %}- 가격 기준: {{ prices.asOf }}{% endif %}
+{% if prices.vat.ko %}- 부가세: {{ prices.vat.ko }} ({{ prices.currency }}){% endif %}
 - 최신 이벤트·가격은 공식 홈페이지가 우선합니다: {{ prices.officialEventUrl }}
 {% for item in prices.items %}
-- {{ item.name }}{% if item.detail %} ({{ item.detail }}){% endif %}: {{ item.price }} — [상세 글]({{ item.url | htmlBaseUrl(metadata.url) }})
+- {{ item.name.ko }}{% if item.detail.ko %} ({{ item.detail.ko }}){% endif %}: {{ item.price }} — [상세 글]({{ item.url.ko | htmlBaseUrl(metadata.url) }})
 {%- endfor %}
 {%- endif %}
 

@@ -1,0 +1,28 @@
+---
+permalink: /ja/llms.txt
+layout: false
+eleventyExcludeFromCollections: true
+---
+# Reyeonk Clinic（ソウル・狎鴎亭）
+
+> Reyeonk Clinic（リヨンKクリニック）は、狎鴎亭ロデオ駅近く（江南区彦州路172ギル64）にある2009年開院の美容クリニックです。リフティング（ウルセラピー プライム、サーマジFLX、ウルサーマジ併用、デンシティ／デンシティ ノワール、オンダ、バーチュRF）、ポテンツァ、スキンブースター、フィラー、スンサク注射を、院長が直接カウンセリングして行います。
+
+- 電話: +82-2-558-5581
+- 診療時間: 月・火・木 10:00-20:00 / 金 10:00-19:00 / 土 10:00-15:00（水・日・祝日休診）
+- 公式サイト: https://reyeonk.co.kr
+- 記事の価格・イベント情報は記載日基準です。効果や回復期間には個人差があり、施術前にカウンセリングが必要です。
+
+{%- if prices.items.length %}
+
+## 主要施術の価格まとめ
+{% if prices.asOf %}- 価格基準: {{ prices.asOf }}{% endif %}
+{% if prices.vat.ja %}- VAT: {{ prices.vat.ja }} ({{ prices.currency }}){% endif %}
+- 最新の価格・イベントは公式サイトをご確認ください: {{ prices.officialEventUrl }}
+{% for item in prices.items %}
+- {{ item.name.ja }}{% if item.detail.ja %} ({{ item.detail.ja }}){% endif %}: {{ item.price }} — [詳細記事]({{ item.url.ja | htmlBaseUrl(metadata.url) }})
+{%- endfor %}
+{%- endif %}
+
+## Links
+- [Home](https://reyeonk2.com/ja/)
+- [Korean version](https://reyeonk2.com/llms.txt)

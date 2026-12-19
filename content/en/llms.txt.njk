@@ -1,0 +1,28 @@
+---
+permalink: /en/llms.txt
+layout: false
+eleventyExcludeFromCollections: true
+---
+# Reyeonk Clinic (Apgujeong, Seoul)
+
+> Reyeonk Clinic is a Seoul clinic near Apgujeong Rodeo Station (64 Eonju-ro 172-gil, Gangnam-gu), open since 2009. It offers lifting (Ultherapy Prime, Thermage FLX, Ulthermage combination, Density / Density Noir, Onda, Virtue RF), Potenza, skin boosters, fillers and the Sunsak fat-dissolving injection, with doctor-led consultations.
+
+- Phone: +82-2-558-5581
+- Hours: Mon, Tue, Thu 10:00-20:00 / Fri 10:00-19:00 / Sat 10:00-15:00 (closed Wed, Sun, public holidays)
+- Official site: https://reyeonk.co.kr
+- Price and event details in articles are as of the stated date; effects and recovery vary by individual. A consultation is required before treatment.
+
+{%- if prices.items.length %}
+
+## Key price summary
+{% if prices.asOf %}- Prices as of: {{ prices.asOf }}{% endif %}
+{% if prices.vat.en %}- VAT: {{ prices.vat.en }} ({{ prices.currency }}){% endif %}
+- Latest prices and events are on the official site: {{ prices.officialEventUrl }}
+{% for item in prices.items %}
+- {{ item.name.en }}{% if item.detail.en %} ({{ item.detail.en }}){% endif %}: {{ item.price }} — [Details]({{ item.url.en | htmlBaseUrl(metadata.url) }})
+{%- endfor %}
+{%- endif %}
+
+## Links
+- [Home](https://reyeonk2.com/en/)
+- [Korean version](https://reyeonk2.com/llms.txt)

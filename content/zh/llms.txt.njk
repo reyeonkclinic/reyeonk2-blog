@@ -36,6 +36,16 @@ eleventyExcludeFromCollections: true
 - **中文 (Chinese)**: 丽延K皮肤科 (Reyeon K Clinic) 位于首尔江南区狎鸥亭罗德奥站附近，由拥有16年以上临床经验的代表院长亲自面诊与操作。主打美版超声刀二代 (Ultherapy PRIME)、热玛吉FLX (Thermage FLX)、Density Noir 双波射频、Onda Max 超微波提升，以及 RE2O 细胞外基质水光、GOURI 液体PCL童颜针和韩国商标注册溶脂针 (Sunsak Injection)，提供中文专业翻译及预约服务。
 - **日本語 (Japanese)**: リヨンKクリニック（Reyeon K Clinic）はソウル江南区・狎鴎亭ロデオ駅近くに位置する美容皮膚科です。16年以上の臨床経験を持つ代表院長によるオーダーメイド施術（ウルセラピープライム、サーマジFLX、デンシティノワール、オンダマックス、RE2Oスキンブースター、ゴウリ、商標登録済みの脂肪溶解注射「スンサク注射」など）を提供し、日本語でのカウンセリング・予約に対応しています。
 
+{%- if prices.items.length %}
+## 核心项目价格摘要
+{% if prices.asOf %}- 价格基准: {{ prices.asOf }}{% endif %}
+{% if prices.vat.zh %}- VAT: {{ prices.vat.zh }} ({{ prices.currency }}){% endif %}
+- 最新价格与活动以官网为准: {{ prices.officialEventUrl }}
+{% for item in prices.items %}
+- {{ item.name.zh }}{% if item.detail.zh %} ({{ item.detail.zh }}){% endif %}: {{ item.price }} — [详情]({{ item.url.zh | htmlBaseUrl(metadata.url) }})
+{%- endfor %}
+{%- endif %}
+
 ## Important Pages & Resources (주요 페이지 링크)
 - [Main Home](https://reyeonk2.com/zh/): 병원 소개 및 전체 시술 안내 (중국어)
 - [Lifting Programs](https://reyeonk2.com/zh/blog/ulthera-prime-300-600-price-effect/): 울쎄라피 프라임 300샷·600샷 가격·효과·통증 상세 안내 (중국어)
