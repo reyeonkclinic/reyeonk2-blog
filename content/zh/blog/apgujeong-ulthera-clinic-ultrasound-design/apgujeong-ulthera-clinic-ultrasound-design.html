@@ -1,0 +1,442 @@
+---js
+const permalink = "/zh/blog/apgujeong-ulthera-clinic-ultrasound-design/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "狎鸥亭超声刀哪家好?比起发数,更重要的是“超声设计”标准(丽妍K医院)";
+const description = "整理了在狎鸥亭选择超声刀(Ulthera)医院的标准:实时超声确认、1.5·3.0·4.5mm探头深度分配、颊部凹陷顾虑、正品确认、发数与麻醉、咨询前检查清单,由丽妍K医院为您介绍。";
+const date = "2026-12-21";
+const alternates = [
+	{ lang: "ko", url: "/blog/apgujeong-ulthera-clinic-ultrasound-design/" },
+	{ lang: "en", url: "/en/blog/apgujeong-ulthera-clinic-ultrasound-design/" },
+	{ lang: "ja", url: "/ja/blog/apgujeong-ulthera-clinic-ultrasound-design/" },
+	{ lang: "zh-Hans", url: "/zh/blog/apgujeong-ulthera-clinic-ultrasound-design/" },
+	{ lang: "x-default", url: "/blog/apgujeong-ulthera-clinic-ultrasound-design/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-toc { margin-top: 28px; max-width: 40rem; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 18px 22px; }
+.pz-toc strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-toc ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
+.pz-section[id] { scroll-margin-top: 16px; }
+.pz h3.pz-sub { font-size: 1.1rem; margin: 24px 0 10px; }
+.pz-steps { margin: 0; padding-left: 1.3em; display: grid; gap: 10px; max-width: 36rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">在狎鸥亭了解超声刀时,最先被问到的问题是“需要打多少发?”但即使是同一台设备、同样的发数,<b>由谁来设计、如何设计</b>,满意度也会有很大差别。</p>
+	<p class="pz-lead">丽妍K医院位于狎鸥亭罗德奥站附近,在此整理选择超声刀(Ultherapy PRIME)医院时值得确认的标准。本文适合担心脸颊凹陷、但又想改善下颌线松弛的朋友。</p>
+
+	<div class="pz-summary">
+		<strong>概要 | 狎鸥亭超声刀提拉,丽妍K医院</strong>
+		<p>丽妍K医院位于首尔江南区彦州路172街64号(狎鸥亭罗德奥站附近),不以统一的发数为中心,而是基于实时超声影像提供一对一定制超声刀(Ultherapy PRIME)提拉。医院依托崔贤镐院长、李枓瓒院长、金炫秀院长的临床经验亲自面诊,通过精细的深度分配(1.5·3.0·4.5mm)来减轻对脸颊凹陷的顾虑,并坚持透明确认正品探头与准确发数的原则。必要时,也会为您定制介绍热玛吉、Density、RE2O、Gouri等联合项目。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. 什么是超声刀?适合哪些困扰</h2>
+		<div class="pz-text">
+			<p>超声刀是将高强度聚焦超声(HIFU)能量传递到皮肤深层,<b>收紧松弛组织并促进胶原蛋白再生</b>的提拉项目。不动刀就想改善下颌线、脸颊、双下巴、眼周松弛的朋友,是主要的咨询人群。</p>
+			<p>不过,面部各部位的皮肤厚度和脂肪层深度不同。因此比起“打多少发”,<b>在哪个部位、以什么深度、传递多少能量</b>才是更重要的标准。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. 比发数更重要:实时超声确认与深度分配</h2>
+		<div class="pz-text">
+			<p>下颌线、双下巴等存在脂肪和松弛困扰的部位,需要扎实地处理深层。而颧骨下方、侧脸颊等脂肪较薄的部位,如果勉强施加能量,可能会担心出现让面部显得憔悴的<b>脸颊凹陷</b>。</p>
+			<p>因此在做超声刀之前,应先通过<b>实时超声影像直接确认皮肤层结构</b>,并按部位分配1.5mm、3.0mm、4.5mm探头,先完成定制设计。</p>
+		</div>
+		<div class="pz-table" style="margin-top:20px">
+			<table>
+				<thead>
+					<tr><th>探头深度</th><th>到达层次</th><th>设计时的考虑</th></tr>
+				</thead>
+				<tbody>
+					<tr><th scope="row">1.5mm</th><td>相对较浅的真皮层</td><td>皮肤质地、细纹、弹力下降部位的改善</td></tr>
+					<tr><th scope="row">3.0mm</th><td>中等深度层</td><td>松弛较明显的脸颊、下颌线</td></tr>
+					<tr><th scope="row">4.5mm</th><td>深层(筋膜层SMAS一侧)</td><td>下颌线、双下巴等较深的松弛,确认脂肪层厚度后应用</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-lead">※ 各探头的适用部位与发数,取决于皮肤厚度和松弛程度,最终方案在诊断后确定。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. 丽妍K医院做超声刀时坚持的3项原则</h2>
+		<p class="pz-lead" style="margin-top:0;margin-bottom:12px">我们不统一套用发数,而是按以下标准提供一对一定制提拉。</p>
+		<ul class="pz-list">
+			<li>
+				<h3>① 针对脸型、脂肪层的定制设计</h3>
+				<p>依托崔贤镐院长、李枓瓒院长、金炫秀院长的临床经验,区分需要保留的饱满部位和需要整理的松弛部位,来设计能量。</p>
+			</li>
+			<li>
+				<h3>② 透明确认正品探头与准确发数</h3>
+				<p>治疗前当着您的面确认正品探头是否未开封,并核对治疗发数。如发现并非正品,我们实行赔偿1亿韩元的制度。</p>
+			</li>
+			<li>
+				<h3>③ 根据皮肤状态联合设计</h3>
+				<p>如果真皮层弹力下降、同时需要改善皮肤质地,我们会坦诚地告知是否联合热玛吉、Density等射频提拉,或RE2O、Gouri等皮肤助推剂。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. 超声刀的发数与麻醉如何决定</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>发数</h3>
+				<p>针对局部通常会以300发左右、全脸以600发左右进行咨询。实际发数会在超声确认并评估松弛程度后调整。</p>
+			</li>
+			<li>
+				<h3>麻醉</h3>
+				<p>300发以下建议使用麻醉膏,400发以上建议睡眠麻醉。睡眠麻醉在具备安全设备的手术室内进行,并监测血氧饱和度等指标;由于需要预约手术室并确认正在服用的药物,<b>当天难以进行睡眠麻醉,预约时请提前告知。</b></p>
+			</li>
+			<li>
+				<h3>治疗周期</h3>
+				<p>因个人皮肤状态而异,我们建议以一年为单位进行管理。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. 选择超声刀医院前要确认的3个问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>1. 我需要避开的部位是哪里?</h3>
+				<p>我的脸上有脸颊凹陷顾虑的部位在哪里?那里会使用哪种探头和深度?</p>
+			</li>
+			<li>
+				<h3>2. 最终支付总额是多少?</h3>
+				<p><b>活动至12月31日(不含VAT)</b></p>
+				<p>Ultherapy PRIME 300发:99万韩元<br>Ultherapy PRIME 600发 + 热玛吉FLX 300发 + 睡眠麻醉:299万韩元<br>Ultherapy PRIME 300发 + 热玛吉FLX 600发 + 睡眠麻醉:299万韩元</p>
+				<p>除活动价格外,请确认包含增值税、麻醉费、设计费等在内的最终金额。</p>
+			</li>
+			<li>
+				<h3>3. 由谁诊断并操作?</h3>
+				<p>请确认治疗前是否通过超声直接确认皮肤厚度,以及治疗当天院长是否从咨询到治疗全程一对一进行。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>6. 常见问题(FAQ)</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Q1. 超声刀需要打多少发?</h3>
+				<p>A. 没有固定答案。即使发数相同,所需能量也会因皮肤厚度、脂肪层深度和松弛部位而不同,因此需在咨询时确认面部结构后决定。针对下颌线等局部通常会以300发左右、全脸以600发左右进行咨询,但实际发数和各部位的分配在诊断后可能有所变化。</p>
+			</li>
+			<li>
+				<h3>Q2. 做超声刀时,为减轻脸颊凹陷的顾虑,应确认哪些方面?</h3>
+				<p>A. 比起总发数,更重要的是各部位探头(1.5mm·3.0mm·4.5mm)的深度分配和能量强度的调节。在狎鸥亭罗德奥站附近的丽妍K医院,治疗前会通过实时超声影像确认每个人的皮肤厚度和脂肪层,区分需要保留的侧脸颊、颧骨下方等饱满部位与需要整理的下颌线、双下巴部位,进行一对一定制设计。效果因人而异,无法保证。</p>
+			</li>
+			<li>
+				<h3>Q3. 1.5mm·3.0mm·4.5mm探头有什么不同?</h3>
+				<p>A. 数字代表超声能量到达的皮肤深度。一般来说,1.5mm用于相对较浅的真皮层,3.0mm用于中等深度,4.5mm用于针对筋膜层(SMAS)一侧较深的松弛。哪个部位使用哪种探头、打多少发,由医生根据皮肤厚度和松弛程度决定。</p>
+			</li>
+			<li>
+				<h3>Q4. 超声刀哪家好,该怎么选?</h3>
+				<p>A. 比起设备名称或发数活动,我们建议先确认由谁诊断、由谁操作。标准包括:治疗前是否通过超声直接确认皮肤厚度、是否说明各部位探头与发数、是否当着您的面开封正品探头并确认发数、咨询到治疗是否由同一位医生负责。</p>
+			</li>
+			<li>
+				<h3>Q5. 超声刀疼吗?如何麻醉?</h3>
+				<p>A. 疼痛感个体差异很大。发数较少时,可在涂抹麻醉膏并与医生沟通的同时调节强度进行;发数较多或对疼痛敏感时,可考虑睡眠麻醉。丽妍K医院建议300发以下使用麻醉膏,400发以上使用睡眠麻醉。由于睡眠麻醉需要预约手术室并确认用药,当天难以进行,预约时请提前告知。</p>
+			</li>
+			<li>
+				<h3>Q6. 超声刀和热玛吉有什么不同?可以一起做吗?</h3>
+				<p>A. 超声刀利用高强度聚焦超声,将能量传递到包括筋膜层在内的深层;热玛吉利用射频使真皮层升温,改善弹力和皮肤质地。如果松弛与弹力下降同时存在,我们会考虑联合“超热联合”(超声刀+热玛吉),同时处理内外两层,是否需要将在诊断后告知。</p>
+			</li>
+			<li>
+				<h3>Q7. 超声刀多久做一次?效果能维持多久?</h3>
+				<p>A. 因个人皮肤状态而异,我们一般建议以一年为单位进行管理。效果的程度和维持时间取决于年龄、松弛程度、生活习惯和治疗设计,无法期待对所有人都相同。</p>
+			</li>
+			<li>
+				<h3>Q8. 丽妍K医院的超声刀可以确认正品探头和准确发数吗?</h3>
+				<p>A. 可以。治疗前,我们会当着您的面透明地确认超声刀正品探头未开封并核对治疗发数,由崔贤镐院长、李枓瓒院长、金炫秀院长亲自负责从咨询、设计到治疗的全过程。如发现并非正品,我们实行赔偿1亿韩元的制度。</p>
+			</li>
+			<li>
+				<h3>Q9. 有适合与超声刀搭配的提拉或皮肤助推剂项目吗?</h3>
+				<p>A. 如果主要困扰是皮肤深层筋膜层(SMAS)的松弛,可以考虑单独做超声刀。如果同时需要改善真皮层弹力下降或皮肤质地,可根据皮肤状态联合设计热玛吉、Density等射频提拉,或RE2O、Gouri等皮肤助推剂。</p>
+			</li>
+			<li>
+				<h3>Q10. 从狎鸥亭罗德奥站怎么去丽妍K医院?</h3>
+				<p>A. 从狎鸥亭罗德奥站6号出口步行约5分钟,地址为首尔特别市江南区彦州路172街64号(地下1层、3层、4层)。医院实行预约制,等候时间不长,可通过电话(+82-2-558-5581)咨询。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">做超声刀,关键不在于“打得多”,而在于是否把能量准确传递到您的脸上真正需要的地方。</p>
+		<p class="pz-invite">如果您在寻找的不是千篇一律的活动套餐,而是符合自己面部结构的提拉方案,欢迎到狎鸥亭罗德奥站附近的丽妍K医院进行一对一咨询。自2009年开业以来,从咨询、治疗到术后护理均由主治医生亲自负责。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街64号<br>地下1层、3层、4层(狎鸥亭罗德奥站6号出口步行约5分钟)</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:025585581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>交通指南</dt>
+				<dd><a href="/zh/location/">查看交通指南</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文仅供一般性信息参考,治疗效果与结果因人而异。是否接受治疗,请与可进行准确诊断的医护人员咨询后决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "狎鸥亭超声刀哪家好?比起发数,更重要的是“超声设计”标准(丽妍K医院)",
+   "description": "整理了在狎鸥亭选择超声刀(Ulthera)医院的标准:实时超声确认、1.5·3.0·4.5mm探头深度分配、颊部凹陷顾虑、正品确认、发数与麻醉、咨询前检查清单,由丽妍K医院为您介绍。",
+   "datePublished": "2026-12-21T00:00:00+09:00",
+   "dateModified": "2026-12-21T00:00:00+09:00",
+   "inLanguage": "zh-Hans",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/apgujeong-ulthera-clinic-ultrasound-design/",
+   "about": [
+    "超声刀",
+    "Ultherapy PRIME",
+    "狎鸥亭超声刀",
+    "HIFU提拉"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "超声刀需要打多少发?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "没有固定答案。即使发数相同,所需能量也会因皮肤厚度、脂肪层深度和松弛部位而不同,因此需在咨询时确认面部结构后决定。针对下颌线等局部通常会以300发左右、全脸以600发左右进行咨询,但实际发数和各部位的分配在诊断后可能有所变化。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "做超声刀时,为减轻脸颊凹陷的顾虑,应确认哪些方面?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "比起总发数,更重要的是各部位探头(1.5mm·3.0mm·4.5mm)的深度分配和能量强度的调节。在狎鸥亭罗德奥站附近的丽妍K医院,治疗前会通过实时超声影像确认每个人的皮肤厚度和脂肪层,区分需要保留的侧脸颊、颧骨下方等饱满部位与需要整理的下颌线、双下巴部位,进行一对一定制设计。效果因人而异,无法保证。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "1.5mm·3.0mm·4.5mm探头有什么不同?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "数字代表超声能量到达的皮肤深度。一般来说,1.5mm用于相对较浅的真皮层,3.0mm用于中等深度,4.5mm用于针对筋膜层(SMAS)一侧较深的松弛。哪个部位使用哪种探头、打多少发,由医生根据皮肤厚度和松弛程度决定。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀哪家好,该怎么选?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "比起设备名称或发数活动,我们建议先确认由谁诊断、由谁操作。标准包括:治疗前是否通过超声直接确认皮肤厚度、是否说明各部位探头与发数、是否当着您的面开封正品探头并确认发数、咨询到治疗是否由同一位医生负责。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀疼吗?如何麻醉?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "疼痛感个体差异很大。发数较少时,可在涂抹麻醉膏并与医生沟通的同时调节强度进行;发数较多或对疼痛敏感时,可考虑睡眠麻醉。丽妍K医院建议300发以下使用麻醉膏,400发以上使用睡眠麻醉。由于睡眠麻醉需要预约手术室并确认用药,当天难以进行,预约时请提前告知。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀和热玛吉有什么不同?可以一起做吗?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "超声刀利用高强度聚焦超声,将能量传递到包括筋膜层在内的深层;热玛吉利用射频使真皮层升温,改善弹力和皮肤质地。如果松弛与弹力下降同时存在,我们会考虑联合“超热联合”(超声刀+热玛吉),同时处理内外两层,是否需要将在诊断后告知。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀多久做一次?效果能维持多久?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "因个人皮肤状态而异,我们一般建议以一年为单位进行管理。效果的程度和维持时间取决于年龄、松弛程度、生活习惯和治疗设计,无法期待对所有人都相同。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "丽妍K医院的超声刀可以确认正品探头和准确发数吗?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。治疗前,我们会当着您的面透明地确认超声刀正品探头未开封并核对治疗发数,由崔贤镐院长、李枓瓒院长、金炫秀院长亲自负责从咨询、设计到治疗的全过程。如发现并非正品,我们实行赔偿1亿韩元的制度。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "有适合与超声刀搭配的提拉或皮肤助推剂项目吗?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "如果主要困扰是皮肤深层筋膜层(SMAS)的松弛,可以考虑单独做超声刀。如果同时需要改善真皮层弹力下降或皮肤质地,可根据皮肤状态联合设计热玛吉、Density等射频提拉,或RE2O、Gouri等皮肤助推剂。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "从狎鸥亭罗德奥站怎么去丽妍K医院?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "从狎鸥亭罗德奥站6号出口步行约5分钟,地址为首尔特别市江南区彦州路172街64号(地下1层、3层、4层)。医院实行预约制,等候时间不长,可通过电话(+82-2-558-5581)咨询。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "复制号码"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "已选择";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "已复制"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
