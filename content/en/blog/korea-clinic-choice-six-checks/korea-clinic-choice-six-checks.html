@@ -1,0 +1,434 @@
+---js
+const permalink = "/en/blog/korea-clinic-choice-six-checks/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "How to Choose a Dermatology Clinic in Korea: 6 Checks and FAQ";
+const description = "Six things to check when choosing a dermatology clinic in Apgujeong (track record, who treats you, doctor consultation, genuine products, communication, aftercare abroad) plus 12 common questions.";
+const date = "2026-12-23";
+const alternates = [
+	{ lang: "ko", url: "/blog/korea-clinic-choice-six-checks/" },
+	{ lang: "en", url: "/en/blog/korea-clinic-choice-six-checks/" },
+	{ lang: "x-default", url: "/blog/korea-clinic-choice-six-checks/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">By Dr. Choi Hyunho, Reyeonk Clinic</p>
+	<p class="pz-hook">You want treatment in Korea, but which clinic should you choose?</p>
+	<p class="pz-lead">There are hundreds of clinics and no obvious way to compare them. Before you compare price lists, here are six things you can check at any clinic, and answers to 12 questions we hear before treatment. This is not a push to choose us; wherever you go, these are worth asking.</p>
+
+	<div class="pz-summary">
+		<strong>Key points</strong>
+		<ul>
+			<li>Compare clinics on <b>track record at one location, who treats you, whether the doctor consults you, genuine products, communication during treatment, and contact after you go home</b>.</li>
+			<li>For devices such as Thermage FLX and Ultherapy, ask to see the tip package opened and the shot count in front of you before treatment.</li>
+			<li>Results, duration, number of sessions and side effects vary by treatment and by person, so decide after a direct consultation with a doctor.</li>
+			<li>If you are coming from abroad, confirm language support from booking through aftercare.</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. How long has the clinic practiced in one place?</h2>
+		<div class="pz-text">
+			<p>Clinics that change their name or location often can lose track of your past records. A long record at one address also means there is somewhere to go if something comes up after treatment.</p>
+			<p>Reyeonk Clinic has practiced in Apgujeong Rodeo since opening in 2009.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. Do you know who will treat you?</h2>
+		<div class="pz-text">
+			<p>When booking, ask whether you can know the doctor in advance and whether that doctor keeps working at the clinic. Treatment rarely ends after one visit, so results build best when the person who knows where and how much was treated last time continues with you.</p>
+			<p>At Reyeonk the doctors are on site, and you can choose the doctor when you book. The tip quantity and settings used on the day are recorded as the reference for next time.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. Does the doctor consult you directly?</h2>
+		<div class="pz-text">
+			<p>At some clinics a coordinator runs the consultation and the doctor only performs the treatment, so what you discussed may not reach the treatment room.</p>
+			<p>Reyeonk follows this order: <b>photos, doctor consultation, coordinator consultation, treatment by the doctor</b>. The first person to examine your face is the doctor, and the same doctor treats you. The coordinator step is for organizing schedule and cost.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. Can you see that the products are genuine?</h2>
+		<div class="pz-text">
+			<p>For devices such as Thermage FLX and Ultherapy, whether the consumable tip is genuine and whether the shot count matches what you were told can affect the result. Ask to see the tip package opened in front of you before treatment. The authentication mark and remaining shots appear on the device screen.</p>
+			<p>For botulinum toxin, check that the vial is opened in front of you. A clinic that is reluctant to show you is a reason to think twice.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. Can you communicate during treatment?</h2>
+		<div class="pz-text">
+			<p>Some clinics have an interpreter only at the consultation and not in the treatment room. During lifting or injection treatments, being able to say "it hurts here" or "that is enough" can change the outcome, so ask up to which step the interpreter stays with you.</p>
+			<p>At Reyeonk an interpreter stays beside you from consultation through treatment to wrap-up. Because this is a professional interpreter, a fee may apply.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>6. Who can you contact after you return home?</h2>
+		<div class="pz-text">
+			<p>This is the item most often missed. Right after treatment it is hard to tell whether swelling is normal, and most questions come up after you are back home. Check that there is a channel where you can send photos and ask. Reyeonk stays in touch via LINE, WeChat and WhatsApp after you return.</p>
+			<p>Research on medical tourism also notes that short- and long-term follow-up can be difficult and that managing complications can become a problem. Confirm the aftercare contact system before treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions before treatment</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Which dermatology clinic in Apgujeong is good? Can I trust recommendations and reviews?</h3>
+				<p>Reviews are personal experiences that do not guarantee the same result, and promotional posts can be mixed in, so it is hard to choose a clinic from reviews alone. Instead, check the six points in this article at any clinic you consider. Reyeonk Clinic has practiced in Apgujeong Rodeo since opening in 2009.</p>
+			</li>
+			<li>
+				<h3>Is it a factory-style clinic? Do they push unnecessary treatments?</h3>
+				<p>How consultations are run shows how a clinic treats patients. At Reyeonk, photos are taken, then the doctor consults you directly and the same doctor performs the treatment. The coordinator step only organizes schedule and cost; the treatment plan is decided in the doctor's consultation. At any clinic, ask for the reason and alternatives for each recommended treatment, and you do not have to decide on the same day.</p>
+			</li>
+			<li>
+				<h3>When do results appear, how long do they last, and how many sessions do I need?</h3>
+				<p>It depends on the treatment, your skin and the area, and results vary by individual. For example, Thermage results are often felt best around 1 to 1.5 months after treatment and usually last about 9 to 12 months. Ultherapy and Thermage are often planned on a yearly cycle depending on your skin, and for the Sunsak fat-dissolving injection we recommend 3 sessions at 4 to 6 week intervals. The exact number and interval are decided after consultation.</p>
+			</li>
+			<li>
+				<h3>Are there side effects or a risk of hollow cheeks? Who should not get treated?</h3>
+				<p>Depending on the treatment, swelling, bruising, pain and redness can occur, and rarely infection or burns. The risk of hollow cheeks depends on energy level, number of shots, treatment area and your own facial fat, so these are adjusted after consultation. Treatment may be limited if you are pregnant or breastfeeding, have inflammation in the treatment area, are allergic to the substances used, or take medication that affects blood clotting. Please tell your doctor your medical history and medications.</p>
+			</li>
+			<li>
+				<h3>Can I check the tip and shot count are genuine in front of me?</h3>
+				<p>For Thermage FLX, Ultherapy and similar devices, ask to see the tip package opened in front of you before treatment. The authentication mark and remaining shots appear on the device screen. For botulinum toxin, check that the vial is opened in front of you. Reyeonk Clinic operates a guarantee that pays KRW 100 million compensation if a product is not genuine.</p>
+			</li>
+			<li>
+				<h3>Can I come for a consultation only? Is there a consultation fee?</h3>
+				<p>Yes, you can come for a consultation only, and there is no separate consultation fee. Whether to proceed with treatment is your decision after the consultation.</p>
+			</li>
+			<li>
+				<h3>Is same-day treatment possible? Are Saturday or evening appointments available?</h3>
+				<p>We work by appointment to keep waiting time short. Same-day treatment depends on the schedule and the treatment type, and sleep anesthesia is difficult on the same day because it needs an operating room reservation and a check of your medications. Hours are Mon, Tue, Thu 10:00 to 20:00, Fri 10:00 to 19:00 and Sat 10:00 to 15:00; closed Wed, Sun and public holidays.</p>
+			</li>
+			<li>
+				<h3>Can I have a consultation in English or Japanese?</h3>
+				<p>Yes. We have Chinese-, Japanese- and English-speaking coordinators. An interpreter stays beside you from consultation through treatment to wrap-up, and because it is a professional interpreter, a fee may apply.</p>
+			</li>
+			<li>
+				<h3>How do I book from overseas?</h3>
+				<p>Contact us via LINE, WhatsApp, WeChat (chinareyeonk), KakaoTalk or phone (+82 2-558-5581). Tell us the treatment you want and your visit dates, and we will arrange a schedule after consultation. Reyeonk Clinic is a registered medical institution for attracting foreign patients (registration no. M-2022-01-08-6785).</p>
+			</li>
+			<li>
+				<h3>Do foreigners pay the same price as Koreans?</h3>
+				<p>Yes, the price is the same. Prices depend on the treatment, number of shots and package, so please confirm exact amounts through our consultation channels or by phone.</p>
+			</li>
+			<li>
+				<h3>Can I fly after treatment?</h3>
+				<p>It is often not a major problem, but it depends on the treatment. Swelling or bruising may occur, so plan your return flight with some margin and tell us your departure date at the consultation.</p>
+			</li>
+			<li>
+				<h3>What if a problem occurs after I return home?</h3>
+				<p>Reyeonk stays in contact via LINE, WeChat and WhatsApp after you go home, so you can send photos and ask. At any clinic, confirm before treatment that there is a contact channel for after you leave.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>References</h2>
+		<ul class="pz-list">
+			<li><p>Alkaelani MT, et al. Complications of Medical Tourism in Aesthetic Surgery: A Systematic Review. <i>Ann Plast Surg</i>. 2023;91(6):668-673. <a href="https://pubmed.ncbi.nlm.nih.gov/37962261/" target="_blank" rel="noopener">PubMed</a></p></li>
+			<li><p>Systematic review of complications of medical tourism for facial rejuvenation. <i>Aesthetic Plast Surg</i>. 2020;44(3):1058-1065. <a href="https://pubmed.ncbi.nlm.nih.gov/32040602/" target="_blank" rel="noopener">PubMed</a></p></li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">Whichever clinic you choose, ask before treatment.</p>
+		<p class="pz-invite">All six points can be checked with a few questions before you book. If you would like a consultation in Apgujeong, come and talk with the doctor in person at Reyeonk Clinic.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Registration</dt>
+				<dd>Registered medical institution for attracting foreign patients: M-2022-01-08-6785</dd>
+				<dt>Directions</dt>
+				<dd>About a 5-minute walk from Exit 6 of Apgujeong Rodeo Station<br><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* This article is provided for general information. Treatment results vary from person to person. Please decide on diagnosis and treatment through a consultation with a medical professional.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "How to Choose a Dermatology Clinic in Korea: 6 Checks and FAQ",
+   "description": "Six things to check when choosing a dermatology clinic in Apgujeong (track record, who treats you, doctor consultation, genuine products, communication, aftercare abroad) plus 12 common questions.",
+   "datePublished": "2026-12-23T00:00:00+09:00",
+   "dateModified": "2026-12-23T00:00:00+09:00",
+   "inLanguage": "en",
+   "image": "https://reyeonk2.com/img/og/korea-clinic-choice-six-checks.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/korea-clinic-choice-six-checks/",
+   "about": [
+    "Apgujeong dermatology",
+    "Korea dermatology",
+    "choosing a clinic",
+    "medical tourism Korea"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Choi Hyunho",
+    "jobTitle": "Director",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "Reyeonk Clinic",
+     "url": "https://reyeonk.co.kr"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which dermatology clinic in Apgujeong is good? Can I trust recommendations and reviews?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reviews are personal experiences that do not guarantee the same result, and promotional posts can be mixed in, so it is hard to choose a clinic from reviews alone. Instead, check the six points in this article at any clinic you consider. Reyeonk Clinic has practiced in Apgujeong Rodeo since opening in 2009."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it a factory-style clinic? Do they push unnecessary treatments?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How consultations are run shows how a clinic treats patients. At Reyeonk, photos are taken, then the doctor consults you directly and the same doctor performs the treatment. The coordinator step only organizes schedule and cost; the treatment plan is decided in the doctor's consultation. At any clinic, ask for the reason and alternatives for each recommended treatment, and you do not have to decide on the same day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do results appear, how long do they last, and how many sessions do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the treatment, your skin and the area, and results vary by individual. For example, Thermage results are often felt best around 1 to 1.5 months after treatment and usually last about 9 to 12 months. Ultherapy and Thermage are often planned on a yearly cycle depending on your skin, and for the Sunsak fat-dissolving injection we recommend 3 sessions at 4 to 6 week intervals. The exact number and interval are decided after consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are there side effects or a risk of hollow cheeks? Who should not get treated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depending on the treatment, swelling, bruising, pain and redness can occur, and rarely infection or burns. The risk of hollow cheeks depends on energy level, number of shots, treatment area and your own facial fat, so these are adjusted after consultation. Treatment may be limited if you are pregnant or breastfeeding, have inflammation in the treatment area, are allergic to the substances used, or take medication that affects blood clotting. Please tell your doctor your medical history and medications."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I check the tip and shot count are genuine in front of me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For Thermage FLX, Ultherapy and similar devices, ask to see the tip package opened in front of you before treatment. The authentication mark and remaining shots appear on the device screen. For botulinum toxin, check that the vial is opened in front of you. Reyeonk Clinic operates a guarantee that pays KRW 100 million compensation if a product is not genuine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I come for a consultation only? Is there a consultation fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can come for a consultation only, and there is no separate consultation fee. Whether to proceed with treatment is your decision after the consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is same-day treatment possible? Are Saturday or evening appointments available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We work by appointment to keep waiting time short. Same-day treatment depends on the schedule and the treatment type, and sleep anesthesia is difficult on the same day because it needs an operating room reservation and a check of your medications. Hours are Mon, Tue, Thu 10:00 to 20:00, Fri 10:00 to 19:00 and Sat 10:00 to 15:00; closed Wed, Sun and public holidays."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have a consultation in English or Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We have Chinese-, Japanese- and English-speaking coordinators. An interpreter stays beside you from consultation through treatment to wrap-up, and because it is a professional interpreter, a fee may apply."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I book from overseas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Contact us via LINE, WhatsApp, WeChat (chinareyeonk), KakaoTalk or phone (+82 2-558-5581). Tell us the treatment you want and your visit dates, and we will arrange a schedule after consultation. Reyeonk Clinic is a registered medical institution for attracting foreign patients (registration no. M-2022-01-08-6785)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do foreigners pay the same price as Koreans?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, the price is the same. Prices depend on the treatment, number of shots and package, so please confirm exact amounts through our consultation channels or by phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I fly after treatment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is often not a major problem, but it depends on the treatment. Swelling or bruising may occur, so plan your return flight with some margin and tell us your departure date at the consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if a problem occurs after I return home?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk stays in contact via LINE, WeChat and WhatsApp after you go home, so you can send photos and ask. At any clinic, confirm before treatment that there is a contact channel for after you leave."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
