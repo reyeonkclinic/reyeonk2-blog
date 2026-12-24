@@ -1,0 +1,452 @@
+---js
+const permalink = "/en/blog/pore-type-treatment-choice/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Pore Types and How to Choose a Treatment: Enlarged Pores and Skin Texture (Apgujeong, Seoul)";
+const description = "Oily-type, sagging-type or combined pores and skin texture? How to match treatments to your pore type, what to ask about pain and recovery, and habits that stop pores from improving. Reyeonk Clinic, Apgujeong.";
+const date = "2026-12-24";
+const alternates = [
+	{ lang: "ko", url: "/blog/pore-type-treatment-choice/" },
+	{ lang: "en", url: "/en/blog/pore-type-treatment-choice/" },
+	{ lang: "ja", url: "/ja/blog/pore-type-treatment-choice/" },
+	{ lang: "zh-Hans", url: "/zh/blog/pore-type-treatment-choice/" },
+	{ lang: "x-default", url: "/blog/pore-type-treatment-choice/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">By Dr. Choi Hyunho, Reyeonk Clinic</p>
+	<p class="pz-hook">Pores all look enlarged, so why are the recommended treatments different?</p>
+	<p class="pz-lead">Even with the same pore concern, the treatment changes when the cause is different. Here is how to find which pore type you are closest to, and how treatments, schedule and pain tolerance fit each type.</p>
+
+	<div class="pz-summary">
+		<strong>Key points</strong>
+		<ul>
+			<li>Pore concerns can be sorted into <b>oily-type, sagging-type and combined (scar and skin texture) type</b>, which makes choosing a treatment easier.</li>
+			<li>For the oily type, managing buildup and squeezing habits comes first. For the sagging type, treatments that support dermal regeneration are considered.</li>
+			<li>If scars, redness or fine lines are also present, a treatment whose tips can be matched to each concern, such as Potenza, is often considered.</li>
+			<li>December offer: 1000 Tenza (Potenza 1,000 shots + skin botox) for KRW 390,000, VAT not included.</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Which pore type are you closest to?</h2>
+		<div class="pz-text">
+			<p>This is a general grouping. Actual diagnosis is made by looking at your skin thickness and pore shape in person, and many people have more than one type.</p>
+		</div>
+		<ul class="pz-list">
+			<li>
+				<h3>A. Oily type: pores that look wider from buildup</h3>
+				<p>Sebum and debris build up in the opening of the pore and make it look wider. If you squeeze pores by hand, the tissue around them can be damaged and the pores can look larger.</p>
+			</li>
+			<li>
+				<h3>B. Sagging type: pores that droop as elasticity drops</h3>
+				<p>After around age 25, collagen and elastin in the dermis decrease and the elasticity that supports pores weakens.</p>
+			</li>
+			<li>
+				<h3>C. Combined type: scars, redness, fine lines and rough texture together</h3>
+				<p>Pores come with acne scars, redness, fine lines or rough skin texture at the same time.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Treatment combinations considered for each type</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>Type</th><th>What to do first</th><th>Treatments considered</th></tr></thead>
+				<tbody>
+					<tr><td>A. Oily type</td><td>Manage debris with peels such as Aquapeel; do not squeeze by hand</td><td>Treatments added if needed after checking sebum and elasticity</td></tr>
+					<tr><td>B. Sagging type</td><td>Sun protection and sebum care</td><td>Virtue RF (thin skin with reduced elasticity); Super Fraxel MCL31 (faster collagen response, if you can accept the recovery)</td></tr>
+					<tr><td>C. Combined type</td><td>Skin assessment before treatment</td><td>Potenza (tips matched to pores, scars, redness and texture); pumping tip combined with skin botox or Juvelook</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">These combinations are a general direction. The actual choice is made after diagnosis.</p>
+		<p style="margin: 20px 0 0"><a href="/en/blog/potenza-pore-guide/" style="display: block; padding: 22px 24px; background: var(--pz-accent); color: #fff; text-decoration: none; font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.15rem, 4vw, 1.5rem); line-height: 1.4;">Recommended Treatments in Apgujeong →<span style="display: block; margin-top: 6px; font-family: var(--pz-body); font-weight: 400; font-size: 0.95rem; opacity: 0.9;">Potenza for enlarged pores: shots, recovery and how to compare clinics</span></a></p>
+		<p class="pz-note">For Potenza-related details, see the guide above, or ask us at a consultation.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>How to choose when schedule and pain are the worry</h2>
+		<ul class="pz-list">
+			<li><p><b>Pain and downtime worry you most</b> → PicoSure Focus can be considered, with little heat, scabbing or bleeding and a return to daily life right away. Its satisfaction for pore reduction is lower than other pore lasers, and many people report cleaner-looking skin.</p></li>
+			<li><p><b>You want fewer sessions</b> → Super Fraxel MCL31 can give satisfaction in fewer sessions, but redness and scabbing can last more than a week, so avoid it before important events.</p></li>
+			<li><p><b>You want a balance of results and daily life</b> → Microneedle radiofrequency (Potenza, Virtue RF) may leave redness right after treatment, with individual differences depending on area and energy settings.</p></li>
+			<li><p><b>Fine lines around the eyes and under-eye elasticity</b> → ask about Virtue Eye.</p></li>
+		</ul>
+		<div class="pz-text">
+			<p>For patients worried about pain, Reyeonk Clinic uses ultrasound-assisted local anesthesia instead of sleep anesthesia, which involves fasting and added risk. The anesthetic is delivered deep into the skin where the laser reaches.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Habits and causes behind pores that do not improve</h2>
+		<ul class="pz-list">
+			<li><p>Squeezing sebum by hand continues</p></li>
+			<li><p>Sun protection and sebum care are neglected</p></li>
+			<li><p>The treatment does not match the cause of the enlarged pores</p></li>
+			<li><p>Not enough sessions (we generally recommend 3 or more regular sessions)</p></li>
+			<li><p>Energy was set too low to avoid side effects, leaving results weak (setting it wrongly, on the other hand, risks burns, so the doctor's experience matters)</p></li>
+		</ul>
+		<p class="pz-note">How long results last varies with skin condition, sebum production, sun exposure and lifestyle, so we cannot give a fixed duration.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>December offer: 1000 Tenza</h2>
+		<div class="pz-text">
+			<p>This is the combination many people with both pore and skin texture concerns ask about. Potenza is a microneedle radiofrequency treatment in which tips are chosen to suit pores, acne scars, skin texture, fine lines and redness.</p>
+		</div>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>December offer</th><th>Contents</th><th>Price</th></tr></thead>
+				<tbody>
+					<tr><td>1000 Tenza (1000텐자)</td><td>Potenza 1,000 shots + skin botox</td><td>KRW 390,000 (VAT not included)</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">The offer price may change over time, and the contents can vary with your skin. For details, check the <a href="https://reyeonk.co.kr/event/1000tenza" target="_blank" rel="noopener">1000 Tenza event page</a> (Korean), or contact us via LINE or WhatsApp. There is no consultation fee, and you are welcome to come for a consultation only.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>What matters most is who diagnoses and treats you</h2>
+		<div class="pz-text">
+			<p>Skin thickness, pore shape and sebum production differ from person to person, so treatment choice and energy settings should be based on an accurate diagnosis. Reyeonk Clinic works with a one-to-one doctor system, where your doctor handles consultation, treatment and wrap-up personally.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Why are the recommended treatments different when pore size looks the same?</h3>
+				<p>The reason pores look enlarged can be sebum, wrong squeezing or loss of elasticity, and skin thickness, pore shape, schedule and pain tolerance also differ. That is why treatment is chosen after diagnosis.</p>
+			</li>
+			<li>
+				<h3>Do pores that look wider from sebum need a treatment?</h3>
+				<p>Pores that look wider from sebum and debris often improve with steady care such as peels. Whether care is enough or elasticity loss is also involved is judged after diagnosis.</p>
+			</li>
+			<li>
+				<h3>Can sagging pores shrink again?</h3>
+				<p>Treatments that support dermal regeneration can be expected to help sagging pores, but the degree and speed vary by person and not every pore disappears completely.</p>
+			</li>
+			<li>
+				<h3>Can skin texture improve with a pore treatment too?</h3>
+				<p>Microneedle radiofrequency (Potenza, Virtue RF) is used for pores together with skin texture, scars and fine lines. How much it improves depends on your skin and the number of sessions, and varies by individual.</p>
+			</li>
+			<li>
+				<h3>How many sessions do I need and how long does it last?</h3>
+				<p>We generally recommend 3 or more regular sessions. Duration depends on skin condition, sebum production, sun exposure and lifestyle, so we cannot give a fixed period.</p>
+			</li>
+			<li>
+				<h3>I am worried about pain. What anesthesia is used?</h3>
+				<p>RF microneedle lasers and invasive fractional lasers may still hurt with numbing cream alone, so Reyeonk Clinic uses ultrasound-assisted local anesthesia instead of sleep anesthesia. If you are very sensitive to pain, PicoSure Focus can be considered.</p>
+			</li>
+			<li>
+				<h3>How long is recovery?</h3>
+				<p>PicoSure Focus has little heat or scabbing, so you can return to daily life right away. Super Fraxel MCL31 can leave redness and scabbing for more than a week. Potenza and Virtue RF may leave redness right after treatment, with individual differences.</p>
+			</li>
+			<li>
+				<h3>What is the December offer price?</h3>
+				<p>In December, 1000 Tenza (Potenza 1,000 shots + skin botox) is KRW 390,000 (VAT not included). The price may change over time, and other treatments are quoted at consultation depending on scope and contents. There is no consultation fee.</p>
+			</li>
+			<li>
+				<h3>Can I have a consultation if I am coming from Gangnam or Cheongdam?</h3>
+				<p>Yes. We are about a 5-minute walk from Exit 6 of Apgujeong Rodeo Station, and many patients come from Gangnam and Cheongdam. You can contact us via LINE or WhatsApp before your visit.</p>
+			</li>
+			<li>
+				<h3>How do I choose a clinic for pore treatment in Apgujeong?</h3>
+				<p>The doctor who diagnoses and treats you matters more than the device name. Check whether the same doctor handles consultation, treatment and aftercare. Reyeonk Clinic works with a one-to-one doctor system.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Reyeonk Clinic medical team: backgrounds</h2>
+		<div class="pz-text">
+			<p>Our doctors proceed only after a personal consultation. Their backgrounds are as follows.</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li><h3>Dr. Choi Hyunho, Director</h3><p>Former Director, Mayfure Clinic (메이퓨어의원) · Former Director, Tones Clinic (톤즈의원)</p><p>Regular member, Korean Society for Laser, Dermatology and Trichology (대한레이저피부모발학회) · Regular member, Korean Society for Aesthetic Plastic and Laser Medicine (대한미용성형레이저의학회) · Regular member, Korean Society for Obesity and Aesthetics (대한비만미용학회) · Associate member, Korean Filler Society (대한필러학회)</p></li>
+			<li><h3>Dr. Lee Doochan, Representative Director</h3><p>Former Director, Mayfure Clinic (메이퓨어의원) · Former Director, Jaylin Clinic (제이린의원) · Former Director, Mimisum Clinic (미미썸의원)</p><p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training, Advanced Course completed · Atiere Key-doctor</p><p>Regular member, Korean Society for Laser, Dermatology and Trichology (대한레이저피부모발학회) · Regular member, Korean Society for Aesthetic Plastic and Laser Medicine (대한미용성형레이저의학회) · Regular member, Korean Society for Obesity and Aesthetics (대한비만미용학회) · Regular member, Korean Filler Society (대한필러학회)</p></li>
+			<li><h3>Dr. Kim Hyunsu, Representative Director</h3><p>Academic Director, Korean Academy of Cosmetic Surgery (KACS) (대한미용외과학회) · Developer and patent holder of the Sunsak injection (순삭주사)</p><p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p></li>
+		</ul>
+		<p class="pz-note">Full backgrounds are on the <a href="/en/doctors/">doctors page</a>.</p>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">Start by finding out which type your pores and skin texture are.</p>
+		<p class="pz-invite">If enlarged pores or rough skin texture bother you, come and talk with a doctor at Reyeonk Clinic. A consultation only is welcome.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd>About a 5-minute walk from Exit 6 of Apgujeong Rodeo Station<br><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* This article is provided for general information. Treatment results vary from person to person. Please decide on diagnosis and treatment through a consultation with a medical professional.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Pore Types and How to Choose a Treatment: Enlarged Pores and Skin Texture (Apgujeong, Seoul)",
+   "description": "Oily-type, sagging-type or combined pores and skin texture? How to match treatments to your pore type, what to ask about pain and recovery, and habits that stop pores from improving. Reyeonk Clinic, Apgujeong.",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "en",
+   "image": "https://reyeonk2.com/img/og/pore-type-treatment-choice.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/pore-type-treatment-choice/",
+   "about": [
+    "enlarged pores",
+    "skin texture",
+    "pore treatment",
+    "Apgujeong dermatology"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Choi Hyunho",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "Reyeonk Clinic",
+     "url": "https://reyeonk.co.kr"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why are the recommended treatments different when pore size looks the same?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The reason pores look enlarged can be sebum, wrong squeezing or loss of elasticity, and skin thickness, pore shape, schedule and pain tolerance also differ. That is why treatment is chosen after diagnosis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do pores that look wider from sebum need a treatment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pores that look wider from sebum and debris often improve with steady care such as peels. Whether care is enough or elasticity loss is also involved is judged after diagnosis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can sagging pores shrink again?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Treatments that support dermal regeneration can be expected to help sagging pores, but the degree and speed vary by person and not every pore disappears completely."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can skin texture improve with a pore treatment too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microneedle radiofrequency (Potenza, Virtue RF) is used for pores together with skin texture, scars and fine lines. How much it improves depends on your skin and the number of sessions, and varies by individual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many sessions do I need and how long does it last?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We generally recommend 3 or more regular sessions. Duration depends on skin condition, sebum production, sun exposure and lifestyle, so we cannot give a fixed period."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I am worried about pain. What anesthesia is used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "RF microneedle lasers and invasive fractional lasers may still hurt with numbing cream alone, so Reyeonk Clinic uses ultrasound-assisted local anesthesia instead of sleep anesthesia. If you are very sensitive to pain, PicoSure Focus can be considered."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long is recovery?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PicoSure Focus has little heat or scabbing, so you can return to daily life right away. Super Fraxel MCL31 can leave redness and scabbing for more than a week. Potenza and Virtue RF may leave redness right after treatment, with individual differences."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the December offer price?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In December, 1000 Tenza (Potenza 1,000 shots + skin botox) is KRW 390,000 (VAT not included). The price may change over time, and other treatments are quoted at consultation depending on scope and contents. There is no consultation fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have a consultation if I am coming from Gangnam or Cheongdam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We are about a 5-minute walk from Exit 6 of Apgujeong Rodeo Station, and many patients come from Gangnam and Cheongdam. You can contact us via LINE or WhatsApp before your visit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I choose a clinic for pore treatment in Apgujeong?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The doctor who diagnoses and treats you matters more than the device name. Check whether the same doctor handles consultation, treatment and aftercare. Reyeonk Clinic works with a one-to-one doctor system."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

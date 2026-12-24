@@ -1,0 +1,452 @@
+---js
+const permalink = "/ja/blog/pore-type-treatment-choice/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "毛穴タイプ別の施術の選び方、毛穴の開きと肌質改善（狎鴎亭）";
+const description = "皮脂型、たるみ型、傷跡・肌質の複合型。毛穴タイプ別に合う施術の組み合わせ、痛みと回復の目安、毛穴が改善しにくい習慣をまとめました。狎鴎亭 Reyeonk Clinic。";
+const date = "2026-12-24";
+const alternates = [
+	{ lang: "ko", url: "/blog/pore-type-treatment-choice/" },
+	{ lang: "en", url: "/en/blog/pore-type-treatment-choice/" },
+	{ lang: "ja", url: "/ja/blog/pore-type-treatment-choice/" },
+	{ lang: "zh-Hans", url: "/zh/blog/pore-type-treatment-choice/" },
+	{ lang: "x-default", url: "/blog/pore-type-treatment-choice/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif JP", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans JP", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	line-break: strict; overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">執筆・チェ・ヒョンホ院長（Reyeonk Clinic）</p>
+	<p class="pz-hook">毛穴はどれも開いて見えるのに、なぜおすすめの施術は違うのでしょうか？</p>
+	<p class="pz-lead">同じ毛穴の悩みでも、原因が違えば選ぶ施術も変わります。ご自身の毛穴がどのタイプに近いかを確認し、タイプ別の施術の組み合わせ、スケジュール、痛みの目安をまとめました。</p>
+
+	<div class="pz-summary">
+		<strong>ポイント</strong>
+		<ul>
+			<li>毛穴の悩みは<b>皮脂型、たるみ型、傷跡・肌質の複合型</b>に分けて考えると施術を選びやすくなります。</li>
+			<li>皮脂型は汚れの管理と絞る習慣の見直しが基本で、弾力が落ちたたるみ型は真皮の再生を促す施術を検討します。</li>
+			<li>傷跡、赤み、小じわも一緒にある場合は、ポテンツァのように悩みに合わせてチップを選べる施術が検討されます。</li>
+			<li>12月のイベント：1000텐자（ポテンツァ1000ショット＋スキンボトックス）39万ウォン（VAT別）。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>あなたの毛穴はどのタイプに近いですか？</h2>
+		<div class="pz-text">
+			<p>一般的な分け方です。実際の診断は皮膚の厚さと毛穴の形を直接見て行い、複数のタイプが重なっている方も多くいらっしゃいます。</p>
+		</div>
+		<ul class="pz-list">
+			<li>
+				<h3>A. 皮脂型：汚れがたまって広がって見える毛穴</h3>
+				<p>皮脂の通り道に皮脂と老廃物がたまると、毛穴が広がって見えます。手で絞る習慣があると毛穴周りの組織が傷つき、さらに大きく見えることがあります。</p>
+			</li>
+			<li>
+				<h3>B. たるみ型：弾力が落ちて伸びた毛穴</h3>
+				<p>25歳前後から真皮のコラーゲンとエラスチンが減り、毛穴を支える弾力が低下した状態です。</p>
+			</li>
+			<li>
+				<h3>C. 複合型：傷跡・赤み・小じわ・肌のざらつきが一緒にある</h3>
+				<p>毛穴に加えて、ニキビ跡、赤み、小じわ、ざらついた肌質が同時にある場合です。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>タイプ別に検討する施術の組み合わせ</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>タイプ</th><th>まず行うケア</th><th>検討する施術</th></tr></thead>
+				<tbody>
+					<tr><td>A. 皮脂型</td><td>アクアピールなどのピーリングで老廃物を管理、手で絞らない</td><td>皮脂と弾力の状態を見て、必要に応じて施術を併用</td></tr>
+					<tr><td>B. たるみ型</td><td>紫外線対策と皮脂ケア</td><td>バーチューRF（皮膚が薄く弾力が落ちている場合）、スーパーフラクセル MCL31（早くコラーゲン生成を促したく、回復期間を受け入れられる場合）</td></tr>
+					<tr><td>C. 複合型</td><td>施術前の肌状態の診断</td><td>ポテンツァ（毛穴・傷跡・赤み・肌質に合わせたチップ選択）、ポンピングチップ＋スキンボトックスやジュベルックの併用</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">上記は一般的な方向性で、実際の選択は診断のうえで決めます。</p>
+		<p style="margin: 20px 0 0"><a href="/ja/blog/potenza-pore-guide/" style="display: block; padding: 22px 24px; background: var(--pz-accent); color: #fff; text-decoration: none; font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.15rem, 4vw, 1.5rem); line-height: 1.4;">狎鴎亭の皮膚科おすすめ施術 →<span style="display: block; margin-top: 6px; font-family: var(--pz-body); font-weight: 400; font-size: 0.95rem; opacity: 0.9;">毛穴の広がりとポテンツァ：ショット数、回復、施術の比較ポイント</span></a></p>
+		<p class="pz-note">ポテンツァについて詳しくは上のガイドをご覧いただくか、カウンセリングでお尋ねください。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>スケジュールと痛みが心配なときの選び方</h2>
+		<ul class="pz-list">
+			<li><p><b>痛みとダウンタイムが一番心配</b> → 熱感、かさぶた、出血がほとんどなく、すぐ日常生活に戻れるPicoSure Focus（ピコシュア フォーカス）を検討できます。ただし毛穴の満足度は他の毛穴レーザーより低めで、肌がきれいになったという反応が多いです。</p></li>
+			<li><p><b>回数を減らしたい</b> → スーパーフラクセル MCL31は少ない回数でも満足度を期待できますが、赤みとかさぶたが1週間以上続くことがあるため、大切な予定の前は避けてください。</p></li>
+			<li><p><b>効果と日常生活のバランスを見たい</b> → マイクロニードル高周波（ポテンツァ、バーチューRF）は施術直後に赤みが出ることがあり、範囲とエネルギー設定によって個人差があります。</p></li>
+			<li><p><b>目元の小じわや目の下の弾力が気になる</b> → バーチューアイについてご相談ください。</p></li>
+		</ul>
+		<div class="pz-text">
+			<p>痛みが心配な方には、Reyeonk Clinicでは絶食などの負担や事故リスクのある睡眠麻酔の代わりに、超音波を用いた局所麻酔を行っています。麻酔成分をレーザーが届く皮膚の深部まで届けます。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>施術を受けても毛穴が改善しにくい習慣と原因</h2>
+		<ul class="pz-list">
+			<li><p>手で皮脂を絞る習慣が続いている</p></li>
+			<li><p>紫外線対策と皮脂ケアをしていない</p></li>
+			<li><p>毛穴が広がった原因と施術が合っていない</p></li>
+			<li><p>施術回数が足りない（通常3回以上の定期的な施術をおすすめしています）</p></li>
+			<li><p>副作用を避けるためにエネルギーを下げすぎて効果が不十分（逆にエネルギー設定を誤るとやけどのリスクがあるため、医師の経験が重要です）</p></li>
+		</ul>
+		<p class="pz-note">効果の持続期間は、肌の状態、皮脂分泌量、紫外線、生活習慣によって異なるため、一定の期間をお約束できません。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>12月のイベント：1000텐자</h2>
+		<div class="pz-text">
+			<p>毛穴と肌質、複数の悩みが一緒にある方からよくご相談いただく構成です。ポテンツァはマイクロニードルと高周波を組み合わせた施術で、毛穴、ニキビ跡、肌質、小じわ、赤みなどに合わせてチップを選びます。</p>
+		</div>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>12月のイベント</th><th>内容</th><th>価格</th></tr></thead>
+				<tbody>
+					<tr><td>1000텐자</td><td>ポテンツァ1000ショット＋スキンボトックス</td><td>39万ウォン（VAT別）</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">イベント価格は時期により変更される場合があり、肌の状態によって内容が変わることがあります。詳しくは<a href="https://reyeonk.co.kr/event/1000tenza" target="_blank" rel="noopener">1000텐자イベントページ</a>（韓国語）をご覧いただくか、LINEまたはWhatsAppでお問い合わせください。相談料はなく、カウンセリングのみでも大丈夫です。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>大切なのは「誰が診断し、施術するか」です</h2>
+		<div class="pz-text">
+			<p>皮膚の厚さ、毛穴の形、皮脂分泌量は人それぞれ違うため、正確な診断に基づく施術選びとエネルギー設定が必要です。Reyeonk Clinicは1対1の担当医制で、カウンセリングから施術、仕上げまで担当医が直接行います。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>よくあるご質問</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>毛穴の大きさは同じなのに、なぜ施術がすすめられる内容が違うのですか？</h3>
+				<p>毛穴が広がって見える原因が皮脂、誤った圧出、弾力低下などで異なり、皮膚の厚さ、毛穴の形、スケジュール、痛みへの敏感さも違うためです。診断のうえで施術を決めます。</p>
+			</li>
+			<li>
+				<h3>皮脂で広がって見える毛穴にも施術は必要ですか？</h3>
+				<p>皮脂や老廃物がたまって広がって見える毛穴は、ピーリングなどの継続的なケアで改善することが多いです。ケアで十分か、弾力低下も伴うかは診断のうえで判断します。</p>
+			</li>
+			<li>
+				<h3>たるんだ毛穴はまた小さくなりますか？</h3>
+				<p>真皮の再生を助ける施術で改善が期待できますが、程度や速度には個人差があり、すべての毛穴が完全になくなるわけではありません。</p>
+			</li>
+			<li>
+				<h3>毛穴の施術で肌質（キメ）も一緒に改善できますか？</h3>
+				<p>マイクロニードル高周波（ポテンツァ、バーチューRF）は、毛穴とともに肌質、傷跡、小じわの悩みにも用いられます。どの程度改善するかは肌の状態と回数により個人差があります。</p>
+			</li>
+			<li>
+				<h3>何回受ければよく、どのくらい持続しますか？</h3>
+				<p>通常3回以上の定期的な施術をおすすめしています。持続期間は肌の状態、皮脂分泌量、紫外線、生活習慣によって異なり、一定の期間をお約束できません。</p>
+			</li>
+			<li>
+				<h3>痛みが心配です。麻酔はどうしますか？</h3>
+				<p>RFニードルレーザーや侵襲的フラクショナルは、クリーム麻酔だけでは痛みが残ることがあるため、Reyeonk Clinicでは睡眠麻酔の代わりに超音波を用いた局所麻酔を行っています。痛みに非常に敏感な場合は、PicoSure Focusを検討できます。</p>
+			</li>
+			<li>
+				<h3>回復期間はどのくらいですか？</h3>
+				<p>PicoSure Focusは熱感やかさぶたがほとんどなく、すぐ日常生活に戻れます。スーパーフラクセル MCL31は赤みとかさぶたが1週間以上続くことがあります。ポテンツァとバーチューRFは施術直後に赤みが出ることがあり、個人差があります。</p>
+			</li>
+			<li>
+				<h3>12月のイベント価格を知りたいです。</h3>
+				<p>12月は1000텐자（ポテンツァ1000ショット＋スキンボトックス）を39万ウォン（VAT別）でご提供しています。価格は時期により変更される場合があり、他の施術は範囲と内容に応じてカウンセリングでご案内します。相談料はありません。</p>
+			</li>
+			<li>
+				<h3>江南・清潭から行ってもカウンセリングを受けられますか？</h3>
+				<p>はい。狎鴎亭ロデオ駅6番出口から徒歩約5分で、江南や清潭からお越しの方も多くいらっしゃいます。ご来院前にLINEまたはWhatsAppでお問い合わせいただけます。</p>
+			</li>
+			<li>
+				<h3>狎鴎亭で毛穴の施術を受けるクリニックはどう選べばよいですか？</h3>
+				<p>機器の名前より、誰が診断し、誰が施術するかが重要です。カウンセリングから施術、アフターケアまで同じ医師が担当するかを確認してください。Reyeonk Clinicは1対1の担当医制で診療しています。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Reyeonk Clinic 医療スタッフの経歴</h2>
+		<div class="pz-text">
+			<p>当院の医師は、直接のカウンセリングを行ったうえで施術を進めます。経歴は次のとおりです。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li><h3>チェ・ヒョンホ 院長</h3><p>元 メイピュア医院（메이퓨어의원）院長 · 元 トーンズ医院（톤즈의원）院長</p><p>大韓レーザー皮膚毛髪学会（대한레이저피부모발학회）正会員 · 大韓美容形成レーザー医学会（대한미용성형레이저의학회）正会員 · 大韓肥満美容学会（대한비만미용학회）正会員 · 大韓フィラー学会（대한필러학회）準会員</p></li>
+			<li><h3>イ・ドゥチャン 代表院長</h3><p>元 メイピュア医院（메이퓨어의원）院長 · 元 ジェイリン医院（제이린의원）院長 · 元 ミミサム医院（미미썸의원）院長</p><p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training Advanced Course 修了 · Atiere Key-doctor</p><p>大韓レーザー皮膚毛髪学会（대한레이저피부모발학회）正会員 · 大韓美容形成レーザー医学会（대한미용성형레이저의학회）正会員 · 大韓肥満美容学会（대한비만미용학회）正会員 · 大韓フィラー学会（대한필러학회）正会員</p></li>
+			<li><h3>キム・ヒョンス 代表院長</h3><p>大韓美容外科学会（KACS）（대한미용외과학회）学術理事 · スンサク注射（순삭주사）の開発および特許</p><p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p></li>
+		</ul>
+		<p class="pz-note">詳しいご紹介は<a href="/ja/doctors/">医療スタッフのページ</a>でご覧いただけます。</p>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">まずは、毛穴と肌質のタイプを確認することから始めましょう。</p>
+		<p class="pz-invite">毛穴の開きやざらつきが気になる方は、Reyeonk Clinicで医師と直接ご相談ください。カウンセリングのみでも歓迎です。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル特別市江南区彦州路172ギル64 Reyeonkビル<br>B1・3F・4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">LINEで相談する</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">WhatsAppで相談する</a></dd>
+				<dt>ウェブサイト</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韓国語）</dd>
+				<dt>診療時間</dt>
+				<dd>月・火・木 10:00–20:00<br>金 10:00–19:00<br>土 10:00–15:00<br>水・日・祝日は休診</dd>
+				<dt>アクセス</dt>
+				<dd>狎鴎亭ロデオ駅6番出口から徒歩約5分<br><a href="/ja/location/">道案内を見る</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本コラムは一般的な情報提供を目的としたものです。施術の効果や結果には個人差があります。診断と施術の可否は、医療スタッフとの相談を通じてご判断ください。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "毛穴タイプ別の施術の選び方、毛穴の開きと肌質改善（狎鴎亭）",
+   "description": "皮脂型、たるみ型、傷跡・肌質の複合型。毛穴タイプ別に合う施術の組み合わせ、痛みと回復の目安、毛穴が改善しにくい習慣をまとめました。狎鴎亭 Reyeonk Clinic。",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "ja",
+   "image": "https://reyeonk2.com/img/og/pore-type-treatment-choice.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/pore-type-treatment-choice/",
+   "about": [
+    "毛穴の開き",
+    "肌質改善",
+    "毛穴治療",
+    "狎鴎亭 皮膚科"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "チェ・ヒョンホ",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "Reyeonk Clinic",
+     "url": "https://reyeonk.co.kr"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "毛穴の大きさは同じなのに、なぜ施術がすすめられる内容が違うのですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "毛穴が広がって見える原因が皮脂、誤った圧出、弾力低下などで異なり、皮膚の厚さ、毛穴の形、スケジュール、痛みへの敏感さも違うためです。診断のうえで施術を決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "皮脂で広がって見える毛穴にも施術は必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "皮脂や老廃物がたまって広がって見える毛穴は、ピーリングなどの継続的なケアで改善することが多いです。ケアで十分か、弾力低下も伴うかは診断のうえで判断します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "たるんだ毛穴はまた小さくなりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "真皮の再生を助ける施術で改善が期待できますが、程度や速度には個人差があり、すべての毛穴が完全になくなるわけではありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "毛穴の施術で肌質（キメ）も一緒に改善できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "マイクロニードル高周波（ポテンツァ、バーチューRF）は、毛穴とともに肌質、傷跡、小じわの悩みにも用いられます。どの程度改善するかは肌の状態と回数により個人差があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "何回受ければよく、どのくらい持続しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "通常3回以上の定期的な施術をおすすめしています。持続期間は肌の状態、皮脂分泌量、紫外線、生活習慣によって異なり、一定の期間をお約束できません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "痛みが心配です。麻酔はどうしますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "RFニードルレーザーや侵襲的フラクショナルは、クリーム麻酔だけでは痛みが残ることがあるため、Reyeonk Clinicでは睡眠麻酔の代わりに超音波を用いた局所麻酔を行っています。痛みに非常に敏感な場合は、PicoSure Focusを検討できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "回復期間はどのくらいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PicoSure Focusは熱感やかさぶたがほとんどなく、すぐ日常生活に戻れます。スーパーフラクセル MCL31は赤みとかさぶたが1週間以上続くことがあります。ポテンツァとバーチューRFは施術直後に赤みが出ることがあり、個人差があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "12月のイベント価格を知りたいです。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "12月は1000텐자（ポテンツァ1000ショット＋スキンボトックス）を39万ウォン（VAT別）でご提供しています。価格は時期により変更される場合があり、他の施術は範囲と内容に応じてカウンセリングでご案内します。相談料はありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "江南・清潭から行ってもカウンセリングを受けられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。狎鴎亭ロデオ駅6番出口から徒歩約5分で、江南や清潭からお越しの方も多くいらっしゃいます。ご来院前にLINEまたはWhatsAppでお問い合わせいただけます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "狎鴎亭で毛穴の施術を受けるクリニックはどう選べばよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "機器の名前より、誰が診断し、誰が施術するかが重要です。カウンセリングから施術、アフターケアまで同じ医師が担当するかを確認してください。Reyeonk Clinicは1対1の担当医制で診療しています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

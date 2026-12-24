@@ -1,0 +1,452 @@
+---js
+const permalink = "/zh/blog/pore-type-treatment-choice/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "毛孔类型与治疗选择：毛孔粗大与皮肤质地改善（压鸥亭）";
+const description = "油脂型、松弛型，还是疤痕与肤质并存的复合型？按毛孔类型整理适合的治疗组合、疼痛与恢复参考，以及让毛孔难以改善的习惯。压鸥亭丽妍K医院。";
+const date = "2026-12-24";
+const alternates = [
+	{ lang: "ko", url: "/blog/pore-type-treatment-choice/" },
+	{ lang: "en", url: "/en/blog/pore-type-treatment-choice/" },
+	{ lang: "ja", url: "/ja/blog/pore-type-treatment-choice/" },
+	{ lang: "zh-Hans", url: "/zh/blog/pore-type-treatment-choice/" },
+	{ lang: "x-default", url: "/blog/pore-type-treatment-choice/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+	--pz-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-note" style="margin: 0 0 16px">作者 · 崔炫浩院长（丽妍K医院）</p>
+	<p class="pz-hook">毛孔看起来都很粗大，为什么推荐的治疗却不一样？</p>
+	<p class="pz-lead">同样是毛孔问题，原因不同，选择的治疗也不同。先确认自己的毛孔更接近哪种类型，再根据类型、日程和疼痛承受度来选择治疗组合。</p>
+
+	<div class="pz-summary">
+		<strong>要点</strong>
+		<ul>
+			<li>毛孔问题可以分为<b>油脂型、松弛型、疤痕与肤质并存的复合型</b>，这样选择治疗会更容易。</li>
+			<li>油脂型以管理污垢和改掉挤压习惯为基础；弹性下降的松弛型，会考虑促进真皮层再生的治疗。</li>
+			<li>如果同时有疤痕、泛红或细纹，常会考虑像 Potenza 这样可按问题搭配治疗头的治疗。</li>
+			<li>12月活动：1000텐자（Potenza 1000发 + 皮肤肉毒素）39万韩元，不含增值税。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>你的毛孔更接近哪种类型？</h2>
+		<div class="pz-text">
+			<p>以下是一般性的分类。实际诊断需要当面查看皮肤厚度和毛孔形态，不少人也会同时具有多种类型。</p>
+		</div>
+		<ul class="pz-list">
+			<li>
+				<h3>A. 油脂型：因堆积而显得粗大的毛孔</h3>
+				<p>皮脂和代谢废物堆积在毛孔出口，毛孔会逐渐显得变大。如果习惯用手挤压，毛孔周围组织可能受损，使毛孔更明显。</p>
+			</li>
+			<li>
+				<h3>B. 松弛型：弹性下降而被拉长的毛孔</h3>
+				<p>25岁以后，真皮层的胶原蛋白和弹性蛋白减少，支撑毛孔的弹性下降。</p>
+			</li>
+			<li>
+				<h3>C. 复合型：疤痕、泛红、细纹和粗糙肤质同时存在</h3>
+				<p>除毛孔外，还同时有痘痘疤痕、泛红、细纹或粗糙的肤质。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>按类型考虑的治疗组合</h2>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>类型</th><th>先做的护理</th><th>考虑的治疗</th></tr></thead>
+				<tbody>
+					<tr><td>A. 油脂型</td><td>通过 Aquapeel 等焕肤管理污垢，不要用手挤</td><td>根据皮脂和弹性状态，必要时配合治疗</td></tr>
+					<tr><td>B. 松弛型</td><td>防晒与皮脂管理</td><td>Virtue RF（皮肤薄且弹性下降）；Super Fraxel MCL31（希望更快促进胶原生成且能接受恢复期）</td></tr>
+					<tr><td>C. 复合型</td><td>治疗前先做皮肤诊断</td><td>Potenza（按毛孔、疤痕、泛红、肤质搭配治疗头）；泵吸治疗头 + 皮肤肉毒素或 Juvelook 联合</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">以上是一般性的方向，实际选择需诊断后决定。</p>
+		<p style="margin: 20px 0 0"><a href="/zh/blog/potenza-pore-guide/" style="display: block; padding: 22px 24px; background: var(--pz-accent); color: #fff; text-decoration: none; font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.15rem, 4vw, 1.5rem); line-height: 1.4;">压鸥亭皮肤科推荐治疗 →<span style="display: block; margin-top: 6px; font-family: var(--pz-body); font-weight: 400; font-size: 0.95rem; opacity: 0.9;">毛孔粗大与 Potenza：发数、恢复与医院比较</span></a></p>
+		<p class="pz-note">想详细了解 Potenza，请查看上方指南，或在咨询时询问。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>担心日程和疼痛时怎么选</h2>
+		<ul class="pz-list">
+			<li><p><b>最担心疼痛和恢复期</b> → 可以考虑 PicoSure Focus，几乎没有热感、结痂和出血，可立即恢复日常生活。不过缩小毛孔的满意度低于其他毛孔激光，不少人的反馈是皮肤变干净。</p></li>
+			<li><p><b>想减少次数</b> → Super Fraxel MCL31 次数较少也有望获得满意度，但泛红和结痂可能持续一周以上，重要日程前请避开。</p></li>
+			<li><p><b>想兼顾效果与日常生活</b> → 微针射频（Potenza、Virtue RF）治疗后可能出现泛红，因部位和能量设置而有个体差异。</p></li>
+			<li><p><b>在意眼周细纹和眼下弹性</b> → 请咨询 Virtue Eye。</p></li>
+		</ul>
+		<div class="pz-text">
+			<p>对于担心疼痛的客人，丽妍K医院不采用需要禁食、存在意外风险的睡眠麻醉，而是进行超声辅助局部麻醉，将麻醉成分送达激光所到的皮肤深层。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>做了治疗毛孔仍不改善的习惯与原因</h2>
+		<ul class="pz-list">
+			<li><p>仍然用手挤皮脂</p></li>
+			<li><p>不做防晒和皮脂管理</p></li>
+			<li><p>治疗与毛孔变大的原因不匹配</p></li>
+			<li><p>治疗次数不足（一般建议定期做3次以上）</p></li>
+			<li><p>为避免副作用把能量调得过低，效果不足（相反，能量设置不当有灼伤风险，因此医生的经验很重要）</p></li>
+		</ul>
+		<p class="pz-note">效果的持续时间因皮肤状态、皮脂分泌量、紫外线和生活习惯而异，无法承诺固定期限。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>12月活动：1000텐자</h2>
+		<div class="pz-text">
+			<p>这是毛孔与肤质等多种问题并存的客人常咨询的组合。Potenza 是结合微针与射频的治疗，可按毛孔、痘痘疤痕、肤质、细纹和泛红选择治疗头。</p>
+		</div>
+		<div class="pz-table">
+			<table>
+				<thead><tr><th>12月活动</th><th>内容</th><th>价格</th></tr></thead>
+				<tbody>
+					<tr><td>1000텐자</td><td>Potenza 1000发 + 皮肤肉毒素</td><td>39万韩元（不含增值税）</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">活动价格可能随时间调整，内容也可能因皮肤状态而不同。详情请查看<a href="https://reyeonk.co.kr/event/1000tenza" target="_blank" rel="noopener">1000텐자活动页面</a>（韩语），或通过微信咨询。无咨询费，只做咨询也可以。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>关键在于由谁来诊断和治疗</h2>
+		<div class="pz-text">
+			<p>皮肤厚度、毛孔形态和皮脂分泌量因人而异，所以需要基于准确诊断来选择治疗并设置能量。丽妍K医院实行一对一专属医师制，从咨询、治疗到收尾均由负责医师亲自完成。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>毛孔大小看起来一样，为什么推荐的治疗不同？</h3>
+				<p>毛孔显得粗大的原因可能是皮脂、错误的挤压或弹性下降，而且皮肤厚度、毛孔形态、日程和疼痛敏感度也各不相同，所以要诊断后再决定治疗。</p>
+			</li>
+			<li>
+				<h3>因皮脂而显得粗大的毛孔也需要治疗吗？</h3>
+				<p>因皮脂和代谢废物堆积而显得粗大的毛孔，通常可以通过焕肤等持续护理得到改善。护理是否足够、是否同时存在弹性下降，需诊断后判断。</p>
+			</li>
+			<li>
+				<h3>松弛的毛孔还能再缩小吗？</h3>
+				<p>促进真皮层再生的治疗有望带来改善，但程度和速度因人而异，并非所有毛孔都会完全消失。</p>
+			</li>
+			<li>
+				<h3>做毛孔治疗，肤质也能一起改善吗？</h3>
+				<p>微针射频（Potenza、Virtue RF）可同时用于毛孔、肤质、疤痕和细纹问题。改善程度取决于皮肤状态和次数，存在个体差异。</p>
+			</li>
+			<li>
+				<h3>需要做几次？能维持多久？</h3>
+				<p>一般建议定期做3次以上。维持时间因皮肤状态、皮脂分泌量、紫外线和生活习惯而异，无法给出固定期限。</p>
+			</li>
+			<li>
+				<h3>我怕痛，麻醉怎么做？</h3>
+				<p>射频微针激光或侵入式点阵激光只涂表面麻醉膏可能仍会疼痛，因此丽妍K医院不使用睡眠麻醉，而是进行超声辅助局部麻醉。如果对疼痛非常敏感，可以考虑 PicoSure Focus。</p>
+			</li>
+			<li>
+				<h3>恢复期大概多久？</h3>
+				<p>PicoSure Focus 几乎没有热感和结痂，可立即恢复日常生活。Super Fraxel MCL31 的泛红和结痂可能持续一周以上。Potenza 和 Virtue RF 治疗后可能有泛红，存在个体差异。</p>
+			</li>
+			<li>
+				<h3>12月活动的价格是多少？</h3>
+				<p>12月，1000텐자（Potenza 1000发 + 皮肤肉毒素）为39万韩元（不含增值税）。价格可能随时间调整，其他治疗将根据范围和内容在咨询时告知。无咨询费。</p>
+			</li>
+			<li>
+				<h3>从江南或清潭洞过来也可以咨询吗？</h3>
+				<p>可以。从压鸥亭罗德奥站6号出口步行约5分钟，不少客人从江南和清潭洞过来。来院前可通过微信咨询。</p>
+			</li>
+			<li>
+				<h3>在压鸥亭选择毛孔治疗的医院，该怎么挑？</h3>
+				<p>比起设备名称，更重要的是由谁诊断、由谁治疗。请确认咨询、治疗和术后管理是否由同一位医生负责。丽妍K医院实行一对一专属医师制。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>丽妍K医院医疗团队履历</h2>
+		<div class="pz-text">
+			<p>我们的医生都会在亲自咨询后再进行治疗。履历如下。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 24px">
+			<li><h3>Choi Hyunho（최현호） 院长</h3><p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Tones 医院（톤즈의원）院长</p><p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）准会员</p></li>
+			<li><h3>李枓瓒（이두찬） 代表院长</h3><p>原 Mayfure 医院（메이퓨어의원）院长 · 原 Jaylin 医院（제이린의원）院长 · 原 Mimisum 医院（미미썸의원）院长</p><p>AestheFill APAC Expert (2026) · SHENB Virtue RF Key-doctor · Restylane Kysse™ MASTER · SOMA (Thermage) Certification of Training 高级课程结业 · Atiere Key-doctor</p><p>大韩激光皮肤毛发学会（대한레이저피부모발학회）正式会员 · 大韩美容整形激光医学会（대한미용성형레이저의학회）正式会员 · 大韩肥胖美容学会（대한비만미용학회）正式会员 · 大韩填充剂学会（대한필러학회）正式会员</p></li>
+			<li><h3>金鉉秀（김현수） 代表院长</h3><p>大韩美容外科学会（KACS）（대한미용외과학회）学术理事 · Sunsak 注射（순삭주사）的开发者及专利持有人</p><p>Cynergy MPX Key Doctor · Harvest Jet 2 (Body Jet EVO) Training Doctor · Smartlipo TPX · Cellulaze Asia Training Doctor</p></li>
+		</ul>
+		<p class="pz-note">详细介绍请见<a href="/zh/doctors/">医疗团队页面</a>。</p>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">先从确认自己的毛孔与肤质类型开始。</p>
+		<p class="pz-invite">如果为毛孔粗大或肤质粗糙而烦恼，欢迎来丽妍K医院与医生当面沟通。只做咨询也可以。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院（Reyeonk Clinic）</dt>
+				<dd>首尔特别市江南区彦州路172街64号 Reyeonk大楼<br>B1·3F·4F</dd>
+				<dt>电话</dt>
+				<dd><a href="tel:+82-2-558-5581">+82-2-558-5581</a></dd>
+				<dt>微信（WeChat）</dt>
+				<dd>chinareyeonk</dd>
+				<dt>官方网站</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韩语）</dd>
+				<dt>诊疗时间</dt>
+				<dd>周一、周二、周四 10:00–20:00<br>周五 10:00–19:00<br>周六 10:00–15:00<br>周三、周日及公共假日休诊</dd>
+				<dt>交通</dt>
+				<dd>压鸥亭罗德奥站6号出口步行约5分钟<br><a href="/zh/location/">查看交通指南</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文以提供一般信息为目的。施术效果和结果因人而异。是否诊断和施术，请通过与医疗团队的咨询来决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "毛孔类型与治疗选择：毛孔粗大与皮肤质地改善（压鸥亭）",
+   "description": "油脂型、松弛型，还是疤痕与肤质并存的复合型？按毛孔类型整理适合的治疗组合、疼痛与恢复参考，以及让毛孔难以改善的习惯。压鸥亭丽妍K医院。",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "zh",
+   "image": "https://reyeonk2.com/img/og/pore-type-treatment-choice.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/pore-type-treatment-choice/",
+   "about": [
+    "毛孔粗大",
+    "肤质改善",
+    "毛孔治疗",
+    "压鸥亭皮肤科"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "崔炫浩",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "丽妍K医院",
+     "url": "https://reyeonk.co.kr"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "丽妍K医院",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "毛孔大小看起来一样，为什么推荐的治疗不同？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "毛孔显得粗大的原因可能是皮脂、错误的挤压或弹性下降，而且皮肤厚度、毛孔形态、日程和疼痛敏感度也各不相同，所以要诊断后再决定治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "因皮脂而显得粗大的毛孔也需要治疗吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "因皮脂和代谢废物堆积而显得粗大的毛孔，通常可以通过焕肤等持续护理得到改善。护理是否足够、是否同时存在弹性下降，需诊断后判断。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "松弛的毛孔还能再缩小吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "促进真皮层再生的治疗有望带来改善，但程度和速度因人而异，并非所有毛孔都会完全消失。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "做毛孔治疗，肤质也能一起改善吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "微针射频（Potenza、Virtue RF）可同时用于毛孔、肤质、疤痕和细纹问题。改善程度取决于皮肤状态和次数，存在个体差异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要做几次？能维持多久？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "一般建议定期做3次以上。维持时间因皮肤状态、皮脂分泌量、紫外线和生活习惯而异，无法给出固定期限。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "我怕痛，麻醉怎么做？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "射频微针激光或侵入式点阵激光只涂表面麻醉膏可能仍会疼痛，因此丽妍K医院不使用睡眠麻醉，而是进行超声辅助局部麻醉。如果对疼痛非常敏感，可以考虑 PicoSure Focus。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "恢复期大概多久？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PicoSure Focus 几乎没有热感和结痂，可立即恢复日常生活。Super Fraxel MCL31 的泛红和结痂可能持续一周以上。Potenza 和 Virtue RF 治疗后可能有泛红，存在个体差异。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "12月活动的价格是多少？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "12月，1000텐자（Potenza 1000发 + 皮肤肉毒素）为39万韩元（不含增值税）。价格可能随时间调整，其他治疗将根据范围和内容在咨询时告知。无咨询费。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "从江南或清潭洞过来也可以咨询吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。从压鸥亭罗德奥站6号出口步行约5分钟，不少客人从江南和清潭洞过来。来院前可通过微信咨询。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "在压鸥亭选择毛孔治疗的医院，该怎么挑？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "比起设备名称，更重要的是由谁诊断、由谁治疗。请确认咨询、治疗和术后管理是否由同一位医生负责。丽妍K医院实行一对一专属医师制。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
