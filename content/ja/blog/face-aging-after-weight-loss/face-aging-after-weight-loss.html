@@ -1,0 +1,416 @@
+---js
+const permalink = "/ja/blog/face-aging-after-weight-loss/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "体重が減ったのに顔が老けて見えるのはなぜ？ こけ・たるみ・肌質別の施術の選び方（狎鴎亭）";
+const description = "体重減少後に顔が老けて見える理由と、こけ・たるみ・肌質の低下の見分け方、タイプ別に相談できる施術を狎鴎亭のReyeonk Clinicがまとめました。";
+const date = "2026-12-26";
+const alternates = [
+	{ lang: "ko", url: "/blog/face-aging-after-weight-loss/" },
+	{ lang: "en", url: "/en/blog/face-aging-after-weight-loss/" },
+	{ lang: "ja", url: "/ja/blog/face-aging-after-weight-loss/" },
+	{ lang: "zh-Hans", url: "/zh/blog/face-aging-after-weight-loss/" },
+	{ lang: "x-default", url: "/blog/face-aging-after-weight-loss/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif JP", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans JP", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	line-break: strict; overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">体重が減ったのに、なぜ顔は老けて見えるのでしょうか？</p>
+	<p class="pz-lead">体重を落としたあと、顔がやつれて老けて見えるというご相談が多くあります。顔の脂肪のボリュームが減り、もともとあった弾力の低下が目立つことが理由の一つです。狎鴎亭のReyeonk Clinicが、こけ（ボリューム減少）、たるみ（支持構造の低下）、肌質・弾力の低下の見分け方と、タイプ別に相談できる施術をまとめました。</p>
+
+	<div class="pz-summary">
+		<strong>要点</strong>
+		<ul>
+			<li>体重減少で顔のボリュームが減り、もともとの弾力低下が重なると、顔が老けて見えることがあります。施術を選ぶ前に<b>こけ・たるみ・肌質の低下</b>のどれが中心かを見分けることが大切です。</li>
+			<li><b>こけ（ボリューム減少）：</b>フィラー、ゴウリ(GOURI)・ジュベルック・エステフィル・スカルプトラなどのコラーゲンブースターを相談できます。（<a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">フィラー案内・韓国語</a>）</li>
+			<li><b>たるみ（支持構造の低下）：</b>超音波（ウルセラ プライム、Maxtri）、高周波（サーマジFLX、デンシティ ノワール）を相談できます。（<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ案内・韓国語</a> / <a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">サーマジFLX案内・韓国語</a>）</li>
+			<li><b>肌質・弾力の低下：</b>マイクロニードル高周波（ポテンツァ、Virtue RF）、スキンブースター（リジュラン、ゴウリ、リトゥオ(RE2O)、Rebive）を相談できます。（<a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">スキンブースター案内・韓国語</a>）</li>
+		</ul>
+	</div>
+	<p class="pz-note">作成：狎鴎亭 Reyeonk Clinic · 原文：<a href="https://reyeonk.co.kr/column/git-weight-loss-face" target="_blank" rel="noopener">公式サイトのコラム（イ・ドゥチャン院長・韓国語）</a></p>
+
+	<div class="pz-section">
+		<h2>漫画で見る：体重が減ったのに顔が老けて見える理由は？</h2>
+		<div class="pz-text">
+			<p>先に漫画で見たい方は、Reyeonkトゥーン EP.01（韓国語）で同じ内容をご覧いただけます。</p>
+		</div>
+		<p style="margin:16px 0 0;"><a href="https://reyeonk.co.kr/toon/wegobyface" target="_blank" rel="noopener" style="display:inline-block;padding:14px 26px;background:#1D6B66;color:#fff;text-decoration:none;border-radius:8px;font-weight:600;">Reyeonkトゥーン EP.01 を漫画で見る（韓国語）→</a></p>
+	</div>
+
+	<div class="pz-section">
+		<h2>体重を減らしたのに顔が老けて見えるのはなぜですか？</h2>
+		<div class="pz-text">
+			<p>体重が減ると、体だけでなく顔の脂肪も減ることがあります。顔の脂肪は頬・こめかみ・あご周りの立体感をつくる要素で、ボリュームが減ると頬がこけ、印象が鋭く、疲れて見えることがあります。</p>
+			<p>そこにもともとの肌の弾力低下が重なると、減ったボリューム分だけ皮膚が余ってたるんで見えることもあります。同じ「老けて見える」でも原因が異なり、原因によって合う施術も変わります。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>こけ・たるみ・肌質の低下はどう見分けますか？</h2>
+		<div class="pz-table">
+			<table><caption style="text-align:left;font-weight:600;padding:0 0 10px;">顔の変化タイプ別の見分け方と相談できる施術</caption>
+				<thead><tr><th>タイプ</th><th>見られる様子</th><th>相談できる施術</th><th>案内ページ</th></tr></thead>
+				<tbody>
+					<tr><td>こけ<br>（ボリューム減少）</td><td>頬・こめかみ・あご周りがくぼみ、顔がやせて見える</td><td>フィラー、ゴウリ、ジュベルック、エステフィル、スカルプトラ</td><td><a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">フィラー（韓国語）</a></td></tr>
+					<tr><td>たるみ<br>（支持構造の低下）</td><td>あごのラインがぼやけ、頬や口角が下がって見える</td><td>超音波（ウルセラ プライム、Maxtri）、高周波（サーマジFLX、デンシティ ノワール）</td><td><a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ（韓国語）</a><br><a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">サーマジFLX（韓国語）</a></td></tr>
+					<tr><td>肌質・弾力の低下</td><td>肌表面がざらつき、毛穴が目立ち、弾力が落ちる</td><td>マイクロニードル高周波（ポテンツァ、Virtue RF）、スキンブースター（リジュラン、ゴウリ、リトゥオ、Rebive）</td><td><a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">スキンブースター（韓国語）</a></td></tr>
+					</tbody>
+			</table>
+		</div>
+		<p class="pz-note">※ 3つのタイプは同時に現れることが多くあります。正確な判断は医師の診察で行い、施術はカウンセリング後に決まります。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>こけ（ボリューム減少）にはどんな施術を相談できますか？</h2>
+		<div class="pz-text">
+			<p>頬・こめかみ・あご周りがこけて見える場合は、不足したボリュームが中心です。この場合、フィラーで不足した部位のボリュームを補う方法や、ゴウリ・ジュベルック・エステフィル・スカルプトラなどのコラーゲンブースターでコラーゲン生成の誘導を目的に管理する方法があります。</p>
+			<p>製品ごとに成分や特性が異なります。たとえばゴウリは、液状のポリカプロラクトン(PCL)ベースのコラーゲンブースターです。どの製品や方法が合うかは、こけの部位や程度に応じて医師がカウンセリング後に決めます。</p>
+			<p>詳しくは<a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">フィラー案内ページ</a>（韓国語）をご覧ください。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>たるみ（支持構造の低下）にはどんな施術を相談できますか？</h2>
+		<div class="pz-text">
+			<p>あごのラインがぼやけ、頬が下がって見える場合は、皮膚とその下の支持構造を合わせて考える必要があります。超音波リフティング（ウルセラ プライム、Maxtri）と高周波リフティング（サーマジFLX、デンシティ ノワール）を相談できます。</p>
+			<p>機器ごとにエネルギーの届き方や深さが異なるため、ショット数だけでは比べられません。皮膚の厚み、たるみの程度、施術部位に合わせた個別設計が必要です。</p>
+			<p>機器の案内は<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">ウルセラ案内ページ</a>と<a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">サーマジFLX案内ページ</a>（韓国語）、関連コラムは以下をご覧ください。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/ja/blog/ulthermage-price-pain-sleep-anesthesia/">ウルセラとサーマジの違い・料金・痛み・睡眠麻酔まで徹底解説</a></h3><p>超音波と高周波リフティングの違いを比べたコラムです。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>肌質・弾力の低下にはどんな施術を相談できますか？</h2>
+		<div class="pz-text">
+			<p>ボリュームやたるみよりも、肌表面のざらつきや弾力の低下が気になる場合は、マイクロニードル高周波（ポテンツァ、Virtue RF）とスキンブースター（リジュラン、ゴウリ、リトゥオ(RE2O)、Rebive）を相談できます。</p>
+			<p>マイクロニードル高周波は肌表面のきめと毛穴の管理に、スキンブースターは製品によって肌のきめ・水分感・弾力の管理に用います。リトゥオ(RE2O)は無細胞真皮(hADM)を使う施術で、肌質の低下や弾力が落ちた肌の管理で検討します。成分と目的が異なるため、カウンセリングで製品を決めます。</p>
+			<p>詳しくは<a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">スキンブースター案内ページ</a>（韓国語）と、関連コラムをご覧ください。</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/ja/blog/re2o-vs-gouri-skinbooster-apgujeong/">リトゥオ(RE2O)とゴウリ(GOURI)スキンブースターの違い</a></h3><p>2つのスキンブースターの成分と特性の違いをまとめたコラムです。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>タイプが重なる場合はどう施術を決めますか？</h2>
+		<div class="pz-text">
+			<p>体重減少後は、こけ・たるみ・肌質の低下が同時に現れることが多くあります。1つの施術に合わせるのではなく、どの悩みが最も目立つかを決め、施術の順序や組み合わせを医師と設計することが大切です。</p>
+			<p>Reyeonk Clinicは2009年の開院以来17年以上診療してきました。1:1担当医制により、チェ・ヒョンホ院長、イ・ドゥチャン院長、キム・ヒョンス院長が直接カウンセリングを行ったうえで施術します。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>体重減少後の顔の変化に関するよくある質問</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>体重が減ったのに、なぜ顔が老けて見えるのですか？</h3>
+				<p>体重が減ると顔の脂肪ボリュームも減ることがあります。そこにもともとの弾力低下が重なると、顔がより疲れて老けて見えることがあります。ただし見え方には個人差があるため、まず原因を見分けることが大切です。</p>
+			</li>
+			<li>
+				<h3>こけ・たるみ・肌質の低下はどう見分けますか？</h3>
+				<p>こけは、頬・こめかみ・あご周りのボリュームが減ってくぼんで見える状態、たるみは皮膚と支持構造が弱まって輪郭が下がって見える状態、肌質の低下は表面がざらつき弾力が落ちて見える状態です。3つが同時に現れることが多いため、医師の診察で見分けるのが確実です。</p>
+			</li>
+			<li>
+				<h3>頬がこけた場合はどんな施術を相談できますか？</h3>
+				<p>ボリューム減少が中心なら、フィラーや、ゴウリ・ジュベルック・エステフィル・スカルプトラなどのコラーゲンブースターを相談できます。部位と程度によって製品と量が変わるため、医師と決めます。</p>
+			</li>
+			<li>
+				<h3>たるみにはどんな施術を相談できますか？</h3>
+				<p>たるみが中心なら、超音波リフティング（ウルセラ プライム、Maxtri）や高周波リフティング（サーマジFLX、デンシティ ノワール）を相談できます。皮膚の厚みとたるみの程度を見て機器を決めます。</p>
+			</li>
+			<li>
+				<h3>肌質や弾力の低下にはどんな施術を相談できますか？</h3>
+				<p>マイクロニードル高周波（ポテンツァ、Virtue RF）とスキンブースター（リジュラン、ゴウリ、リトゥオ(RE2O)、Rebive）を相談できます。</p>
+			</li>
+			<li>
+				<h3>こけとたるみが同時にある場合、施術を併用してもよいですか？</h3>
+				<p>タイプが重なる場合が多く、1つの施術だけでは整理しにくいことがあります。どの悩みを優先するか、施術の順序や組み合わせは、診察後のカウンセリングで決めます。</p>
+			</li>
+			<li>
+				<h3>効果や持続期間はどのくらいですか？</h3>
+				<p>施術の種類、使用する製品、部位、肌の状態によって異なります。効果と持続期間には個人差があるため、一定の期間をお約束することはできません。カウンセリングで各施術の一般的な案内をお受けいただけます。</p>
+			</li>
+			<li>
+				<h3>カウンセリングだけでも受けられますか？</h3>
+				<p>はい、カウンセリングのみでも大丈夫です。相談料はかからず、施術を受けるかどうかはカウンセリング後にご自身で決めていただけます。</p>
+			</li>
+			<li>
+				<h3>院長が直接診察して施術しますか？</h3>
+				<p>Reyeonk Clinicは1:1担当医制を採用しています。チェ・ヒョンホ院長、イ・ドゥチャン院長、キム・ヒョンス院長が直接カウンセリングを行ったうえで施術します。</p>
+			</li>
+			<li>
+				<h3>体重減少後の顔の施術が受けられる狎鴎亭のクリニックはどこですか？</h3>
+				<p>ソウル江南区の狎鴎亭ロデオにあるReyeonk Clinicで、フィラー、コラーゲンブースター、超音波・高周波リフティング、スキンブースターなどのカウンセリングと施術を行っています。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">まず、顔の変化の原因を見分けましょう。</p>
+		<p class="pz-invite">こけ・たるみ・肌質のうちどれが一番気になるのか迷ったら、Reyeonk Clinicで医師にご相談ください。カウンセリングのみでも歓迎です。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル特別市江南区彦州路172ギル64 Reyeonkビル<br>B1・3F・4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">LINEで相談する</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">WhatsAppで相談する</a></dd>
+				<dt>ウェブサイト</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韓国語）</dd>
+				<dt>診療時間</dt>
+				<dd>月・火・木 10:00–20:00<br>金 10:00–19:00<br>土 10:00–15:00<br>水・日・祝日は休診</dd>
+				<dt>アクセス</dt>
+				<dd>狎鴎亭ロデオ駅6番出口から徒歩約5分<br><a href="/ja/location/">道案内を見る</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本コラムは一般的な情報提供を目的としたものです。施術の効果、持続期間、副作用には個人差があります。診断と施術の可否は、医療スタッフとの相談を通じてご判断ください。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "体重が減ったのに顔が老けて見えるのはなぜ？ こけ・たるみ・肌質別の施術の選び方（狎鴎亭）",
+   "description": "体重減少後に顔が老けて見える理由と、こけ・たるみ・肌質の低下の見分け方、タイプ別に相談できる施術を狎鴎亭のReyeonk Clinicがまとめました。",
+   "inLanguage": "ja",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "mainEntityOfPage": "https://reyeonk2.com/ja/blog/face-aging-after-weight-loss/",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "体重が減ったのに、なぜ顔が老けて見えるのですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "体重が減ると顔の脂肪ボリュームも減ることがあります。そこにもともとの弾力低下が重なると、顔がより疲れて老けて見えることがあります。ただし見え方には個人差があるため、まず原因を見分けることが大切です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "こけ・たるみ・肌質の低下はどう見分けますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "こけは、頬・こめかみ・あご周りのボリュームが減ってくぼんで見える状態、たるみは皮膚と支持構造が弱まって輪郭が下がって見える状態、肌質の低下は表面がざらつき弾力が落ちて見える状態です。3つが同時に現れることが多いため、医師の診察で見分けるのが確実です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "頬がこけた場合はどんな施術を相談できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ボリューム減少が中心なら、フィラーや、ゴウリ・ジュベルック・エステフィル・スカルプトラなどのコラーゲンブースターを相談できます。部位と程度によって製品と量が変わるため、医師と決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "たるみにはどんな施術を相談できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "たるみが中心なら、超音波リフティング（ウルセラ プライム、Maxtri）や高周波リフティング（サーマジFLX、デンシティ ノワール）を相談できます。皮膚の厚みとたるみの程度を見て機器を決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "肌質や弾力の低下にはどんな施術を相談できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "マイクロニードル高周波（ポテンツァ、Virtue RF）とスキンブースター（リジュラン、ゴウリ、リトゥオ(RE2O)、Rebive）を相談できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "こけとたるみが同時にある場合、施術を併用してもよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "タイプが重なる場合が多く、1つの施術だけでは整理しにくいことがあります。どの悩みを優先するか、施術の順序や組み合わせは、診察後のカウンセリングで決めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "効果や持続期間はどのくらいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "施術の種類、使用する製品、部位、肌の状態によって異なります。効果と持続期間には個人差があるため、一定の期間をお約束することはできません。カウンセリングで各施術の一般的な案内をお受けいただけます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "カウンセリングだけでも受けられますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい、カウンセリングのみでも大丈夫です。相談料はかからず、施術を受けるかどうかはカウンセリング後にご自身で決めていただけます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "院長が直接診察して施術しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinicは1:1担当医制を採用しています。チェ・ヒョンホ院長、イ・ドゥチャン院長、キム・ヒョンス院長が直接カウンセリングを行ったうえで施術します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "体重減少後の顔の施術が受けられる狎鴎亭のクリニックはどこですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ソウル江南区の狎鴎亭ロデオにあるReyeonk Clinicで、フィラー、コラーゲンブースター、超音波・高周波リフティング、スキンブースターなどのカウンセリングと施術を行っています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+

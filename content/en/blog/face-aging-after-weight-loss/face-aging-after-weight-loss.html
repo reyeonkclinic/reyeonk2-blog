@@ -1,0 +1,416 @@
+---js
+const permalink = "/en/blog/face-aging-after-weight-loss/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Why Does My Face Look Older After Losing Weight? Hollowing, Sagging and Skin Texture (Apgujeong, Seoul)";
+const description = "Why a face can look older after weight loss, how to tell hollowing, sagging and skin texture apart, and which treatments to discuss for each. Reyeonk Clinic, Apgujeong, Seoul.";
+const date = "2026-12-26";
+const alternates = [
+	{ lang: "ko", url: "/blog/face-aging-after-weight-loss/" },
+	{ lang: "en", url: "/en/blog/face-aging-after-weight-loss/" },
+	{ lang: "ja", url: "/ja/blog/face-aging-after-weight-loss/" },
+	{ lang: "zh-Hans", url: "/zh/blog/face-aging-after-weight-loss/" },
+	{ lang: "x-default", url: "/blog/face-aging-after-weight-loss/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">Why does my face look older after I lost weight?</p>
+	<p class="pz-lead">Many patients say their face looks more tired and older after losing weight. Losing facial fat volume can expose skin laxity that was already there. Reyeonk Clinic in Apgujeong explains how to tell hollowing (volume loss), sagging (weakened support structure) and skin texture or firmness loss apart, and which treatments to discuss for each.</p>
+
+	<div class="pz-summary">
+		<strong>KEY POINTS</strong>
+		<ul>
+			<li>When facial volume drops and existing laxity overlaps, the face can look older. Before choosing a treatment, work out whether the main issue is <b>hollowing, sagging or skin texture</b>.</li>
+			<li><b>Hollowing (volume loss):</b> discuss fillers and collagen boosters such as Gouri, Juvelook, AestheFill and Sculptra. (<a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">Filler guide, Korean</a>)</li>
+			<li><b>Sagging (weakened support structure):</b> discuss ultrasound (Ultherapy Prime, Maxtri) or radiofrequency (Thermage FLX, Density Noir). (<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy guide, Korean</a> / <a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">Thermage FLX guide, Korean</a>)</li>
+			<li><b>Skin texture and firmness loss:</b> discuss microneedle radiofrequency (Potenza, Virtue RF) and skin boosters (Rejuran, Gouri, Re2O, Rebive). (<a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">Skin booster guide, Korean</a>)</li>
+		</ul>
+	</div>
+	<p class="pz-note">By Reyeonk Clinic, Apgujeong · Original: <a href="https://reyeonk.co.kr/column/git-weight-loss-face" target="_blank" rel="noopener">official website column by Dr. Duchan Lee, Korean</a></p>
+
+	<div class="pz-section">
+		<h2>Read it as a comic: why does my face look older after weight loss?</h2>
+		<div class="pz-text">
+			<p>If you would rather see it as a comic first, the same story is in Reyeonk Toon EP.01 (Korean).</p>
+		</div>
+		<p style="margin:16px 0 0;"><a href="https://reyeonk.co.kr/toon/wegobyface" target="_blank" rel="noopener" style="display:inline-block;padding:14px 26px;background:#1D6B66;color:#fff;text-decoration:none;border-radius:8px;font-weight:600;">Read Reyeonk Toon EP.01 (Korean) →</a></p>
+	</div>
+
+	<div class="pz-section">
+		<h2>Why can my face look older after losing weight?</h2>
+		<div class="pz-text">
+			<p>When you lose weight, the fat in your face can shrink along with the rest of your body. Facial fat shapes the cheeks, temples and jawline, so less volume can make the cheeks look hollow and the face look sharper or more tired.</p>
+			<p>If skin firmness had already been declining, the skin can look looser over the smaller volume. That is why the same "looks older" can have different causes, and why the right treatment differs.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>How do I tell hollowing, sagging and skin texture apart?</h2>
+		<div class="pz-table">
+			<table><caption style="text-align:left;font-weight:600;padding:0 0 10px;">Types of facial change and treatments to discuss</caption>
+				<thead><tr><th>Type</th><th>What you may notice</th><th>Treatments to discuss</th><th>Guide</th></tr></thead>
+				<tbody>
+					<tr><td>Hollowing<br>(volume loss)</td><td>Cheeks, temples or jaw area look sunken; the face looks thinner</td><td>Fillers; Gouri, Juvelook, AestheFill, Sculptra</td><td><a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">Filler (Korean)</a></td></tr>
+					<tr><td>Sagging<br>(weakened support)</td><td>Jawline blurs; cheeks and mouth corners seem to drop</td><td>Ultrasound (Ultherapy Prime, Maxtri); radiofrequency (Thermage FLX, Density Noir)</td><td><a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy (Korean)</a><br><a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">Thermage FLX (Korean)</a></td></tr>
+					<tr><td>Skin texture and firmness</td><td>Rough surface, visible pores, less firmness</td><td>Microneedle radiofrequency (Potenza, Virtue RF); skin boosters (Rejuran, Gouri, Re2O, Rebive)</td><td><a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">Skin boosters (Korean)</a></td></tr>
+					</tbody>
+			</table>
+		</div>
+		<p class="pz-note">* The three types often occur together. A doctor should confirm the type, and the treatment is decided after a consultation.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>What treatments can I discuss for hollowing (volume loss)?</h2>
+		<div class="pz-text">
+			<p>If the cheeks, temples and area around the chin look sunken, lost volume is the core issue. Options include fillers to add volume where it is lacking, and collagen boosters such as Gouri, Juvelook, AestheFill and Sculptra, which are used to encourage collagen production.</p>
+			<p>Each product has its own ingredient and character. Gouri, for example, is a liquid polycaprolactone (PCL)-based collagen booster. Which product and method suit you depends on where and how much volume is lost, and your doctor decides after a consultation.</p>
+			<p>See the <a href="https://reyeonk.co.kr/filler" target="_blank" rel="noopener">filler guide</a> (Korean) for details.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>What treatments can I discuss for sagging (weakened support structure)?</h2>
+		<div class="pz-text">
+			<p>If the jawline is blurring or the cheeks seem to drop, the skin and the support structure beneath it need to be considered together. You can discuss ultrasound lifting (Ultherapy Prime, Maxtri) and radiofrequency lifting (Thermage FLX, Density Noir).</p>
+			<p>Each device delivers energy differently and at different depths, so shot counts alone cannot be compared. Planning has to match your skin thickness, degree of sagging and treatment area.</p>
+			<p>Device guides are on the <a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy page</a> and the <a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">Thermage FLX page</a> (Korean). A related article from Reyeonk Clinic:</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/en/blog/ulthermage-price-pain-sleep-anesthesia/">Ulthera vs Thermage: Price, Pain and Sleep Anesthesia Explained</a></h3><p>Compares ultrasound and radiofrequency lifting.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What treatments can I discuss for skin texture and firmness loss?</h2>
+		<div class="pz-text">
+			<p>If the main concern is rough surface texture and lost firmness rather than volume or sagging, you can discuss microneedle radiofrequency (Potenza, Virtue RF) and skin boosters (Rejuran, Gouri, Re2O, Rebive).</p>
+			<p>Microneedle radiofrequency is used for skin texture and pores. Skin boosters are used for texture, hydration and firmness depending on the product. Re2O uses acellular dermal matrix (hADM) and is considered for reduced skin texture and loss of firmness. Because ingredients and purposes differ, the product is chosen at the consultation.</p>
+			<p>See the <a href="https://reyeonk.co.kr/skin-booster" target="_blank" rel="noopener">skin booster guide</a> (Korean). A related article:</p>
+		</div>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/en/blog/re2o-vs-gouri-skinbooster-apgujeong/">RE2O vs Gouri Skinbooster: Ingredients, Effects and Duration Compared</a></h3><p>Explains how the two skin boosters differ.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>What if more than one type overlaps?</h2>
+		<div class="pz-text">
+			<p>After weight loss, hollowing, sagging and skin texture changes often appear together. Rather than fitting everything to one treatment, decide which concern stands out most, then plan the order and combination with your doctor.</p>
+			<p>Reyeonk Clinic has been treating patients since 2009, more than 17 years. Under our 1:1 dedicated-doctor system, Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim consult with you personally and then perform the treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Face changes after weight loss: FAQ</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Why does my face look older after losing weight?</h3>
+				<p>Weight loss can also reduce facial fat volume. If existing loss of skin firmness overlaps, the face can look more tired and older. It differs from person to person, so it is important to identify the cause first.</p>
+			</li>
+			<li>
+				<h3>How can I tell hollowing, sagging and skin texture loss apart?</h3>
+				<p>Hollowing means reduced volume that makes cheeks, temples or the jaw area look sunken. Sagging means the skin and its support structure have weakened and the contour looks lower. Skin texture loss means a rough surface and less firmness. The three often occur together, so a doctor's examination is the reliable way to tell them apart.</p>
+			</li>
+			<li>
+				<h3>Which treatments can I discuss if my cheeks look sunken?</h3>
+				<p>If volume loss is the main issue, you can discuss fillers and collagen boosters such as Gouri, Juvelook, AestheFill and Sculptra. The product and amount depend on the area and degree, and are decided with your doctor.</p>
+			</li>
+			<li>
+				<h3>Which treatments can I discuss for sagging?</h3>
+				<p>If sagging is the main issue, you can discuss ultrasound lifting (Ultherapy Prime, Maxtri) or radiofrequency lifting (Thermage FLX, Density Noir). The device is chosen by looking at skin thickness and the degree of sagging.</p>
+			</li>
+			<li>
+				<h3>Which treatments can I discuss for skin texture and lost firmness?</h3>
+				<p>You can discuss microneedle radiofrequency (Potenza, Virtue RF) and skin boosters (Rejuran, Gouri, Re2O, Rebive).</p>
+			</li>
+			<li>
+				<h3>Can I combine treatments if I have hollowing and sagging together?</h3>
+				<p>Types often overlap, so one treatment may not cover everything. Which concern comes first and how to order or combine treatments is decided at the consultation after your face is examined.</p>
+			</li>
+			<li>
+				<h3>How long do the results last?</h3>
+				<p>It depends on the treatment, the product, the area and your skin. Results and duration vary between individuals, so we cannot give a single figure. You can ask for the general guidance for a specific treatment at the consultation.</p>
+			</li>
+			<li>
+				<h3>Can I have a consultation only?</h3>
+				<p>Yes. A consultation only is welcome. There is no consultation fee, and you decide whether to go ahead after the consultation.</p>
+			</li>
+			<li>
+				<h3>Will the doctor consult and treat me personally?</h3>
+				<p>Reyeonk Clinic runs a 1:1 dedicated-doctor system. Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim consult with you personally and then perform the treatment.</p>
+			</li>
+			<li>
+				<h3>Where can I get face treatments after weight loss in Apgujeong?</h3>
+				<p>Reyeonk Clinic in Apgujeong Rodeo, Gangnam-gu, Seoul offers consultations and treatments including fillers, collagen boosters, ultrasound and radiofrequency lifting, and skin boosters.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">First find out the cause of the change in your face.</p>
+		<p class="pz-invite">If you are unsure whether hollowing, sagging or skin texture bothers you most, talk with a doctor at Reyeonk Clinic. A consultation only is welcome.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd>About a 5-minute walk from Exit 6 of Apgujeong Rodeo Station<br><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* This article is provided for general information. Treatment results, duration and side effects vary from person to person. Please decide on diagnosis and treatment through a consultation with a medical professional.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Why Does My Face Look Older After Losing Weight? Hollowing, Sagging and Skin Texture (Apgujeong, Seoul)",
+   "description": "Why a face can look older after weight loss, how to tell hollowing, sagging and skin texture apart, and which treatments to discuss for each. Reyeonk Clinic, Apgujeong, Seoul.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/face-aging-after-weight-loss/",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does my face look older after losing weight?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Weight loss can also reduce facial fat volume. If existing loss of skin firmness overlaps, the face can look more tired and older. It differs from person to person, so it is important to identify the cause first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I tell hollowing, sagging and skin texture loss apart?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hollowing means reduced volume that makes cheeks, temples or the jaw area look sunken. Sagging means the skin and its support structure have weakened and the contour looks lower. Skin texture loss means a rough surface and less firmness. The three often occur together, so a doctor's examination is the reliable way to tell them apart."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which treatments can I discuss if my cheeks look sunken?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If volume loss is the main issue, you can discuss fillers and collagen boosters such as Gouri, Juvelook, AestheFill and Sculptra. The product and amount depend on the area and degree, and are decided with your doctor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which treatments can I discuss for sagging?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If sagging is the main issue, you can discuss ultrasound lifting (Ultherapy Prime, Maxtri) or radiofrequency lifting (Thermage FLX, Density Noir). The device is chosen by looking at skin thickness and the degree of sagging."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which treatments can I discuss for skin texture and lost firmness?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can discuss microneedle radiofrequency (Potenza, Virtue RF) and skin boosters (Rejuran, Gouri, Re2O, Rebive)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I combine treatments if I have hollowing and sagging together?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Types often overlap, so one treatment may not cover everything. Which concern comes first and how to order or combine treatments is decided at the consultation after your face is examined."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long do the results last?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the treatment, the product, the area and your skin. Results and duration vary between individuals, so we cannot give a single figure. You can ask for the general guidance for a specific treatment at the consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have a consultation only?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A consultation only is welcome. There is no consultation fee, and you decide whether to go ahead after the consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the doctor consult and treat me personally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinic runs a 1:1 dedicated-doctor system. Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim consult with you personally and then perform the treatment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I get face treatments after weight loss in Apgujeong?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinic in Apgujeong Rodeo, Gangnam-gu, Seoul offers consultations and treatments including fillers, collagen boosters, ultrasound and radiofrequency lifting, and skin boosters."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
