@@ -1,0 +1,274 @@
+---js
+const permalink = "/ja/blog/eyethera-eyelid-lifting/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "まぶたのたるみと目もとの小じわに。アイセラで期待できることと難しいこと";
+const description = "まぶたが下がって目もとが重く見える方、目のまわりの小じわが気になる方へ。アイセラ（非手術の目もと超音波リフティング）の仕組み、施術構成、回復期間、効果の目安と研究の根拠をまとめました。";
+const date = "2026-12-28";
+const alternates = [
+	{ lang: "ko", url: "/blog/eyethera-eyelid-lifting/" },
+	{ lang: "en", url: "/en/blog/eyethera-eyelid-lifting/" },
+	{ lang: "ja", url: "/ja/blog/eyethera-eyelid-lifting/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eyethera-eyelid-lifting/" },
+	{ lang: "x-default", url: "/blog/eyethera-eyelid-lifting/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif JP", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans JP", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	line-break: strict; overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">まぶたが下がって目もとが重く見えるなら、アイセラで期待できることと難しいことを確認しましょう。</p>
+	<p class="pz-lead">アイセラ（目もとの超音波リフティング）の原理、構成、回復期間、効果の範囲、研究の根拠をまとめました。</p>
+	<p class="pz-byline" style="margin-top:12px;color:var(--pz-muted);font-size:0.9rem;">執筆：李枓瓒（イ・ドゥチャン）院長・崔賢浩（チェ・ヒョノ）院長／リヨンケイクリニック</p>
+
+	<div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:28px;">
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/2TOapq6bTbg" title="李枓瓒院長の解説動画1" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>李枓瓒院長の解説動画（1）</figcaption></figure>
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/85T_P4IF4j8" title="李枓瓒院長の解説動画2" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>李枓瓒院長の解説動画（2）</figcaption></figure>
+	</div>
+
+	<div class="pz-section">
+		<h2>こんなお悩みがあればご相談をおすすめします</h2>
+		<ul class="pz-list">
+			<li><h3>眉まわりが下がって目もとが重く見える場合</h3></li>
+			<li><h3>目のまわりの小じわが増えた場合</h3></li>
+			<li><h3>目のまわりの肌のハリが落ちた場合</h3></li>
+			<li><h3>手術をせずに目もとのハリを改善したい場合</h3></li>
+			<li><h3>まぶたの下垂が少しずつ進んでいる場合</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>まぶたが下がって視界が遮られるほどの場合は、非手術の施術だけでは改善に限界があることがあります。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>顔のウルセラと目もとの施術は何が違うのですか？</h2>
+		<div class="pz-text">
+			<p>顔のウルセラは、こめかみからあご先までを施術範囲とします。目のまわりの皮膚は顔の中で薄く、すぐ下に眼球があります。そのため目もとの施術では、目もと専用の基準で照射の深さとエネルギーを設定し、目を保護する処置を行ってから進めます。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>たるみと小じわは層が違います</h2>
+		<div class="pz-text">
+			<p>たるみと小じわは、問題が起きている層が異なるため、アプローチも変わります。カウンセリングで皮膚の状態と悩みの層を確認し、組み合わせを決めます。</p>
+		</div>
+		<ul class="pz-depth">
+			<li><span class="pz-layer">表面</span><h3>アイトックス</h3><p>表面の小じわや肌のきめの改善に役立ちます。</p></li>
+			<li><span class="pz-layer">真皮</span><h3>ビルチューアイ</h3><p>真皮層のハリの改善に役立ちます。</p></li>
+			<li><span class="pz-layer">深い層</span><h3>アイウルセラピプライム</h3><p>目のまわりの深い層のたるみ管理に用いられます。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>施術後の腫れ、痛み、回復期間はどのくらいですか？</h2>
+		<ul class="pz-list">
+			<li><h3>回復期間</h3><p>個人差がありますが、通常は1日程度とご案内しています。</p></li>
+			<li><h3>肌の反応とメイク</h3><p>施術直後は目のまわりが赤くなったり、少し腫れたりすることがあります。回復の度合いによっては翌日からメイクが可能な場合もあります。</p></li>
+			<li><h3>痛みへの配慮</h3><p>目もとは敏感で、顔より痛みを強く感じる方もいらっしゃいます。麻酔クリームを十分に塗ってから施術し、つらい場合は強度や順序を調整します。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>効果はいつ現れ、どのくらい続きますか？</h2>
+		<ul class="pz-list">
+			<li><h3>アイセラ（超音波リフティング）</h3><p>コラーゲンが生成される過程を経て、4〜12週間にわたって徐々に現れることがあります。持続の目安は6〜12か月です。</p></li>
+			<li><h3>アイトックス併用時（小じわ）</h3><p>2〜7日以内に変化が現れることがあります。持続の目安は3〜4か月です。</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>効果や持続期間には個人差があります。期待できる範囲は、カウンセリングで肌の状態を確認したうえでご案内します。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>研究はどのような結果を示していますか？</h2>
+		<ul class="pz-list">
+			<li><h3>Choi 他（2025）</h3><p>研究対象者において、超音波リフティング後に眉の位置が一時的に上がる傾向が見られ、当該研究では重篤な副作用は報告されていません。</p></li>
+			<li><h3>Amiri 他（2025）メタ解析</h3><p>研究対象者において、治療部位を確認しながら施術する超音波リフティングで、全般的な改善と満足度が報告され、痛みは中程度、安全性はおおむね良好でした。</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>上記の結果は研究対象者に限定されたものであり、すべての方に同じ結果を保証するものではありません。赤み、腫れ、痛みなどの反応は個人によって異なります。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>美容施術より先に受診が必要な場合</h2>
+		<div class="pz-text">
+			<p>まぶたが大きく下がって視界が遮られる場合や、眼瞼下垂などの疾患が疑われる場合は、美容施術を検討する前に眼科または専門医による精密な診断と治療が必要です。このような状態では、アイセラが外科的治療の代わりになることはできません。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>医療スタッフのご紹介</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>李枓瓒（イ・ドゥチャン）代表院長</h3>
+				<p>元 メイピュア医院・ジェイリン医院・ミミサム医院 院長。AestheFill APAC Expert（2026）、SHENB バーチャルRF Key Doctor、Restylane Kysse™ MASTER、SOMA（サーマジ）アドバンスコース修了。大韓レーザー皮膚毛髪学会・大韓美容整形レーザー医学会・大韓肥満美容学会 正会員、大韓フィラー学会 正会員。</p>
+			</li>
+			<li>
+				<h3>崔賢浩（チェ・ヒョノ）院長</h3>
+				<p>リヨンケイクリニック院長。レーザーや美容施術をご自身でカウンセリングし、施術します。大韓レーザー皮膚毛髪学会・大韓美容整形レーザー医学会・大韓肥満美容学会 正会員、大韓フィラー学会 準会員。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<div class="pz-contact">
+			<dl>
+				<dt>リヨンケイクリニック</dt>
+				<dd>ソウル特別市江南区彦州路172キル64<br>地下1階、3階、4階<br>狎鴎亭ロデオ駅6番出口から徒歩5分</dd>
+				<dt>電話</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:025585581">02-558-5581</a><button class="pz-copy" id="pz-copy" type="button">番号をコピー</button></dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">https://lin.ee/jeH3ee9</a></dd>
+				<dt>ウェブサイト</dt>
+				<dd><a href="https://reyeonk.co.kr/ja" target="_blank" rel="noopener">reyeonk.co.kr/ja</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">効果と持続期間は、個人の肌の状態によって異なる場合があります。施術後は一時的な赤み、腫れ、あざ、痛みなどが生じることがあります。決定する前に必ず医療スタッフと十分にご相談ください。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "Article",
+			"headline": "まぶたのたるみと目もとの小じわに。アイセラで期待できることと難しいこと",
+			"description": "アイセラ（非手術の目もと超音波リフティング）の仕組み、回復、効果の目安と研究。",
+			"datePublished": "2026-12-28T00:00:00+09:00",
+			"dateModified": "2026-12-28T00:00:00+09:00",
+			"inLanguage": "ja",
+			"mainEntityOfPage": "https://reyeonk2.com/ja/blog/eyethera-eyelid-lifting/",
+			"author": [
+				{ "@type": "Person", "name": "Lee Doochan" },
+				{ "@type": "Person", "name": "Choi Hyunho" }
+			],
+			"publisher": { "@type": "Organization", "name": "ReYeonK Clinic", "url": "https://reyeonk.co.kr" }
+		}
+	]
+}
+</script>

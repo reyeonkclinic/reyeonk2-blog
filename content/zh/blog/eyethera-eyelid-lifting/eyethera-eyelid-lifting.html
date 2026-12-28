@@ -1,0 +1,274 @@
+---js
+const permalink = "/zh/blog/eyethera-eyelid-lifting/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "眼睑下垂与眼周细纹，爱妍阿思拉能带来什么、不能带来什么";
+const description = "眼睑下垂、眼周显得沉重或眼周细纹困扰您？本文介绍非手术眼周超声提拉爱妍阿思拉的原理、方案构成、恢复时间、效果参考及研究依据。";
+const date = "2026-12-28";
+const alternates = [
+	{ lang: "ko", url: "/blog/eyethera-eyelid-lifting/" },
+	{ lang: "en", url: "/en/blog/eyethera-eyelid-lifting/" },
+	{ lang: "ja", url: "/ja/blog/eyethera-eyelid-lifting/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eyethera-eyelid-lifting/" },
+	{ lang: "x-default", url: "/blog/eyethera-eyelid-lifting/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+	--pz-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">眼睑下垂、眼周显得沉重？先来了解爱妍阿思拉（眼周超声提拉）能带来什么、不能带来什么。</p>
+	<p class="pz-lead">本文整理了爱妍阿思拉（非手术眼周超声提拉）的原理、方案构成、恢复时间、效果范围以及研究依据。</p>
+	<p class="pz-byline" style="margin-top:12px;color:var(--pz-muted);font-size:0.9rem;">撰写：李枓瓒院长、최현호院长／丽妍K医院</p>
+
+	<div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:28px;">
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/2TOapq6bTbg" title="李枓瓒院长讲解视频1" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>李枓瓒院长讲解视频（1）</figcaption></figure>
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/85T_P4IF4j8" title="李枓瓒院长讲解视频2" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>李枓瓒院长讲解视频（2）</figcaption></figure>
+	</div>
+
+	<div class="pz-section">
+		<h2>以下情况可以考虑咨询</h2>
+		<ul class="pz-list">
+			<li><h3>眉毛下垂，眼睛显得疲惫</h3></li>
+			<li><h3>眼周细纹增多</h3></li>
+			<li><h3>眼周皮肤弹性下降</h3></li>
+			<li><h3>希望不做手术改善眼周弹性</h3></li>
+			<li><h3>眼睑下垂正在逐渐加重</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>如果眼睑下垂已经影响视线，仅靠非手术治疗的改善可能有限。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>眼周治疗与面部新拉提有什么不同？</h2>
+		<div class="pz-text">
+			<p>面部新拉提的范围是从太阳穴到下巴。眼周皮肤比面部更薄，且正下方就是眼球，因此眼周治疗需要使用专为眼部设定的深度和能量，并在治疗前做好眼球保护。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>下垂与细纹位于不同的层次</h2>
+		<div class="pz-text">
+			<p>下垂和细纹的成因位于不同的层次，因此处理方式也不同。咨询时会先确认皮肤状态和问题所在的层次，再决定如何组合方案。</p>
+		</div>
+		<ul class="pz-depth">
+			<li><span class="pz-layer">表层</span><h3>眼部肉毒素</h3><p>有助于改善表层细纹和肤质。</p></li>
+			<li><span class="pz-layer">真皮层</span><h3>Virtue Eye</h3><p>有助于改善真皮层的弹性。</p></li>
+			<li><span class="pz-layer">深层</span><h3>眼部新拉提 Prime</h3><p>用于管理眼周深层组织的下垂。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>术后肿胀、疼痛与恢复时间</h2>
+		<ul class="pz-list">
+			<li><h3>恢复时间</h3><p>因人而异，一般说明为约一天。</p></li>
+			<li><h3>皮肤反应与化妆</h3><p>治疗后眼周可能出现泛红或轻微肿胀。视恢复情况，部分人次日即可化妆。</p></li>
+			<li><h3>疼痛管理</h3><p>眼周皮肤敏感，有人会比面部感到更明显的疼痛。治疗前会充分涂抹麻醉霜，如果不适感较强，会调整强度和顺序。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>效果何时显现，能维持多久？</h2>
+		<ul class="pz-list">
+			<li><h3>爱妍阿思拉（超声提拉）</h3><p>随着胶原蛋白生成，通常在4至12周内逐步显现。参考维持时间为6至12个月。</p></li>
+			<li><h3>与眼部肉毒素同时进行（细纹）</h3><p>可能在2至7天内开始出现变化。参考维持时间为3至4个月。</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>效果和维持时间因人而异。可期待的范围会在咨询时结合皮肤状态为您说明。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>研究结果显示了什么？</h2>
+		<ul class="pz-list">
+			<li><h3>Choi 等（2025）</h3><p>在研究对象中，超声提拉后眉毛位置出现暂时上升的趋势，该研究未报告严重不良反应。</p></li>
+			<li><h3>Amiri 等（2025）荟萃分析</h3><p>在研究对象中，边确认治疗部位边施术的超声提拉显示出整体改善和满意度提升，疼痛为中等程度，安全性总体良好。</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>以上结果仅限于研究对象，并不保证每个人都能获得相同结果。泛红、肿胀、疼痛等反应因人而异。</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>出现以下情况应先就医</h2>
+		<div class="pz-text">
+			<p>如果眼睑下垂已严重到影响视线，或怀疑存在眼睑下垂等疾病，应先由眼科或专科医生进行精密检查和诊疗，再考虑美容治疗。在这种情况下，爱妍阿思拉无法替代手术治疗。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>医护团队介绍</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>李枓瓒 代表院长</h3>
+				<p>曾任 Mayfure 医院、Jaylin 医院、Mimisum 医院院长。AestheFill APAC Expert（2026）、SHENB 虚拟RF Key Doctor、Restylane Kysse™ MASTER、SOMA（Thermage）高级课程结业。韩国激光皮肤毛发学会、韩国美容整形激光医学会、韩国肥胖美容学会正式会员，韩国填充学会正式会员。</p>
+			</li>
+			<li>
+				<h3>최현호 院长</h3>
+				<p>丽妍K医院院长。亲自为患者进行激光及美容治疗的咨询和施术。韩国激光皮肤毛发学会、韩国美容整形激光医学会、韩国肥胖美容学会正式会员，韩国填充学会准会员。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街64号<br>地下1层、3层、4层<br>压鸥亭罗德奥站6号出口步行约5分钟</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:025585581">02-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>微信</dt>
+				<dd>chinareyeonk</dd>
+				<dt>网站</dt>
+				<dd><a href="https://reyeonk.co.kr/zh" target="_blank" rel="noopener">reyeonk.co.kr/zh</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">效果和维持时间因个人皮肤状况而异。治疗后可能出现暂时的泛红、肿胀、淤青或疼痛。请在决定前与医护人员充分沟通。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "Article",
+			"headline": "眼睑下垂与眼周细纹，爱妍阿思拉能带来什么、不能带来什么",
+			"description": "非手术眼周超声提拉爱妍阿思拉的原理、恢复、效果参考与研究依据。",
+			"datePublished": "2026-12-28T00:00:00+09:00",
+			"dateModified": "2026-12-28T00:00:00+09:00",
+			"inLanguage": "zh-Hans",
+			"mainEntityOfPage": "https://reyeonk2.com/zh/blog/eyethera-eyelid-lifting/",
+			"author": [
+				{ "@type": "Person", "name": "Lee Doochan" },
+				{ "@type": "Person", "name": "Choi Hyunho" }
+			],
+			"publisher": { "@type": "Organization", "name": "ReYeonK Clinic", "url": "https://reyeonk.co.kr" }
+		}
+	]
+}
+</script>

@@ -1,0 +1,274 @@
+---js
+const permalink = "/en/blog/eyethera-eyelid-lifting/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "EyeThera: What It Can and Cannot Do for Drooping Eyelids and Eye-Area Lines";
+const description = "For drooping eyelids, heavy-looking eyes or fine lines around the eyes, this guide covers how EyeThera (non-surgical eye ultrasound lifting) works, its treatment structure, recovery, expected timing and the research behind it.";
+const date = "2026-12-28";
+const alternates = [
+	{ lang: "ko", url: "/blog/eyethera-eyelid-lifting/" },
+	{ lang: "en", url: "/en/blog/eyethera-eyelid-lifting/" },
+	{ lang: "ja", url: "/ja/blog/eyethera-eyelid-lifting/" },
+	{ lang: "zh-Hans", url: "/zh/blog/eyethera-eyelid-lifting/" },
+	{ lang: "x-default", url: "/blog/eyethera-eyelid-lifting/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">If your eyelids have dropped and your eyes look heavy, here is what EyeThera can and cannot do.</p>
+	<p class="pz-lead">A guide to the principles, structure, recovery and research behind EyeThera, our non-surgical eye ultrasound lifting programme.</p>
+	<p class="pz-byline" style="margin-top:12px;color:var(--pz-muted);font-size:0.9rem;">Written by Dr. Lee Doochan and Dr. Choi Hyunho, ReYeonK Clinic</p>
+
+	<div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:28px;">
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/2TOapq6bTbg" title="Video by Dr. Lee Doochan 1" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>Video by Dr. Lee Doochan (1)</figcaption></figure>
+<figure class="pz-vid" style="max-width:22rem"><iframe src="https://www.youtube.com/embed/85T_P4IF4j8" title="Video by Dr. Lee Doochan 2" style="display:block;width:100%;aspect-ratio:9/16;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe><figcaption>Video by Dr. Lee Doochan (2)</figcaption></figure>
+	</div>
+
+	<div class="pz-section">
+		<h2>Who might consider a consultation</h2>
+		<ul class="pz-list">
+			<li><h3>Brows that have dropped and make the eyes look tired</h3></li>
+			<li><h3>More fine lines around the eyes</h3></li>
+			<li><h3>Less firmness in the skin around the eyes</h3></li>
+			<li><h3>Those who want to improve the eye area without surgery</h3></li>
+			<li><h3>Eyelid drooping that is slowly progressing</h3></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>If the eyelids droop enough to block your vision, non-surgical treatment alone may have limited results.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>How eye treatment differs from face Ultherapy</h2>
+		<div class="pz-text">
+			<p>Face Ultherapy covers the area from the temples to under the chin. The skin around the eyes is thinner and sits directly over the eyeball, so eye treatment uses settings made for that area, with the eye protected before treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Sagging and fine lines sit in different layers</h2>
+		<div class="pz-text">
+			<p>Sagging and fine lines have different causes in different layers, so each is treated differently. A consultation is used to decide how the layers are combined.</p>
+		</div>
+		<ul class="pz-depth">
+			<li><span class="pz-layer">Surface</span><h3>Eye Botox</h3><p>Helps soften fine lines and surface texture.</p></li>
+			<li><span class="pz-layer">Dermis</span><h3>Virtue Eye</h3><p>Helps improve firmness in the dermal layer.</p></li>
+			<li><span class="pz-layer">Deep layer</span><h3>Eye Ultherapy Prime</h3><p>Used for sagging in the deeper tissue around the eyes.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Swelling and recovery</h2>
+		<ul class="pz-list">
+			<li><h3>Recovery time</h3><p>Usually about one day, though this varies from person to person.</p></li>
+			<li><h3>Skin reaction and makeup</h3><p>Redness or mild swelling may appear right after treatment. Makeup is often possible from the next day, depending on recovery.</p></li>
+			<li><h3>Pain management</h3><p>The eye area is sensitive, and some people feel more pain than on the face. Anaesthetic cream is applied before treatment, and the intensity or order is adjusted if the discomfort is too strong.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>When results appear and how long they last</h2>
+		<ul class="pz-list">
+			<li><h3>EyeThera (ultrasound lifting)</h3><p>Results can appear gradually over 4 to 12 weeks as collagen builds. The usual guide is 6 to 12 months.</p></li>
+			<li><h3>With Eye Botox (fine lines)</h3><p>Changes may appear within 2 to 7 days. The usual guide is 3 to 4 months.</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>Results and duration vary between individuals. Expected outcomes are discussed after your skin is examined in consultation.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>What the research shows</h2>
+		<ul class="pz-list">
+			<li><h3>Choi et al. (2025)</h3><p>In study participants, ultrasound lifting temporarily raised the eyebrow position. The study reported no serious adverse reactions.</p></li>
+			<li><h3>Amiri et al. (2025) meta-analysis</h3><p>In study participants, ultrasound lifting with visualisation showed overall improvement and satisfaction, with moderate pain and generally good safety.</p></li>
+		</ul>
+		<div class="pz-text" style="margin-top:20px"><p>These results apply to the study populations only and do not guarantee the same outcome for everyone. Redness, swelling and pain can differ from person to person.</p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>See a doctor first if</h2>
+		<div class="pz-text">
+			<p>If your eyelids droop enough to block your vision, or if a condition such as blepharoptosis is suspected, a specialist examination with an ophthalmologist or qualified doctor should come before any cosmetic treatment. In such cases, EyeThera cannot replace surgical treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>About the doctors</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>Dr. Lee Doochan, Chief Director</h3>
+				<p>Former director of Mayfure Clinic, Jaylin Clinic and Mimisum Clinic. AestheFill APAC Expert (2026), SHENB Virtue RF Key Doctor, Restylane Kysse™ Master, SOMA (Thermage) Advanced Training. Full member of the Korean Society of Laser Skin, Hair and Aesthetic Medicine, the Korean Society for Laser Aesthetic Medicine, and the Korean Society for Obesity Aesthetic Medicine; full member of the Korean Society of Filler.</p>
+			</li>
+			<li>
+				<h3>Dr. Choi Hyunho, Director</h3>
+				<p>Director at ReYeonK Clinic. Personally consults on and performs laser and aesthetic treatments. Full member of the Korean Society of Laser Skin, Hair and Aesthetic Medicine, the Korean Society for Laser Aesthetic Medicine, and the Korean Society for Obesity Aesthetic Medicine; associate member of the Korean Society of Filler.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<div class="pz-contact">
+			<dl>
+				<dt>ReYeonK Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul<br>B1, 3rd and 4th floors<br>5 minutes' walk from Exit 6, Apgujeong Rodeo Station</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:025585581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">https://wa.me/8225585581</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr/en" target="_blank" rel="noopener">reyeonk.co.kr/en</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">Results and duration vary between individuals. Temporary redness, swelling, bruising or pain may occur after treatment. Please consult your medical team thoroughly before deciding.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "Article",
+			"headline": "EyeThera: What It Can and Cannot Do for Drooping Eyelids and Eye-Area Lines",
+			"description": "Guide to EyeThera non-surgical eye ultrasound lifting: how it works, recovery, expected timing and research.",
+			"datePublished": "2026-12-28T00:00:00+09:00",
+			"dateModified": "2026-12-28T00:00:00+09:00",
+			"inLanguage": "en",
+			"mainEntityOfPage": "https://reyeonk2.com/en/blog/eyethera-eyelid-lifting/",
+			"author": [
+				{ "@type": "Person", "name": "Lee Doochan" },
+				{ "@type": "Person", "name": "Choi Hyunho" }
+			],
+			"publisher": { "@type": "Organization", "name": "ReYeonK Clinic", "url": "https://reyeonk.co.kr" }
+		}
+	]
+}
+</script>
