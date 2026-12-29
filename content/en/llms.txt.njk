@@ -23,6 +23,11 @@ eleventyExcludeFromCollections: true
 {%- endfor %}
 {%- endif %}
 
+## Columns
+{% for post in collections.posts_en | reverse %}
+- [{{ post.data.title }}]({{ post.url | htmlBaseUrl(metadata.url) }}): {{ post.data.description }}
+{%- endfor %}
+
 ## Links
 - [Home](https://reyeonk2.com/en/)
 - [Korean version](https://reyeonk2.com/llms.txt)

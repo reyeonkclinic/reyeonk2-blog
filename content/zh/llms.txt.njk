@@ -55,3 +55,8 @@ eleventyExcludeFromCollections: true
 - [Medical Team](https://reyeonk2.com/zh/doctors/): 대표원장·원장 약력과 진료 분야 (중국어)
 - [Location](https://reyeonk2.com/zh/location/): 진료시간, 압구정로데오역 오시는 길, 전화 안내 (중국어)
 - WeChat: chinareyeonk (official consultation and booking)
+
+## 专栏
+{% for post in collections.posts_zh | reverse %}
+- [{{ post.data.title }}]({{ post.url | htmlBaseUrl(metadata.url) }}): {{ post.data.description }}
+{%- endfor %}

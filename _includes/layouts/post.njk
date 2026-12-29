@@ -43,6 +43,23 @@ layout: layouts/base.njk
 {%- endif %}
 {%- endif %}
 
+{%- if '"@type": "Article"' not in content and '"BlogPosting"' not in content %}
+<script type="application/ld+json" eleventy:ignore>
+{
+	"@context": "https://schema.org",
+	"@type": "BlogPosting",
+	"headline": {{ title | dump | safe }},
+	"description": {{ description | default(title) | dump | safe }},
+	"inLanguage": {{ (lang or "ko") | dump | safe }},
+	"datePublished": "{{ page.date | htmlDateString }}",
+	"dateModified": "{{ modifiedDate | htmlDateString }}",
+	"author": { "@type": "Person", "name": {{ (byline or metadata.title) | dump | safe }} },
+	"publisher": { "@id": "https://reyeonk2.com/#clinic" },
+	"mainEntityOfPage": { "@type": "WebPage", "@id": "{{ page.url | htmlBaseUrl(metadata.url) }}" },
+	"image": "https://reyeonk2.com/img/og/default.jpg"
+}
+</script>
+{%- endif %}
 {%- if "BreadcrumbList" not in content %}
 <script type="application/ld+json" eleventy:ignore>
 {
