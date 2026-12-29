@@ -1,0 +1,435 @@
+---js
+const permalink = "/zh/blog/ulthera-thermage-density-comparison/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "超声刀、热玛吉、Density的区别与提拉选择标准（压鸥亭丽妍K医院）";
+const description = "对比超声刀（超声波）与热玛吉、Density（射频）的作用深度、疼痛和维持时间，并按皮肤厚度和紧致度说明提拉的选择标准。压鸥亭丽妍K医院整理。";
+const date = "2026-12-29";
+const alternates = [
+	{ lang: "ko", url: "/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "en", url: "/en/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "ja", url: "/ja/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "zh-Hans", url: "/zh/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "x-default", url: "/blog/ulthera-thermage-density-comparison/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+	--pz-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">超声刀、热玛吉、Density，哪一种适合我？</p>
+	<p class="pz-lead">三者都以非手术方式改善皮肤紧致，但使用的能量和到达的深度不同。比起品牌名称和发数，更应先确认想要治疗的层次，以及自己的皮肤厚度和面部脂肪量。压鸥亭丽妍K医院整理了三者的区别和选择标准。</p>
+
+	<div class="pz-summary">
+		<strong>要点</strong>
+		<ul><li><b>超声刀（超声波，HIFU）：</b>作用于真皮下层到筋膜层（SMAS），用于松弛的轮廓和较深层。</li><li><b>热玛吉FLX、Density（射频，RF）：</b>作用于真皮层的胶原蛋白密度、肤质和表面紧致度。</li><li><b>选择标准：</b>不是设备名称，而是<b>自己的皮肤厚度、面部脂肪量和松弛的深度</b>。困扰较复杂时，常会咨询两类设备的联合方案。</li><li><b>丽妍K医院：</b>由专属医生亲自咨询和治疗，并按部位设计发数和深度。</li></ul>
+	</div>
+	<p class="pz-note">作者：压鸥亭丽妍K医院 · 项目介绍（韩语）：<a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">超声刀</a> · <a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">热玛吉FLX</a></p>
+
+	<div class="pz-section">
+		<h2>1. 超声刀 vs 热玛吉 vs Density 一览对比</h2>
+		<div class="pz-text">
+			<p>三者都是非手术的紧致提拉设备，但能量来源和主要作用层次有明显差异。</p>
+		</div>
+		<div class="pz-table" style="margin-top:20px;">
+			<table><caption style="text-align:left;font-weight:600;padding:0 0 10px;">超声刀、热玛吉FLX、Density对比表</caption>
+				<thead><tr><th>对比项目</th><th>超声刀</th><th>热玛吉FLX</th><th>Density</th></tr></thead>
+				<tbody>
+					<tr><td><b>能量来源</b></td><td>高强度聚焦超声波（HIFU）</td><td>单极射频</td><td>单极＋双极射频，5级冷却系统</td></tr>
+					<tr><td><b>主要作用层</b></td><td>真皮下层～筋膜层（SMAS），约1.5～4.5mm</td><td>整个真皮层</td><td>浅层～较深的真皮层</td></tr>
+					<tr><td><b>主要目的</b></td><td>松弛的轮廓、较深层提拉</td><td>胶原蛋白重塑、皮肤密度与紧致</td><td>皮肤紧致、肤质</td></tr>
+					<tr><td><b>疼痛类型</b></td><td>酸胀、带刺麻感的神经痛样刺激</td><td>灼热感</td><td>比热玛吉相对较轻</td></tr>
+					<tr><td><b>常考虑的情况</b></td><td>轮廓下垂、松弛较深</td><td>皮肤变薄、表面紧致度下降</td><td>第一次做射频，或想同时改善肤质和紧致</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">※ 效果和疼痛因人而异，适合哪种设备需在诊察后决定。Density包含第二代Density Noir。</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. 按皮肤厚度和紧致度，应该考虑什么？</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>轮廓下垂、松弛较深时</h3>
+				<p>皮肤下方的筋膜层（SMAS）减弱时，首先考虑向较深层传递能量的超声提拉（超声刀）。</p>
+				<span class="pz-tag">以超声刀为主</span>
+			</li>
+			<li>
+				<h3>皮肤变薄、表面紧致度和肤质下降时</h3>
+				<p>作用于真皮层胶原蛋白密度的射频提拉（热玛吉FLX、Density）作用更大。</p>
+				<span class="pz-tag">以热玛吉·Density为主</span>
+			</li>
+			<li>
+				<h3>松弛和肤质下降同时存在时</h3>
+				<p>会咨询同时处理较深层和真皮层的联合方案。丽妍K医院介绍表面紧致、内部提拉的复合提拉。</p>
+				<span class="pz-tag">联合方案</span>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. 脸颊没有什么肉的脸也可以做提拉吗？</h2>
+		<div class="pz-text">
+			<p>脸颊肉较少的脸，需要设计成能量不会过度集中在脂肪层。特别是超声刀，要精细调节发数、深度探头（1.5mm、3.0mm、4.5mm等）和能量，或以射频为主的紧致改善来进行。</p>
+			<p>Density不会影响脂肪，因此对脸颊凹陷的担心相对较小，但能量和发数仍会在咨询后按面部状态调整。</p>
+		</div>
+		<div style="margin-top:20px;max-width:22rem;"><div style="position:relative;aspect-ratio:9/16;"><iframe src="https://www.youtube.com/embed/o6AqPhagKFY" title="脸颊肉少的脸的提拉设计 | 丽妍K医院" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="pz-note"><a href="https://youtube.com/shorts/o6AqPhagKFY" target="_blank" rel="noopener">在YouTube Shorts观看</a></p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. 可以在同一天一起做吗？</h2>
+		<div class="pz-text">
+			<p>根据皮肤状态和疼痛敏感度，可以在同一天进行。一般会考虑先用超声波（超声刀）处理较深层，再用射频（热玛吉、Density）加强真皮层的顺序。</p>
+			<p>丽妍K医院对全脸介绍超声刀Prime 600发加热玛吉FLX 600发的方案，旨在同时处理表层与较深层。最终方案在咨询中确定。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. 疼痛和麻醉怎么选择？</h2>
+		<div class="pz-text">
+			<p>非睡眠方式可以与医生交流并调节强度，在效果上更有利。但疼痛敏感者因动作可能使能量集中在一处，有烫伤风险，因此会咨询睡眠麻醉。</p>
+			<p>一般超声刀、热玛吉300发以下可用表面麻醉膏，400发以上建议睡眠麻醉。600发以上疼痛会持续，疼痛敏感者会建议睡眠麻醉。</p>
+			<p>睡眠麻醉只在具备安全设备的手术室进行，并确认血氧饱和度等。需要预约手术室并确认服用药物，因此很难当天进行睡眠麻醉，预约时请提前告知。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>6. 效果什么时候出现？多久做一次？</h2>
+		<div class="pz-text">
+			<p>射频在较早阶段就可能感到紧致，超声波和射频都会在胶原蛋白再生的第1～3个月变化更明显。</p>
+			<p>维持时间因生活习惯和衰老速度而差异很大。通常每6个月至1年检查一次，推荐周期按皮肤状态以一年为单位建议。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>7. 丽妍K医院如何进行？</h2>
+		<ul class="pz-list">
+			<li><h3>1:1专属医生制</h3><p>崔炫浩院长、李枓瓒院长、金鉉秀院长亲自负责咨询、治疗和后续观察。</p></li>
+			<li><h3>当面拆封正品探头，个性化设计</h3><p>治疗前当面拆封正品探头，并边看实时超声图像边调整各部位的发数和能量。</p></li>
+			<li><h3>2009年开业，17年以上经验</h3><p>基于长期的提拉经验和大量病例进行治疗。</p></li>
+		</ul>
+		<p class="pz-note">各设备的详细文章请见下方：</p>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/zh/blog/density-thermage-serf-difference/">Density、热玛吉、SERF的区别</a></h3><p>对比三种射频设备。</p></li>
+			<li><h3><a href="/zh/blog/thermage-flx-600-shots/">热玛吉FLX 600发</a></h3><p>说明热玛吉发数的设计方式。</p></li>
+			<li><h3><a href="/zh/blog/ulthermage-price-pain-sleep-anesthesia/">超声刀＋热玛吉：疼痛与睡眠麻醉</a></h3><p>介绍联合治疗的疼痛与麻醉选择。</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>超声刀、热玛吉、Density常见问题</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>超声刀、热玛吉、Density最大的区别是什么？</h3>
+				<p>超声刀用高强度聚焦超声波（HIFU）在真皮下层到筋膜层（SMAS）形成热凝固点，帮助改善轮廓；热玛吉FLX将单极射频均匀传递到真皮层，帮助胶原蛋白重塑和皮肤密度改善；Density结合单极与双极射频和5级冷却系统，帮助改善紧致度和肤质。核心区别是能量来源和到达的深度。</p>
+			</li>
+			<li>
+				<h3>超声刀可以和热玛吉、Density在同一天做吗？</h3>
+				<p>根据皮肤状态和疼痛敏感度，可以在同一天进行。一般会考虑先用超声波（超声刀）处理较深层，再用射频（热玛吉、Density）加强真皮层的顺序。是否适合需与医生咨询后决定。</p>
+			</li>
+			<li>
+				<h3>松弛严重时，先考虑超声刀还是热玛吉？</h3>
+				<p>轮廓下垂、松弛到筋膜层（SMAS）时，先考虑超声提拉（超声刀）；皮肤变薄、表面紧致度和密度下降时，射频（热玛吉、Density）作用更大。两者都有时，会咨询联合方案。</p>
+			</li>
+			<li>
+				<h3>脸颊没有什么肉的脸也可以做提拉吗？</h3>
+				<p>脸颊肉较少的脸，需要设计成能量不会过度集中在脂肪层。特别是超声刀，要精细调节发数、深度探头（1.5mm、3.0mm、4.5mm等）和能量，或以射频为主的紧致改善来进行。Density不会影响脂肪，因此对脸颊凹陷的担心相对较小。</p>
+			</li>
+			<li>
+				<h3>疼痛有什么区别？</h3>
+				<p>超声刀越接近骨头越有酸胀、带刺麻感的神经痛样刺激，热玛吉FLX因热量在真皮层累积而有灼热感的人较多，Density一般比热玛吉疼痛较轻。疼痛因人而异。非睡眠方式可以与医生交流调节强度，疼痛敏感者可咨询睡眠麻醉。</p>
+			</li>
+			<li>
+				<h3>治疗后可以马上正常生活和洗脸吗？</h3>
+				<p>多数情况下治疗后不久可以轻柔洗脸和化妆。当天皮肤仍有热感，请用温水洗脸，约一周内建议减少使用刺激性的功能性护肤品。</p>
+			</li>
+			<li>
+				<h3>效果什么时候出现？能维持多久？</h3>
+				<p>射频在较早阶段就可能感到紧致，超声波和射频都会在胶原蛋白再生的第1～3个月变化更明显。维持时间因生活习惯和衰老速度而差异很大，通常每6个月至1年检查一次，推荐周期按皮肤状态以一年为单位建议。</p>
+			</li>
+			<li>
+				<h3>只咨询也可以吗？</h3>
+				<p>可以。只咨询也欢迎。没有咨询费，是否治疗在咨询后自行决定。</p>
+			</li>
+			<li>
+				<h3>是院长亲自咨询并治疗吗？</h3>
+				<p>丽妍K医院实行1:1专属医生制。崔炫浩院长、李枓瓒院长、金鉉秀院长会亲自咨询后再进行治疗。</p>
+			</li>
+			<li>
+				<h3>在压鸥亭哪里可以咨询超声刀、热玛吉、Density？</h3>
+				<p>位于首尔江南区压鸥亭罗德奥的丽妍K医院提供超声刀、热玛吉FLX、Density（包括第二代Density Noir）的咨询和治疗。医院自2009年开业，已诊疗17年以上。</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">比起设备名称，先确认自己皮肤的层次和厚度。</p>
+		<p class="pz-invite">请与医生交流松弛的深度和皮肤厚度，获得适合您的提拉设计。只咨询也欢迎。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院（Reyeonk Clinic）</dt>
+				<dd>首尔特别市江南区彦州路172街64号 Reyeonk大楼<br>B1·3F·4F</dd>
+				<dt>电话</dt>
+				<dd><a href="tel:+82-2-558-5581">+82-2-558-5581</a></dd>
+				<dt>微信（WeChat）</dt>
+				<dd>chinareyeonk</dd>
+				<dt>官方网站</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> （韩语）</dd>
+				<dt>诊疗时间</dt>
+				<dd>周一、周二、周四 10:00–20:00<br>周五 10:00–19:00<br>周六 10:00–15:00<br>周三、周日及公共假日休诊</dd>
+				<dt>交通</dt>
+				<dd>压鸥亭罗德奥站6号出口步行约5分钟<br><a href="/zh/location/">查看交通指南</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文以提供一般信息为目的。治疗效果、维持时间和副作用因人而异。是否诊断和施术，请通过与医疗团队的咨询来决定。</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "超声刀、热玛吉、Density的区别与提拉选择标准（压鸥亭丽妍K医院）",
+   "description": "对比超声刀（超声波）与热玛吉、Density（射频）的作用深度、疼痛和维持时间，并按皮肤厚度和紧致度说明提拉的选择标准。压鸥亭丽妍K医院整理。",
+   "datePublished": "2026-12-29T00:00:00+09:00",
+   "dateModified": "2026-12-29T00:00:00+09:00",
+   "inLanguage": "zh-Hans",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/zh/blog/ulthera-thermage-density-comparison/",
+   "about": [
+    "超声刀",
+    "热玛吉FLX",
+    "Density",
+    "提拉选择标准",
+    "压鸥亭皮肤科"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "超声刀、热玛吉、Density最大的区别是什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "超声刀用高强度聚焦超声波（HIFU）在真皮下层到筋膜层（SMAS）形成热凝固点，帮助改善轮廓；热玛吉FLX将单极射频均匀传递到真皮层，帮助胶原蛋白重塑和皮肤密度改善；Density结合单极与双极射频和5级冷却系统，帮助改善紧致度和肤质。核心区别是能量来源和到达的深度。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "超声刀可以和热玛吉、Density在同一天做吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "根据皮肤状态和疼痛敏感度，可以在同一天进行。一般会考虑先用超声波（超声刀）处理较深层，再用射频（热玛吉、Density）加强真皮层的顺序。是否适合需与医生咨询后决定。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "松弛严重时，先考虑超声刀还是热玛吉？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "轮廓下垂、松弛到筋膜层（SMAS）时，先考虑超声提拉（超声刀）；皮肤变薄、表面紧致度和密度下降时，射频（热玛吉、Density）作用更大。两者都有时，会咨询联合方案。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "脸颊没有什么肉的脸也可以做提拉吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "脸颊肉较少的脸，需要设计成能量不会过度集中在脂肪层。特别是超声刀，要精细调节发数、深度探头（1.5mm、3.0mm、4.5mm等）和能量，或以射频为主的紧致改善来进行。Density不会影响脂肪，因此对脸颊凹陷的担心相对较小。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "疼痛有什么区别？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "超声刀越接近骨头越有酸胀、带刺麻感的神经痛样刺激，热玛吉FLX因热量在真皮层累积而有灼热感的人较多，Density一般比热玛吉疼痛较轻。疼痛因人而异。非睡眠方式可以与医生交流调节强度，疼痛敏感者可咨询睡眠麻醉。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "治疗后可以马上正常生活和洗脸吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "多数情况下治疗后不久可以轻柔洗脸和化妆。当天皮肤仍有热感，请用温水洗脸，约一周内建议减少使用刺激性的功能性护肤品。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "效果什么时候出现？能维持多久？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "射频在较早阶段就可能感到紧致，超声波和射频都会在胶原蛋白再生的第1～3个月变化更明显。维持时间因生活习惯和衰老速度而差异很大，通常每6个月至1年检查一次，推荐周期按皮肤状态以一年为单位建议。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "只咨询也可以吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。只咨询也欢迎。没有咨询费，是否治疗在咨询后自行决定。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "是院长亲自咨询并治疗吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "丽妍K医院实行1:1专属医生制。崔炫浩院长、李枓瓒院长、金鉉秀院长会亲自咨询后再进行治疗。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "在压鸥亭哪里可以咨询超声刀、热玛吉、Density？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "位于首尔江南区压鸥亭罗德奥的丽妍K医院提供超声刀、热玛吉FLX、Density（包括第二代Density Noir）的咨询和治疗。医院自2009年开业，已诊疗17年以上。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

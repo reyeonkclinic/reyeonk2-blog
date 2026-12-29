@@ -1,0 +1,435 @@
+---js
+const permalink = "/en/blog/ulthera-thermage-density-comparison/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Ultherapy vs Thermage vs Density: Differences and How to Choose a Lift (Apgujeong, Seoul)";
+const description = "Compare Ultherapy (ultrasound) with Thermage and Density (radiofrequency): depth, pain and how long results last, plus how to choose by skin thickness and firmness. Reyeonk Clinic, Apgujeong, Seoul.";
+const date = "2026-12-29";
+const alternates = [
+	{ lang: "ko", url: "/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "en", url: "/en/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "ja", url: "/ja/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "zh-Hans", url: "/zh/blog/ulthera-thermage-density-comparison/" },
+	{ lang: "x-default", url: "/blog/ulthera-thermage-density-comparison/" }
+];
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:wght@500;700&display=swap">
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	overflow-wrap: break-word;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+
+.pz-bullets { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 36rem; }
+.pz-subhead { font-size: 1.1rem; margin: 28px 0 14px; }
+.pz-short { max-width: 22rem; margin: 28px 0 0; }
+.pz-short-box { position: relative; aspect-ratio: 9 / 16; background: var(--pz-accent-soft); }
+.pz-short-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pz-title { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.35; text-wrap: balance; margin: 0 0 8px; }
+.pz-byline { color: var(--pz-muted, #5A6B68); font-size: 0.92rem; margin: 0 0 20px; }
+.pz-bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 36rem; }
+.pz-related a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">Ultherapy, Thermage or Density: which one suits me?</p>
+	<p class="pz-lead">All three aim to firm the skin without surgery, but they use different energy and reach different depths. Before comparing brand names or shot counts, check which layer you want to treat and how thick your skin and facial fat are. Reyeonk Clinic in Apgujeong explains the differences and how to choose.</p>
+
+	<div class="pz-summary">
+		<strong>KEY POINTS</strong>
+		<ul><li><b>Ultherapy (ultrasound, HIFU):</b> works from the lower dermis down to the SMAS (fascia) layer and addresses a sagging contour and deeper layers.</li><li><b>Thermage FLX and Density (radiofrequency, RF):</b> work on dermal collagen density, skin texture and surface firmness.</li><li><b>How to choose:</b> not by device name, but by <b>your skin thickness, facial fat and the depth of the sagging</b>. For mixed concerns, a combined plan with both types is often discussed.</li><li><b>Reyeonk Clinic:</b> your dedicated doctor consults and treats you personally, and sets shot counts and depth for each area.</li></ul>
+	</div>
+	<p class="pz-note">By Reyeonk Clinic, Apgujeong · Guides (Korean): <a href="https://reyeonk.co.kr/ultherapy" target="_blank" rel="noopener">Ultherapy</a> · <a href="https://reyeonk.co.kr/thermage" target="_blank" rel="noopener">Thermage FLX</a></p>
+
+	<div class="pz-section">
+		<h2>1. Ultherapy vs Thermage vs Density at a glance</h2>
+		<div class="pz-text">
+			<p>All three are non-surgical firming treatments, but the energy source and the main target layer differ clearly.</p>
+		</div>
+		<div class="pz-table" style="margin-top:20px;">
+			<table><caption style="text-align:left;font-weight:600;padding:0 0 10px;">Comparison of Ultherapy, Thermage FLX and Density</caption>
+				<thead><tr><th>Item</th><th>Ultherapy</th><th>Thermage FLX</th><th>Density</th></tr></thead>
+				<tbody>
+					<tr><td><b>Energy source</b></td><td>Focused ultrasound (HIFU)</td><td>Monopolar radiofrequency</td><td>Monopolar + bipolar radiofrequency, 5-step cooling system</td></tr>
+					<tr><td><b>Main layer</b></td><td>Lower dermis to SMAS, about 1.5–4.5 mm</td><td>Dermis overall</td><td>Shallow to deeper dermis</td></tr>
+					<tr><td><b>Main purpose</b></td><td>Sagging contour, deeper lifting</td><td>Collagen remodeling, skin density and firmness</td><td>Skin firmness and texture</td></tr>
+					<tr><td><b>Pain pattern</b></td><td>Dull, tingling nerve-like pain</td><td>Hot, burning sensation</td><td>Generally milder than Thermage</td></tr>
+					<tr><td><b>Often considered when</b></td><td>The contour has dropped and sagging is deep</td><td>Skin has thinned and surface firmness has dropped</td><td>You are new to RF or want to work on texture and firmness together</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="pz-note">* Results and pain vary from person to person, and the right device is decided after an examination. Density includes the 2nd-generation Density Noir.</p>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. What should I consider based on skin thickness and firmness?</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>If the contour has dropped and sagging is deep</h3>
+				<p>When the fascia (SMAS) layer beneath the skin has weakened, ultrasound lifting (Ultherapy), which delivers energy to the deeper layer, is considered first.</p>
+				<span class="pz-tag">Ultherapy-led</span>
+			</li>
+			<li>
+				<h3>If skin has thinned and surface firmness and texture have dropped</h3>
+				<p>Radiofrequency lifting (Thermage FLX, Density), which works on dermal collagen density, plays a larger role.</p>
+				<span class="pz-tag">Thermage / Density-led</span>
+			</li>
+			<li>
+				<h3>If sagging and poor texture appear together</h3>
+				<p>A combined plan that treats the deeper layer and the dermis together is discussed. Reyeonk Clinic offers a combined lift that firms from the surface while lifting from within.</p>
+				<span class="pz-tag">Combined plan</span>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. Can I have a lift if my face has little cheek fat?</h2>
+		<div class="pz-text">
+			<p>If the cheeks are slim, the plan must keep energy from concentrating too much in the fat layer. For Ultherapy in particular, the shot count, depth tips (1.5 mm, 3.0 mm, 4.5 mm and so on) and power are adjusted carefully, or the plan leans toward radiofrequency-based firming.</p>
+			<p>Density does not affect fat, so there is relatively less worry about hollow cheeks. Energy and shot counts are still adjusted after a consultation to suit your face.</p>
+		</div>
+		<div style="margin-top:20px;max-width:22rem;"><div style="position:relative;aspect-ratio:9/16;"><iframe src="https://www.youtube.com/embed/o6AqPhagKFY" title="Lift design for a face with little cheek fat | Reyeonk Clinic" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="pz-note"><a href="https://youtube.com/shorts/o6AqPhagKFY" target="_blank" rel="noopener">Watch on YouTube Shorts</a></p></div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. Can I have them on the same day?</h2>
+		<div class="pz-text">
+			<p>Depending on your skin and pain sensitivity, they can be done on the same day. In general, ultrasound (Ultherapy) works on the deeper layer first and radiofrequency (Thermage, Density) then reinforces the dermis.</p>
+			<p>For the whole face, Reyeonk Clinic offers a plan of 600 shots of Ultherapy Prime and 600 shots of Thermage FLX, which aims to work from both the surface and the deeper layer. The final plan is decided in your consultation.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. How do I choose pain relief and anesthesia?</h2>
+		<div class="pz-text">
+			<p>Treatment without sedation lets you talk with the doctor so strength and intensity can be adjusted, which is an advantage for results. If you are very sensitive to pain, however, movement can concentrate energy in one spot and raise the risk of a burn, so sleep anesthesia is discussed.</p>
+			<p>In general, 300 shots or fewer of Ultherapy or Thermage can be done with numbing cream, and sleep anesthesia is recommended from 400 shots. Pain continues at 600 shots or more, so it is advised if you are pain-sensitive.</p>
+			<p>Sleep anesthesia is done only in an operating room with safety equipment, and oxygen saturation and other vitals are monitored. It needs an operating room booking and a check of your medications, so same-day sleep anesthesia is difficult. Please tell us when you book.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>6. When do results appear, and how often should I repeat?</h2>
+		<div class="pz-text">
+			<p>Some people feel firmer fairly early with radiofrequency, and with both ultrasound and radiofrequency the change tends to show around months 1–3 as collagen renews.</p>
+			<p>How long results last varies widely with lifestyle and the pace of aging. A check every 6 months to 1 year is common, and the recommended interval is advised in yearly units depending on your skin.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>7. How does Reyeonk Clinic run treatment?</h2>
+		<ul class="pz-list">
+			<li><h3>1:1 dedicated-doctor system</h3><p>Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim personally handle your consultation, treatment and follow-up.</p></li>
+			<li><h3>Genuine tips opened in front of you, custom plans</h3><p>Genuine tips are opened in front of you before treatment, and shot counts and energy for each area are set while watching real-time ultrasound.</p></li>
+			<li><h3>Open since 2009, with over 17 years of experience</h3><p>Treatment is based on long experience and many lifting cases.</p></li>
+		</ul>
+		<p class="pz-note">More detailed articles on each device:</p>
+		<ul class="pz-list" style="margin-top: 20px">
+			<li><h3><a href="/en/blog/density-thermage-serf-difference/">Density vs Thermage vs SERF</a></h3><p>Compares three radiofrequency devices.</p></li>
+			<li><h3><a href="/en/blog/thermage-flx-600-shots/">Thermage FLX 600 shots</a></h3><p>Explains how Thermage shot counts are planned.</p></li>
+			<li><h3><a href="/en/blog/ulthermage-price-pain-sleep-anesthesia/">Ultherapy + Thermage: pain and sleep anesthesia</a></h3><p>Covers pain and anesthesia choices for combined treatment.</p></li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>Ultherapy, Thermage and Density: frequently asked questions</h2>
+		<ul class="pz-list">
+			<li>
+				<h3>What is the biggest difference between Ultherapy, Thermage and Density?</h3>
+				<p>Ultherapy uses high-intensity focused ultrasound (HIFU) to create heat points from the lower dermis to the SMAS (fascia) layer and supports a lifted contour. Thermage FLX delivers monopolar radiofrequency evenly to the dermis to support collagen remodeling and skin density. Density combines monopolar and bipolar radiofrequency with a 5-step cooling system to support firmness and texture. The key difference is the energy source and the depth it reaches.</p>
+			</li>
+			<li>
+				<h3>Can I have Ultherapy and Thermage or Density on the same day?</h3>
+				<p>Depending on your skin and pain sensitivity, they can be done on the same day. In general, ultrasound (Ultherapy) works on the deeper layer first and radiofrequency (Thermage, Density) then reinforces the dermis. Whether this suits you is decided after a consultation with the doctor.</p>
+			</li>
+			<li>
+				<h3>If sagging is significant, which should I consider first, Ultherapy or Thermage?</h3>
+				<p>If the contour has dropped and the sagging reaches the SMAS (fascia) layer, ultrasound lifting (Ultherapy) is considered first. If the skin has thinned and surface firmness and density have dropped, radiofrequency (Thermage, Density) plays a larger role. If both are present, a combined plan is discussed.</p>
+			</li>
+			<li>
+				<h3>Can I have a lift if my face has little cheek fat?</h3>
+				<p>If the cheeks are slim, the plan must keep energy from concentrating too much in the fat layer. For Ultherapy in particular, the shot count, depth tips (1.5 mm, 3.0 mm, 4.5 mm and so on) and power are adjusted carefully, or the plan leans toward radiofrequency-based firming. Density does not affect fat, so there is relatively less worry about hollow cheeks.</p>
+			</li>
+			<li>
+				<h3>How do the pain levels differ?</h3>
+				<p>Many people describe Ultherapy as a dull, tingling nerve-like pain that increases nearer the bone, and Thermage FLX as a hot, burning sensation as heat builds up in the dermis. Density is generally milder than Thermage. Pain varies greatly between people. Without sedation you can talk with the doctor to adjust the intensity, and if you are very sensitive, sleep anesthesia can be discussed.</p>
+			</li>
+			<li>
+				<h3>Can I go back to daily life and wash my face right after?</h3>
+				<p>Most people can wash gently and wear makeup soon after treatment. On the day, while the skin still feels warm, use lukewarm water, and for about a week it is better to cut back on strong functional skincare.</p>
+			</li>
+			<li>
+				<h3>When do results show, and how long do they last?</h3>
+				<p>Some people feel firmer fairly early with radiofrequency, and with both ultrasound and radiofrequency the change tends to show around months 1–3 as collagen renews. How long results last varies widely with lifestyle and the pace of aging. A check every 6 months to 1 year is common, and the recommended interval is advised in yearly units depending on your skin.</p>
+			</li>
+			<li>
+				<h3>Can I have a consultation only?</h3>
+				<p>Yes. A consultation only is welcome. There is no consultation fee, and you decide whether to go ahead after the consultation.</p>
+			</li>
+			<li>
+				<h3>Will the doctor consult and treat me personally?</h3>
+				<p>Reyeonk Clinic runs a 1:1 dedicated-doctor system. Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim consult with you personally and then perform the treatment.</p>
+			</li>
+			<li>
+				<h3>Where can I get Ultherapy, Thermage and Density consultations in Apgujeong?</h3>
+				<p>Reyeonk Clinic in Apgujeong Rodeo, Gangnam-gu, Seoul offers consultations and treatments for Ultherapy, Thermage FLX and Density, including the 2nd-generation Density Noir. The clinic has been open since 2009, with over 17 years of practice.</p>
+			</li>
+		</ul>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">Start with the layer and thickness of your own skin, not the device name.</p>
+		<p class="pz-invite">Talk with a doctor about the depth of your sagging and your skin thickness, and get a lifting plan designed for you. A consultation only is welcome.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>64 Eonju-ro 172-gil, Gangnam-gu, Seoul (Reyeonk Building)<br>B1, 3F and 4F</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">Chat on LINE</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+				<dt>Website</dt>
+				<dd><a href="https://reyeonk.co.kr" target="_blank" rel="noopener">reyeonk.co.kr</a> (Korean)</dd>
+				<dt>Hours</dt>
+				<dd>Mon, Tue, Thu 10:00–20:00<br>Fri 10:00–19:00<br>Sat 10:00–15:00<br>Closed Wed, Sun and public holidays</dd>
+				<dt>Directions</dt>
+				<dd>About a 5-minute walk from Exit 6 of Apgujeong Rodeo Station<br><a href="/en/location/">See how to get here</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">* This article is provided for general information. Treatment results, duration and side effects vary from person to person. Please decide on diagnosis and treatment through a consultation with a medical professional.</p>
+	</div>
+</div>
+
+<script type="application/ld+json" eleventy:ignore>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Ultherapy vs Thermage vs Density: Differences and How to Choose a Lift (Apgujeong, Seoul)",
+   "description": "Compare Ultherapy (ultrasound) with Thermage and Density (radiofrequency): depth, pain and how long results last, plus how to choose by skin thickness and firmness. Reyeonk Clinic, Apgujeong, Seoul.",
+   "datePublished": "2026-12-29T00:00:00+09:00",
+   "dateModified": "2026-12-29T00:00:00+09:00",
+   "inLanguage": "en",
+   "image": "https://reyeonk2.com/img/og/default.jpg",
+   "mainEntityOfPage": "https://reyeonk2.com/en/blog/ulthera-thermage-density-comparison/",
+   "about": [
+    "Ultherapy",
+    "Thermage FLX",
+    "Density",
+    "how to choose a lift",
+    "Apgujeong dermatology"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Reyeonk Clinic",
+    "url": "https://reyeonk.co.kr"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the biggest difference between Ultherapy, Thermage and Density?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ultherapy uses high-intensity focused ultrasound (HIFU) to create heat points from the lower dermis to the SMAS (fascia) layer and supports a lifted contour. Thermage FLX delivers monopolar radiofrequency evenly to the dermis to support collagen remodeling and skin density. Density combines monopolar and bipolar radiofrequency with a 5-step cooling system to support firmness and texture. The key difference is the energy source and the depth it reaches."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have Ultherapy and Thermage or Density on the same day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depending on your skin and pain sensitivity, they can be done on the same day. In general, ultrasound (Ultherapy) works on the deeper layer first and radiofrequency (Thermage, Density) then reinforces the dermis. Whether this suits you is decided after a consultation with the doctor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "If sagging is significant, which should I consider first, Ultherapy or Thermage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the contour has dropped and the sagging reaches the SMAS (fascia) layer, ultrasound lifting (Ultherapy) is considered first. If the skin has thinned and surface firmness and density have dropped, radiofrequency (Thermage, Density) plays a larger role. If both are present, a combined plan is discussed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have a lift if my face has little cheek fat?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the cheeks are slim, the plan must keep energy from concentrating too much in the fat layer. For Ultherapy in particular, the shot count, depth tips (1.5 mm, 3.0 mm, 4.5 mm and so on) and power are adjusted carefully, or the plan leans toward radiofrequency-based firming. Density does not affect fat, so there is relatively less worry about hollow cheeks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do the pain levels differ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Many people describe Ultherapy as a dull, tingling nerve-like pain that increases nearer the bone, and Thermage FLX as a hot, burning sensation as heat builds up in the dermis. Density is generally milder than Thermage. Pain varies greatly between people. Without sedation you can talk with the doctor to adjust the intensity, and if you are very sensitive, sleep anesthesia can be discussed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I go back to daily life and wash my face right after?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most people can wash gently and wear makeup soon after treatment. On the day, while the skin still feels warm, use lukewarm water, and for about a week it is better to cut back on strong functional skincare."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do results show, and how long do they last?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some people feel firmer fairly early with radiofrequency, and with both ultrasound and radiofrequency the change tends to show around months 1–3 as collagen renews. How long results last varies widely with lifestyle and the pace of aging. A check every 6 months to 1 year is common, and the recommended interval is advised in yearly units depending on your skin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I have a consultation only?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A consultation only is welcome. There is no consultation fee, and you decide whether to go ahead after the consultation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the doctor consult and treat me personally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinic runs a 1:1 dedicated-doctor system. Dr. Hyunho Choi, Dr. Duchan Lee and Dr. Hyunsu Kim consult with you personally and then perform the treatment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I get Ultherapy, Thermage and Density consultations in Apgujeong?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reyeonk Clinic in Apgujeong Rodeo, Gangnam-gu, Seoul offers consultations and treatments for Ultherapy, Thermage FLX and Density, including the 2nd-generation Density Noir. The clinic has been open since 2009, with over 17 years of practice."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
