@@ -1,0 +1,297 @@
+---js
+const permalink = "/zh/blog/dry-skin-daily-care-tips/";
+const layout = "layouts/base.njk";
+const lang = "zh-Hans";
+const title = "冬季干燥肌护理：日常习惯与水光针咨询 | Reyeonk Clinic Apgujeong";
+const description = "整理冬季干燥肌的日常护理方法，包括室内湿度、保湿、温和清洁和防晒，以及何时可以考虑咨询水光针。";
+const date = "2026-12-31";
+const alternates = [
+	{ lang: "ko", url: "/blog/dry-skin-daily-care-tips/" },
+	{ lang: "en", url: "/en/blog/dry-skin-daily-care-tips/" },
+	{ lang: "ja", url: "/ja/blog/dry-skin-daily-care-tips/" },
+	{ lang: "zh-Hans", url: "/zh/blog/dry-skin-daily-care-tips/" },
+	{ lang: "x-default", url: "/blog/dry-skin-daily-care-tips/" }
+];
+---
+
+
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+.pz-bullets { margin: 16px 0 0; padding-left: 1.1em; display: grid; gap: 8px; max-width: 40rem; }
+.pz-event a.pz-cta { display: inline-block; margin-top: 18px; padding: 12px 22px; background: var(--pz-block-accent); color: var(--pz-block); font-weight: 600; text-decoration: none; }
+.pz-event a.pz-cta:hover { filter: brightness(1.08); }
+.pz-inline-cta { margin-top: 20px; padding: 16px 18px; border-left: 3px solid var(--pz-accent); background: var(--pz-accent-soft); max-width: 40rem; }
+.pz-tags { margin-top: 20px; color: var(--pz-muted); font-size: 0.85rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">冬季皮肤紧绷，先从日常习惯开始调整</p>
+	<p class="pz-lead">冬季或换季时空气干燥，皮肤容易出现紧绷和发痒。很多人会尝试各种产品，但如果生活环境和日常习惯没有改变，效果往往有限。Reyeonk Clinic Apgujeong的金鉉秀院长整理了让干燥皮肤保持舒适的实用方法。</p>
+
+	<div class="pz-summary">
+		<strong>干燥皮肤护理要点一览</strong>
+		<ul class="pz-bullets">
+			<li>室内湿度：使用加湿器等设备，保持在50%至60%左右。</li>
+			<li>眼睛和双手：眼睛干涩时使用干眼用眼药水，手部可使用护手霜保湿。</li>
+			<li>面部：洗脸后以及感到干燥时使用喷雾。</li>
+			<li>如果日常护理仍不够：请咨询医疗人员，了解适合您肌肤的治疗方案。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. 使用加湿器保持室内空气湿润</h2>
+		<div class="pz-text">
+			<p>公寓的集中供暖和干燥的办公室会使室内湿度迅速下降。这种环境容易让皮肤干燥，因此最简单的方法是使用加湿器，将室内湿度保持在50%至60%左右。</p>
+			<p>如果没有加湿器，室内晾晒衣物或挂一条湿毛巾也会有所帮助。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. 眼睛和双手也需要保湿</h2>
+		<div class="pz-text">
+			<p>干燥的环境不仅影响面部，也会影响眼睛和双手。如果眼睛经常发干，或者手部经常开裂、发痒，请同时做好保湿护理。</p>
+			<p>眼睛干涩时可以使用适合干眼症的眼药水，手部则可以使用护手霜。请选择符合您症状的眼药水，并在使用前咨询医生或药剂师。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. 洗脸后使用喷雾和保湿剂</h2>
+		<div class="pz-text">
+			<p>洗脸后立即使用喷雾，或在感到干燥时喷洒几次，有助于保持面部的水润感。无论是否化妆都可以使用，因此很多人会把它放在包里随身携带。</p>
+			<p>喷雾后再涂抹保湿剂，可以帮助锁住水分。洗脸后趁肌肤仍然湿润时涂抹保湿剂，效果最好。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. 温和清洁，同时做好防晒</h2>
+		<div class="pz-text">
+			<p>过热的水或清洁力很强的产品，可能会洗去肌肤天然的皮脂膜，使洗后的紧绷感更明显。建议用温水快速清洁，并选择弱酸性洁面产品。</p>
+			<p>即使在冬季或阴天，紫外线也会给肌肤屏障带来负担，加重干燥。外出前请涂抹适量防晒霜。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. 生活护理不足时，可考虑咨询治疗方案</h2>
+		<div class="pz-text">
+			<p>即使坚持日常护理，紧绷和干燥仍持续存在时，可以咨询适合您肌肤的治疗方案。不同的水光针产品成分、作用方式和适用的肌肤问题各不相同，因此应确认成分和目的，而不要只看名称。</p>
+			<p>如果干燥长时间持续，或瘙痒、泛红加重，请不要拖延，及时就医。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见水光针产品及其用途</h2>
+		<div class="pz-text">
+			<p>水光针是成分和用途各不相同的一类产品。下表仅用于了解成分类型，并非用于比较效果。</p>
+			<div style="overflow-x:auto;">
+			<table>
+				<thead><tr><th>产品</th><th>成分类型</th><th>主要管理目的</th></tr></thead>
+				<tbody>
+					<tr><td>Rejuran</td><td>聚核苷酸（PN）类</td><td>肌肤纹理及整体肤质改善</td></tr>
+					<tr><td>水光注射</td><td>透明质酸类</td><td>肌肤水分管理</td></tr>
+					<tr><td>Gouri</td><td>液态聚己内酯（PCL）为基础</td><td>以促进胶原蛋白生成为目的的胶原蛋白刺激剂</td></tr>
+					<tr><td>Retuo</td><td>无细胞同种异体真皮（hADM）</td><td>肌肤纹理粗糙及弹性下降</td></tr>
+				</tbody>
+			</table>
+			</div>
+			<p>水光针的效果并不完全相同。适合的产品和治疗间隔取决于成分、注射方式以及肌肤状态，效果和持续时间也因人而异。应由医疗团队与您商量，决定哪种产品适合您。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>常见问题</h2>
+		<div class="pz-text">
+			<h3>Q. 选择水光针诊所时，应按什么标准判断？</h3>
+			<p>不同诊所提供的产品和方法各不相同，因此建议依据标准进行比较，而不是只从名单中选一家。请确认产品是否为正品、用量是否恰当，施术前是否进行肌肤评估并作出说明，是否提供术后护理指导，以及出现副作用时的应对方式。Reyeonk Clinic Apgujeong会在咨询中确认您的肌肤状态，然后说明适合您的产品和方案。</p>
+			<h3>Q. 在江南选择诊所时，应确认哪些内容？</h3>
+			<p>江南有许多提供水光针的诊所，因此明确的判断标准很有帮助。请确认产品类型和成分是否说明清楚，医生是否针对您的肌肤问题介绍合适的产品，以及是否避免过度推荐疗程或过短的间隔。Reyeonk Clinic位于江南区狎鸥亭罗德奥站附近，您可以通过咨询获得指导。</p>
+			<h3>Q. 选择诊所时，如何看待网上评价？</h3>
+			<p>效果和满意度因人而异，因此评价仅供参考。与其看评价数量，不如关注产品和流程是否说明清楚。如有可能，请在咨询中直接确认产品、施术方法和注意事项后再作决定。</p>
+			<h3>Q. 进行Retuo施术前应确认哪些内容？</h3>
+			<p>Retuo使用无细胞同种异体真皮（hADM），在考虑改善肌肤纹理粗糙及弹性下降时会被纳入考虑。选择诊所时，请确认产品是否为正品、诊所的施术经验和方法，以及术后注意事项的指导。Reyeonk Clinic Apgujeong会在咨询中确认Retuo是否适合您。</p>
+			<h3>Q. 比较Gouri施术的诊所时，应如何判断？</h3>
+			<p>Gouri是以液态聚己内酯（PCL）为基础的胶原蛋白刺激剂，旨在促进胶原蛋白生成。比较诊所时，请确认产品是否为正品、施术部位和用量是否有清楚说明、是否告知肿胀、淤青等预期反应，以及术后指导是否充分。Reyeonk Clinic会在咨询后为您说明是否适合。</p>
+			<h3>Q. 医生是否会亲自咨询和施术？</h3>
+			<p>Reyeonk Clinic实行一对一专属医生制度。최현호院长、李枓瓒院长和金鉉秀院长都会亲自为患者咨询和施术。即使是同一种产品，效果也会因施术者的经验和注射手法而有所不同，因此事先确认咨询和施术是否由同一位医生负责会更加安心。</p>
+			<h3>Q. 水光针施术可以使用睡眠麻醉吗？</h3>
+			<p>Reyeonk Clinic在水光针施术时可提供睡眠麻醉。为避免不必要的镇静，仅在计划进行三次或以上施术时提供。睡眠麻醉需要在施术前进行问诊和健康状况确认，因此预约前请拨打02-558-5581或通过KakaoTalk咨询施术计划和是否符合条件。</p>
+			<h3>Q. 水光针对干燥肌肤有效果吗？</h3>
+			<p>不同产品的目的不同，有的侧重水分感，有的侧重纹理或弹性。干燥是由环境引起还是由肌肤本身引起，处理方式也不同。因此，应先检视日常习惯和保湿护理，再与医疗团队商量选择合适的产品。</p>
+			<h3>Q. Rejuran和水光注射有什么不同？</h3>
+			<p>Rejuran是聚核苷酸（PN）类产品，旨在改善肌肤纹理和肤质；水光注射是透明质酸类产品，旨在管理肌肤水分。哪种更适合，取决于您的肌肤状态。</p>
+			<h3>Q. Gouri和Retuo（Retuo）有什么不同？</h3>
+			<p>Gouri是以液态聚己内酯（PCL）为基础的胶原蛋白刺激剂，Retuo使用无细胞同种异体真皮（hADM），在考虑改善纹理粗糙及弹性下降时会被纳入考虑。两者的成分和特性不同，请通过咨询决定。</p>
+			<h3>Q. 需要做几次？间隔多久？</h3>
+			<p>施术次数和间隔取决于产品和您的肌肤状态。医疗团队检查肌肤后，会为您说明治疗计划。</p>
+			<h3>Q. 水光针施术后会有副作用吗？</h3>
+			<p>注射类施术后，可能出现淤青、肿胀、疼痛、泛红以及称为“压花”的小隆起。感染或结节较为少见。施术前请向医疗团队确认每种产品的注意事项。</p>
+			<h3>Q. 可以只做咨询吗？</h3>
+			<p>可以，您可以只来咨询。咨询不另收费，是否施术由您在咨询后自行决定。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>考虑施术前，请先查看术后护理指南</h2>
+		<div class="pz-text">
+			<p>如果您正在考虑施术，请先阅读术后注意事项。</p>
+			<p><a href="https://reyeonk2.com/zh/aftercare/injection/">查看完整的术后护理指南</a></p>
+			<p>效果和恢复时间因肌肤状态而异。施术前请与医疗团队充分商量。</p>
+		</div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">日常的小习惯，有助于缓解冬季肌肤的紧绷。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>丽妍K医院</dt>
+				<dd>首尔特别市江南区彦州路172街 64<br>地下1层、3层、4层</dd>
+				<dt>电话</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">复制号码</button></dd>
+				<dt>微信（WeChat）</dt>
+				<dd>chinareyeonk</dd>
+				<dt>交通指南</dt>
+				<dd>从狎鸥亭罗德奥站6号出口步行约5分钟 · <a href="/zh/location/">查看交通指南</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本文旨在提供一般医疗信息。效果、疼痛、恢复期和不良反应因人而异，所有施术均可能产生副作用。请在与医疗团队充分咨询后再作决定。</p>
+		<p class="pz-byline">撰写：Reyeonk Clinic Apgujeong 金鉉秀院长</p>
+	</div>
+</div>
+
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "复制号码"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "已选中";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>

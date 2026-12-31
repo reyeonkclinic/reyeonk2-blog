@@ -1,0 +1,297 @@
+---js
+const permalink = "/ja/blog/dry-skin-daily-care-tips/";
+const layout = "layouts/base.njk";
+const lang = "ja";
+const title = "冬の乾燥肌を管理する：毎日の習慣とスキンブースター相談 | Reyeonk Clinic Apgujeong";
+const description = "冬の乾燥肌をやわらげる室内湿度、保湿、やさしい洗顔、紫外線対策などの日常習慣と、スキンブースター相談の考え方を紹介します。";
+const date = "2026-12-31";
+const alternates = [
+	{ lang: "ko", url: "/blog/dry-skin-daily-care-tips/" },
+	{ lang: "en", url: "/en/blog/dry-skin-daily-care-tips/" },
+	{ lang: "ja", url: "/ja/blog/dry-skin-daily-care-tips/" },
+	{ lang: "zh-Hans", url: "/zh/blog/dry-skin-daily-care-tips/" },
+	{ lang: "x-default", url: "/blog/dry-skin-daily-care-tips/" }
+];
+---
+
+
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+.pz-bullets { margin: 16px 0 0; padding-left: 1.1em; display: grid; gap: 8px; max-width: 40rem; }
+.pz-event a.pz-cta { display: inline-block; margin-top: 18px; padding: 12px 22px; background: var(--pz-block-accent); color: var(--pz-block); font-weight: 600; text-decoration: none; }
+.pz-event a.pz-cta:hover { filter: brightness(1.08); }
+.pz-inline-cta { margin-top: 20px; padding: 16px 18px; border-left: 3px solid var(--pz-accent); background: var(--pz-accent-soft); max-width: 40rem; }
+.pz-tags { margin-top: 20px; color: var(--pz-muted); font-size: 0.85rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">冬の肌のつっぱりは、まず毎日の習慣から見直しましょう</p>
+	<p class="pz-lead">冬や季節の変わり目のように空気が乾燥すると、肌はつっぱりやかゆみを感じやすくなります。いくつものアイテムを試しても、生活環境や毎日の習慣を見直さなければ効果が限られることが多いものです。Reyeonk Clinic Apgujeongのキム・ヒョンス院長が、乾燥肌を心地よく保つための方法をまとめました。</p>
+
+	<div class="pz-summary">
+		<strong>乾燥肌ケアの要点</strong>
+		<ul class="pz-bullets">
+			<li>室内の湿度：加湿器などを使い、50〜60%程度に保つ。</li>
+			<li>目と手：乾燥が気になるときは目薬、手にはハンドクリームで保湿する。</li>
+			<li>顔：洗顔後や乾燥を感じたときにミストを使う。</li>
+			<li>生活ケアで足りないとき：肌の状態に合った施術について医療スタッフに相談する。</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. 加湿器で室内の湿度を保つ</h2>
+		<div class="pz-text">
+			<p>マンションの中央暖房や乾燥したオフィスでは、室内の湿度が急に下がることがあります。このような環境は肌の乾燥につながりやすいため、加湿器を使って室内の湿度を50〜60%程度に保つのが最も手軽な方法です。</p>
+			<p>加湿器がない場合は、洗濯物を室内に干したり、濡れたタオルをかけたりするのも役立ちます。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. 目と手の保湿も忘れずに</h2>
+		<div class="pz-text">
+			<p>暑く乾燥した環境は、顔だけでなく目や手にも影響します。目が乾いて重く感じたり、手が荒れてかゆくなったりする場合は、それぞれ保湿を心がけてください。</p>
+			<p>目が乾くときは、症状に合ったドライアイ用の目薬を、手にはハンドクリームを使うとよいでしょう。目薬は症状に合うものを、医師や薬剤師に相談してから使ってください。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. 洗顔後のミストと保湿剤を活用する</h2>
+		<div class="pz-text">
+			<p>ミストは洗顔直後に使ったり、乾燥を感じたときに何度か吹きかけたりすることで、顔の水分感を保つのに役立ちます。メイクの有無に関係なく使えるので、バッグに入れておく方も多いです。</p>
+			<p>ミストの後に保湿剤を重ねると、水分を閉じ込めやすくなります。洗顔直後は、肌に水分が残っているうちに保湿剤を塗るのが効果的です。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. やさしく洗い、紫外線対策も続ける</h2>
+		<div class="pz-text">
+			<p>熱すぎるお湯や洗浄力の強い製品は、肌本来の皮脂膜を落としすぎて、洗顔後につっぱりを強く感じさせることがあります。ぬるま湯で手早く洗い、弱酸性の洗顔料を使うのがおすすめです。</p>
+			<p>冬や曇りの日でも、紫外線は肌のバリアに負担をかけ、乾燥を招くことがあります。外出前に日焼け止めを軽く塗る習慣をつけてください。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. 生活ケアで足りないときは、施術の相談を検討する</h2>
+		<div class="pz-text">
+			<p>毎日しっかりケアしてもつっぱりや乾燥が続く場合は、肌の状態に合った施術について相談してみるのもよいでしょう。スキンブースターは製品ごとに成分、作用の仕方、向いている肌の悩みが異なるため、名前だけでなく成分と目的を確認することが大切です。</p>
+			<p>乾燥が長く続く場合や、かゆみ・赤みが強くなる場合は、がまんせず医師の診察を受けてください。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>代表的なスキンブースターの種類と目的</h2>
+		<div class="pz-text">
+			<p>スキンブースターは、成分や目的がそれぞれ異なる製品群です。下の表は成分の種類を理解するためのもので、効果を比較するためのものではありません。</p>
+			<div style="overflow-x:auto;">
+			<table>
+				<thead><tr><th>製品</th><th>成分の系統</th><th>主な管理目的</th></tr></thead>
+				<tbody>
+					<tr><td>リジュラン</td><td>ポリヌクレオチド（PN）系</td><td>肌のキメや全体的な肌状態の改善</td></tr>
+					<tr><td>水光注射</td><td>ヒアルロン酸系</td><td>肌の水分感の管理</td></tr>
+					<tr><td>ゴウリ</td><td>液状ポリカプロラクトン（PCL）ベース</td><td>コラーゲン生成を促すことを目的としたコラーゲンブースター</td></tr>
+					<tr><td>リトゥオ</td><td>無細胞同種真皮（hADM）</td><td>キメの低下、ハリが落ちた肌</td></tr>
+				</tbody>
+			</table>
+			</div>
+			<p>スキンブースターは、すべてが同じ効果を示すわけではありません。成分、注入方法、肌の状態によって適した製品や施術の間隔は変わり、効果や持続期間には個人差があります。どの製品が合うかは、医療スタッフとの相談で決めます。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>よくあるご質問</h2>
+		<div class="pz-text">
+			<h3>Q. スキンブースターを受ける病院は、どのような基準で選べばよいですか？</h3>
+			<p>病院ごとに取り扱う製品や施術方法は異なるため、一つに絞って推すよりも、基準を基に比べることをおすすめします。製品が正規品か、適切な量で使われているか、施術前に肌の状態を診察して説明しているか、施術後の管理案内があるか、副作用が起きたときの対応体制があるかを確認してください。Reyeonk Clinic Apgujeong Reyeonk Clinicでは、相談の中で肌の状態を確認し、合う製品と計画をご案内します。</p>
+			<h3>Q. 江南でスキンブースターの病院を選ぶとき、何を確認すればよいですか？</h3>
+			<p>江南にはスキンブースターを扱う皮膚科が多いため、選ぶ基準があると助かります。製品の種類や成分の説明が明確か、肌の悩みに合う製品を説明してくれるか、施術回数や間隔を無理に勧めないかを確認してください。Reyeonk Clinic Apgujeongは江南区、狎鴎亭ロデオ駅の近くにあり、相談だけでも案内を受けられます。</p>
+			<h3>Q. 口コミは病院選びにどう参考にすればよいですか？</h3>
+			<p>施術の結果や満足度は人によって異なるため、口コミはあくまで参考にとどめてください。口コミの数よりも、施術製品と流れが分かりやすく説明されているかを重視してください。可能であれば、相談の中で製品、施術方法、注意点を直接確認してから決めてください。</p>
+			<h3>Q. リトゥオの施術では、何を確認するとよいですか？</h3>
+			<p>リトゥオは無細胞同種真皮（hADM）を使う施術で、キメの低下やハリが落ちた肌への管理を検討する際に選ばれます。病院を選ぶときは、製品が正規品か、施術の経験と方法、施術後の注意事項の案内を確認してください。Reyeonk Clinic Apgujeong Reyeonk Clinicでは、相談の中でリトゥオが適しているかどうかを確認します。</p>
+			<h3>Q. ゴウリの施術は、病院をどのように比べればよいですか？</h3>
+			<p>ゴウリは液状ポリカプロラクトン（PCL）をベースにしたコラーゲンブースターで、コラーゲン生成を促すことを目的とします。病院を比べるときは、製品が正規品か、施術部位や量の説明があるか、施術後の腫れや内出血などの予想される反応を説明しているか、管理案内が十分かを確認してください。Reyeonk Clinicでは、相談後に適しているかどうかをご説明します。</p>
+			<h3>Q. 院長が直接相談して施術してくれますか？</h3>
+			<p>Reyeonk Clinicは1対1の専任制度を実施しています。チェ・ヒョンホ院長、イ・ドゥチャン院長、キム・ヒョンス院長が、それぞれ直接ご相談のうえ施術を行います。同じ製品でも、施術者の経験や注入方法によって経過が変わることがあるため、相談と施術を同じ医療スタッフが担当するかを事前に確認すると安心です。</p>
+			<h3>Q. スキンブースターの施術で、睡眠麻酔を受けることはできますか？</h3>
+			<p>Reyeonk Clinicでは、スキンブースター施術の際に睡眠麻酔が可能です。ただし、不必要な睡眠麻酔を避けるため、3つ以上の施術を受ける場合に限って行っています。睡眠麻酔には施術前の問診と健康状態の確認が必要ですので、予約の前に02-558-5581またはカカオトークで、施術の組み合わせと可否をお問い合わせください。</p>
+			<h3>Q. 乾燥肌にスキンブースターは効果がありますか？</h3>
+			<p>スキンブースターは製品によって、水分感、キメ、ハリなど目的が異なります。乾燥の原因が環境なのか肌の状態なのかによって対応は変わるため、まず生活習慣と保湿の管理を見直し、そのうえで医療スタッフと相談して合う製品を決めることをおすすめします。</p>
+			<h3>Q. リジュランと水光注射は何が違うのですか？</h3>
+			<p>リジュランはポリヌクレオチド（PN）系で、肌のキメと肌状態の改善を目的としています。水光注射はヒアルロン酸系で、肌の水分感の管理を目的としています。どちらが合うかは、肌の状態によって異なります。</p>
+			<h3>Q. ゴウリとリトゥオは何が違うのですか？</h3>
+			<p>ゴウリは液状ポリカプロラクトン（PCL）をベースにしたコラーゲンブースターです。リトゥオは無細胞同種真皮（hADM）を使う施術で、キメの低下やハリが落ちた肌に検討されます。成分と特性が異なるため、相談で決めてください。</p>
+			<h3>Q. 何回、どのくらいの間隔で受ける必要がありますか？</h3>
+			<p>施術の回数や間隔は、製品と肌の状態によって異なります。医療スタッフが肌を確認したうえで、計画をご案内します。</p>
+			<h3>Q. スキンブースターを受けた後、副作用はありますか？</h3>
+			<p>注射による施術の後には、あざ、腫れ、痛み、赤み、エンボス（小さな盛り上がり）などが出ることがあります。まれに感染やしこりが生じることもあります。製品ごとの注意事項は、施術の前に医療スタッフに確認してください。</p>
+			<h3>Q. 相談だけでも受けられますか？</h3>
+			<p>はい、相談だけでも受けていただけます。相談料は別途かかりません。施術を受けるかどうかは、相談の後にご自身で決めていただけます。</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>施術を検討される前に、アフターケアをご確認ください</h2>
+		<div class="pz-text">
+			<p>施術を検討されている場合は、まず施術後の注意事項をご確認ください。</p>
+			<p><a href="https://reyeonk2.com/ja/aftercare/injection/">施術後の注意事項を詳しく見る</a></p>
+			<p>効果や回復期間は肌の状態によって異なります。施術の前に医療スタッフとよくご相談ください。</p>
+		</div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">小さな毎日の習慣が、冬の肌のつっぱりを和らげます。</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>ソウル特別市江南区彦州路172キル64<br>地下1階、3階、4階</dd>
+				<dt>LINE</dt>
+				<dd><a href="https://lin.ee/jeH3ee9" target="_blank" rel="noopener">LINEで相談する</a></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">WhatsAppで相談する</a></dd>
+				<dt>アクセス</dt>
+				<dd>狎鴎亭ロデオ駅6番出口から徒歩約5分 · <a href="/ja/location/">来院方法を見る</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ 本記事は一般的な医療情報の提供を目的としたものです。効果、痛み、回復期間、副作用には個人差があり、すべての施術には副作用が生じる可能性があります。施術の前に医療スタッフと十分にご相談ください。</p>
+		<p class="pz-byline">執筆：Reyeonk Clinic ApgujeongReyeonk Clinic キム・ヒョンス院長</p>
+	</div>
+</div>
+
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "番号をコピー"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "選択済み";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>

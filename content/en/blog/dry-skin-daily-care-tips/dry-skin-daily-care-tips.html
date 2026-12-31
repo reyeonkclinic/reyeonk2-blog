@@ -1,0 +1,297 @@
+---js
+const permalink = "/en/blog/dry-skin-daily-care-tips/";
+const layout = "layouts/base.njk";
+const lang = "en";
+const title = "Managing Dry Skin in Winter: Daily Habits and Skin Booster Consultation | Reyeonk Clinic Apgujeong";
+const description = "Simple daily habits for dry winter skin, including indoor humidity, moisturizing, gentle cleansing and sun protection, plus when a skin booster consultation may help.";
+const date = "2026-12-31";
+const alternates = [
+	{ lang: "ko", url: "/blog/dry-skin-daily-care-tips/" },
+	{ lang: "en", url: "/en/blog/dry-skin-daily-care-tips/" },
+	{ lang: "ja", url: "/ja/blog/dry-skin-daily-care-tips/" },
+	{ lang: "zh-Hans", url: "/zh/blog/dry-skin-daily-care-tips/" },
+	{ lang: "x-default", url: "/blog/dry-skin-daily-care-tips/" }
+];
+---
+
+
+<style>
+.pz {
+	--pz-bg: #F2F5F4;
+	--pz-surface: #FFFFFF;
+	--pz-ink: #14211F;
+	--pz-muted: #5A6B68;
+	--pz-line: #D3DDDA;
+	--pz-accent: #1D6B66;
+	--pz-accent-soft: #DDECE9;
+	--pz-block: #14211F;
+	--pz-block-ink: #EAF3F1;
+	--pz-block-muted: #A6BDB9;
+	--pz-block-accent: #7FD0C7;
+	--pz-display: "Noto Serif KR", "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+	--pz-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+	.pz {
+		--pz-bg: #0E1918;
+		--pz-surface: #152322;
+		--pz-ink: #E4EEEC;
+		--pz-muted: #9AAEAA;
+		--pz-line: #273936;
+		--pz-accent: #6CC3BB;
+		--pz-accent-soft: #1B3431;
+		--pz-block: #1B3431;
+	}
+}
+.pz {
+	color: var(--pz-ink);
+	font-family: var(--pz-body);
+	font-size: 17px;
+	line-height: 1.75;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+	margin-top: 24px;
+}
+.pz *, .pz *::before, .pz *::after { box-sizing: border-box; }
+.pz h2, .pz h3 { font-family: var(--pz-display); font-weight: 700; line-height: 1.35; text-wrap: balance; margin: 0; }
+.pz p { margin: 0; }
+.pz a { color: var(--pz-accent); }
+.pz img { max-width: 100%; }
+
+.pz-hook { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.3rem, 4.4vw, 1.7rem); line-height: 1.45; text-wrap: balance; }
+.pz-lead { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+
+.pz-fig { margin: 28px 0 0; max-width: 36rem; }
+.pz-fig img { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-fig.pz-wide { max-width: none; }
+.pz-fig.pz-wide img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+
+.pz-section { padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.pz-text { display: grid; gap: 1em; max-width: 36rem; }
+
+.pz-effects { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pz-effects li { background: var(--pz-accent-soft); padding: 16px; font-weight: 600; line-height: 1.4; }
+.pz-effects li::before { content: "✔"; display: block; color: var(--pz-accent); margin-bottom: 8px; font-weight: 500; }
+
+.pz-shots { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 20px; }
+.pz-shots .pz-num { font-family: var(--pz-display); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; font-weight: 700; color: var(--pz-accent); font-variant-numeric: tabular-nums; }
+.pz-shots .pz-unit { color: var(--pz-muted); }
+
+.pz-cycle { display: flex; align-items: center; margin: 4px 0 38px; padding: 4px 0; }
+.pz-node { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; background: var(--pz-accent); color: var(--pz-surface); display: grid; place-items: center; font-weight: 600; font-size: 0.95rem; }
+.pz-gap { flex: 1 1 0; min-width: 0; text-align: center; font-size: 0.85rem; color: var(--pz-muted); border-top: 1px dashed var(--pz-muted); position: relative; }
+.pz-gap span { position: absolute; left: 0; right: 0; top: 8px; }
+
+.pz-list { list-style: none; margin: 0; padding: 0; display: grid; max-width: 40rem; }
+.pz-list li { padding-block: 18px; border-top: 1px solid var(--pz-line); display: grid; gap: 6px; }
+.pz-list li:last-child { border-bottom: 1px solid var(--pz-line); }
+.pz-list h3 { font-size: 1.1rem; }
+.pz-list p { color: var(--pz-muted); }
+.pz-tag { display: inline-block; margin-top: 6px; padding: 3px 10px; background: var(--pz-accent-soft); color: var(--pz-accent); font-size: 0.85rem; font-weight: 600; width: fit-content; }
+
+.pz-table { overflow-x: auto; }
+.pz table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.pz th, .pz td { text-align: left; padding: 16px 12px 16px 0; border-bottom: 1px solid var(--pz-line); }
+.pz thead th { font-size: 0.85rem; color: var(--pz-muted); font-weight: 500; letter-spacing: 0.04em; }
+.pz td.pz-price { font-family: var(--pz-display); font-weight: 700; font-size: 1.35rem; white-space: nowrap; }
+
+.pz-event { margin-top: 28px; background: var(--pz-block); color: var(--pz-block-ink); padding: 28px max(20px, 4vw); }
+.pz-event .pz-label { color: var(--pz-block-accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; }
+.pz-event h3 { font-size: 1.2rem; margin-top: 6px; }
+.pz-big { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pz-big strong { font-family: var(--pz-display); font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pz-big span { color: var(--pz-block-muted); font-size: 0.9rem; }
+.pz-event .pz-note { margin-top: 14px; color: var(--pz-block-muted); }
+
+.pz-closing { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--pz-line); }
+.pz-statement { font-family: var(--pz-display); font-weight: 700; font-size: clamp(1.4rem, 4.6vw, 1.9rem); line-height: 1.4; text-wrap: balance; }
+.pz-invite { margin-top: 16px; color: var(--pz-muted); max-width: 34rem; }
+.pz-contact { margin-top: 28px; background: var(--pz-surface); border: 1px solid var(--pz-line); padding: 20px; }
+.pz-contact dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+.pz-contact dt { color: var(--pz-muted); font-size: 0.9rem; }
+.pz-contact dd { margin: 0; }
+.pz-phone { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; user-select: all; }
+.pz-copy { font: inherit; font-size: 0.85rem; margin-left: 10px; padding: 3px 12px; border: 1px solid var(--pz-accent); background: transparent; color: var(--pz-accent); cursor: pointer; }
+.pz-copy:hover { background: var(--pz-accent-soft); }
+
+@media (max-width: 480px) {
+	.pz { font-size: 16px; }
+	.pz-effects { grid-template-columns: 1fr; }
+	.pz-effects li { display: flex; gap: 10px; align-items: baseline; }
+	.pz-effects li::before { display: inline; margin: 0; }
+	.pz-contact dl { grid-template-columns: 1fr; gap: 2px; }
+	.pz-contact dd { margin-bottom: 10px; }
+}
+
+.pz-summary { margin-top: 28px; background: var(--pz-accent-soft); padding: 20px 22px; max-width: 40rem; }
+.pz-summary strong { display: block; color: var(--pz-accent); font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 10px; }
+.pz-summary ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.pz-note { margin-top: 14px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-vid { margin: 28px 0 0; max-width: 22rem; }
+.pz-vid video { display: block; width: 100%; height: auto; background: var(--pz-accent-soft); }
+.pz-vid figcaption { margin-top: 8px; color: var(--pz-muted); font-size: 0.9rem; }
+.pz-disclaimer { margin-top: 24px; color: var(--pz-muted); font-size: 0.85rem; line-height: 1.6; }
+.pz-bullets { margin: 16px 0 0; padding-left: 1.1em; display: grid; gap: 8px; max-width: 40rem; }
+.pz-event a.pz-cta { display: inline-block; margin-top: 18px; padding: 12px 22px; background: var(--pz-block-accent); color: var(--pz-block); font-weight: 600; text-decoration: none; }
+.pz-event a.pz-cta:hover { filter: brightness(1.08); }
+.pz-inline-cta { margin-top: 20px; padding: 16px 18px; border-left: 3px solid var(--pz-accent); background: var(--pz-accent-soft); max-width: 40rem; }
+.pz-tags { margin-top: 20px; color: var(--pz-muted); font-size: 0.85rem; }
+</style>
+
+<div class="pz">
+	<p class="pz-hook">Winter skin tightness: check your daily habits first</p>
+	<p class="pz-lead">When the air turns dry in winter or during the change of seasons, skin can feel tight and itchy easily. Many people try several products, but results are often limited unless the environment and daily routine change too. Dr. Kim Hyun-su of Reyeonk Clinic Apgujeong summarizes practical ways to keep dry skin comfortable.</p>
+
+	<div class="pz-summary">
+		<strong>DRY SKIN CARE AT A GLANCE</strong>
+		<ul class="pz-bullets">
+			<li>Indoor humidity: keep it around 50 to 60% with a humidifier or similar.</li>
+			<li>Eyes and hands: moisturize with eye drops for dryness or hand cream as needed.</li>
+			<li>Face: use mist after washing and whenever your skin feels dry.</li>
+			<li>If daily care is not enough: consult a medical professional about a treatment suited to your skin.</li>
+		</ul>
+	</div>
+
+	<div class="pz-section">
+		<h2>1. Use a humidifier to keep indoor air moist</h2>
+		<div class="pz-text">
+			<p>Central heating in apartments and dry offices can lower indoor humidity quickly. This environment can make skin dry, so the easiest step is to use a humidifier and keep the room at about 50 to 60%.</p>
+			<p>If you do not have a humidifier, hanging laundry or a damp towel can also help.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>2. Moisturize your eyes and hands too</h2>
+		<div class="pz-text">
+			<p>Hot, dry environments affect not only your face but also your eyes and hands. If your eyes feel dry or your hands crack and itch often, add moisture care for them as well.</p>
+			<p>For dry eyes, you may use eye drops for dry eye syndrome; for your hands, hand cream works well. Please choose eye drops that suit your symptoms and check with a doctor or pharmacist before use.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>3. Use mist and moisturizer after washing your face</h2>
+		<div class="pz-text">
+			<p>Mist can help keep your face hydrated when used right after washing or whenever your skin feels dry. It can be used with or without makeup, so many people keep one in their bag.</p>
+			<p>After misting, a moisturizer helps lock in water. Right after washing, applying moisturizer while your skin is still damp is most effective.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>4. Wash gently and protect against sunlight</h2>
+		<div class="pz-text">
+			<p>Very hot water or strong cleansers can strip the skin's natural oil layer and make it feel tight after washing. Wash briefly with lukewarm water and use a mildly acidic cleanser.</p>
+			<p>Even in winter or on cloudy days, UV rays can stress the skin barrier and add to dryness. Apply sunscreen lightly before going out.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>5. If daily care is not enough, consider a consultation about treatment</h2>
+		<div class="pz-text">
+			<p>If tightness and dryness continue even with consistent daily care, a consultation about a treatment suited to your skin can help. Skin boosters differ in ingredients, how they work, and the skin concerns they suit, so it is important to check the ingredients and purpose rather than the name alone.</p>
+			<p>If dryness lasts for a long time, or if itching or redness gets worse, please see a doctor rather than waiting.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Common skin booster products and their purposes</h2>
+		<div class="pz-text">
+			<p>Skin boosters are different products with different ingredients and purposes. The table below is for understanding ingredient types only, not for comparing effects.</p>
+			<div style="overflow-x:auto;">
+			<table>
+				<thead><tr><th>Product</th><th>Ingredient type</th><th>Main purpose</th></tr></thead>
+				<tbody>
+					<tr><td>Rejuran</td><td>Polynucleotide (PN) type</td><td>Skin texture and overall skin condition</td></tr>
+					<tr><td>Water-light injection</td><td>Hyaluronic acid type</td><td>Skin moisture care</td></tr>
+					<tr><td>Gouri</td><td>Liquid polycaprolactone (PCL) based</td><td>Collagen booster aimed at promoting collagen production</td></tr>
+					<tr><td>Retuo</td><td>Acellular allogeneic dermis (hADM)</td><td>Reduced skin texture and loss of firmness</td></tr>
+				</tbody>
+			</table>
+			</div>
+			<p>Skin boosters do not all produce the same results. Suitable products and treatment intervals depend on ingredients, injection method, and skin condition, and results and duration vary between individuals. Your medical team will help you decide which product suits you.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Frequently asked questions</h2>
+		<div class="pz-text">
+			<h3>Q. How should I choose a skin booster clinic?</h3>
+			<p>Clinics differ in the products and methods they offer, so it is better to compare by criteria. Check whether the product is genuine and dosed properly, whether your skin is assessed and explained before treatment, what aftercare is provided, and how side effects are handled. At Reyeonk Clinic Apgujeong, we check your skin condition in consultation and then explain suitable products and a plan.</p>
+			<h3>Q. What should I check when choosing a clinic in Gangnam?</h3>
+			<p>Many clinics in Gangnam offer skin boosters, so clear criteria help. Check whether the product types and ingredients are clearly explained, whether the doctor explains products suited to your skin concern, and whether they avoid pushing too many sessions or too short an interval. Reyeonk Clinic is located near Apgujeong Rodeo Station in Gangnam-gu, and you can get guidance through consultation.</p>
+			<h3>Q. How should I use reviews when choosing a clinic?</h3>
+			<p>Results and satisfaction differ between people, so reviews are only a reference. Rather than the number of reviews, look at whether the products and process are clearly explained. If possible, confirm the product, method, and precautions directly in consultation before deciding.</p>
+			<h3>Q. What should I check before Retuo treatment?</h3>
+			<p>Retuo uses acellular allogeneic dermis (hADM) and is considered for reduced skin texture and loss of firmness. When choosing a clinic, check whether the product is genuine, the clinic's treatment experience and method, and the aftercare guidance. At Reyeonk Clinic Apgujeong, we confirm whether Retuo is suitable for you in consultation.</p>
+			<h3>Q. How should I compare clinics for Gouri treatment?</h3>
+			<p>Gouri is a collagen booster based on liquid polycaprolactone (PCL) and aims to promote collagen production. When comparing clinics, check whether the product is genuine, how the treatment area and volume are explained, whether expected reactions such as swelling and bruising are explained, and whether aftercare guidance is sufficient. At Reyeonk Clinic, we explain whether it suits you after consultation.</p>
+			<h3>Q. Does the doctor personally consult and treat patients?</h3>
+			<p>Reyeonk Clinic has a one-to-one dedicated doctor system. Dr. Choi Hyun-ho, Dr. Lee Doo-chan, and Dr. Kim Hyun-su each consult and treat patients personally. Even with the same product, results can vary with the practitioner's experience and injection technique, so it is good to confirm in advance whether the same doctor handles both consultation and treatment.</p>
+			<h3>Q. Can I have sleep anesthesia for a skin booster treatment?</h3>
+			<p>Reyeonk Clinic offers sleep anesthesia for skin booster treatments. To avoid unnecessary sedation, it is only provided when three or more treatments are planned. Sleep anesthesia requires a pre-treatment check and health review, so please contact us at 02-558-5581 or via KakaoTalk to ask about the treatment plan and eligibility before booking.</p>
+			<h3>Q. Can skin boosters help dry skin?</h3>
+			<p>Skin boosters serve different purposes, such as moisture, texture, or firmness, depending on the product. Whether dryness comes from the environment or from the skin itself changes the approach, so first review your daily habits and moisturizing routine, then choose a suitable product with your medical team.</p>
+			<h3>Q. What is the difference between Rejuran and water-light injection?</h3>
+			<p>Rejuran is a polynucleotide (PN) type product aimed at improving skin texture and condition, while water-light injection is a hyaluronic acid type product aimed at skin moisture care. Which one suits you depends on your skin condition.</p>
+			<h3>Q. What is the difference between Gouri and Retuo?</h3>
+			<p>Gouri is a collagen booster based on liquid polycaprolactone (PCL), while Retuo uses acellular allogeneic dermis (hADM) and is considered for reduced skin texture and loss of firmness. Their ingredients and characteristics differ, so decide through consultation.</p>
+			<h3>Q. How many sessions are needed, and how often?</h3>
+			<p>The number of sessions and the interval depend on the product and your skin condition. After examining your skin, your medical team will explain the plan.</p>
+			<h3>Q. Are there side effects after a skin booster?</h3>
+			<p>After injection treatments, bruising, swelling, pain, redness, and small bumps called embossing may appear. Infection or nodules are rare. Please ask your medical team about precautions for each product before treatment.</p>
+			<h3>Q. Can I just have a consultation?</h3>
+			<p>Yes, you can come for a consultation only. There is no separate consultation fee, and you decide whether to have treatment after the consultation.</p>
+		</div>
+	</div>
+
+	<div class="pz-section">
+		<h2>Before you treat, please check the aftercare guide</h2>
+		<div class="pz-text">
+			<p>If you are considering treatment, please read the aftercare instructions first.</p>
+			<p><a href="https://reyeonk2.com/en/aftercare/injection/">Read the full post-treatment care guide</a></p>
+			<p>Results and recovery times vary by skin condition. Please consult your medical team before treatment.</p>
+		</div>
+	</div>
+
+	<div class="pz-closing">
+		<p class="pz-statement">Small daily habits can help protect winter skin from tightness.</p>
+		<div class="pz-contact">
+			<dl>
+				<dt>Reyeonk Clinic</dt>
+				<dd>172 Eonju-ro 172-gil, Gangnam-gu, Seoul<br>B1, 3rd and 4th floors</dd>
+				<dt>Phone</dt>
+				<dd><a class="pz-phone" id="pz-phone" href="tel:+82-2-558-5581">+82-2-558-5581</a><button class="pz-copy" id="pz-copy" type="button">Copy number</button></dd>
+				<dt>WhatsApp</dt>
+				<dd><a href="https://wa.me/8225585581" target="_blank" rel="noopener">Chat with us on WhatsApp</a></dd>
+				<dt>Directions</dt>
+				<dd>About 5 minutes on foot from Apgujeong Rodeo Station Exit 6 · <a href="/en/location/">View directions</a></dd>
+			</dl>
+		</div>
+		<p class="pz-disclaimer">※ This article provides general medical information. Results and recovery vary between individuals, and all treatments carry a possibility of side effects. Please make decisions after consulting with your medical team.</p>
+		<p class="pz-byline">Written by: Dr. Kim Hyun-su, Reyeonk Clinic Apgujeong</p>
+	</div>
+</div>
+
+
+<script>
+(function () {
+	var btn = document.getElementById("pz-copy");
+	var phone = document.getElementById("pz-phone");
+	if (!btn || !phone) return;
+	btn.addEventListener("click", function () {
+		var reset = function () { setTimeout(function () { btn.textContent = "Copy number"; }, 1600); };
+		var fallback = function () {
+			var range = document.createRange();
+			range.selectNodeContents(phone);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			btn.textContent = "Selected";
+			reset();
+		};
+		try {
+			navigator.clipboard.writeText(phone.textContent.trim()).then(function () { btn.textContent = "복사됨"; reset(); }, fallback);
+		} catch (e) { fallback(); }
+	});
+})();
+</script>
